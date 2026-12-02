@@ -9,21 +9,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #0d1626;
-  --panel: #142036;
-  --panel-2: #1a2943;
-  --ink: #e6ecf5;
-  --soft: #8c9bb5;
-  --line: #24344f;
-  --focus: #9cc2ff;
-  --why-bg: #17304f;
-  --why-ink: #cfe2ff;
+  --bg: #17181b;
+  --panel: #1f2024;
+  --panel-2: #26282d;
+  --ink: #ececec;
+  --soft: #9a9ca3;
+  --line: #2e3036;
+  --focus: #e6e6e6;
+  --why-bg: #2a2c31;
+  --why-ink: #ececec;
   --warn-bg: #3a2f14;
   --warn-ink: #f6d47c;
   --left: #6f9bff;
   --center: #a3adbf;
   --right: #ff7b72;
-  --dot: rgba(140, 155, 181, 0.10);
+  --dot: rgba(255, 255, 255, 0.05);
   /* section colours carry meaning: same hue everywhere a section appears */
   --tech: #7fa2ff;
   --finance: #4cd6a2;
@@ -33,16 +33,16 @@
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 :root[data-theme="light"] {
-  --bg: #eef2f8; --panel: #ffffff; --panel-2: #f5f7fb; --ink: #0d1626; --soft: #55637d; --line: #d5dce8;
-  --focus: #2456c4; --why-bg: #e6efff; --why-ink: #183a78; --warn-bg: #fff2d1; --warn-ink: #6b4a00;
-  --left: #2f62d8; --center: #6b7589; --right: #d23c33; --dot: rgba(13, 22, 38, 0.06);
+  --bg: #f3f4f6; --panel: #ffffff; --panel-2: #f7f7f8; --ink: #16181d; --soft: #5b6170; --line: #dcdfe4;
+  --focus: #16181d; --why-bg: #eef0f3; --why-ink: #16181d; --warn-bg: #fff2d1; --warn-ink: #6b4a00;
+  --left: #2f62d8; --center: #6b7589; --right: #d23c33; --dot: rgba(0, 0, 0, 0.05);
   --tech: #3d63d6; --finance: #13895e; --politics: #b37708; --world: #0f84b5; --science: #7d4fd0;
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --bg: #eef2f8; --panel: #ffffff; --panel-2: #f5f7fb; --ink: #0d1626; --soft: #55637d; --line: #d5dce8;
-    --focus: #2456c4; --why-bg: #e6efff; --why-ink: #183a78; --warn-bg: #fff2d1; --warn-ink: #6b4a00;
-    --left: #2f62d8; --center: #6b7589; --right: #d23c33; --dot: rgba(13, 22, 38, 0.06);
+    --bg: #f3f4f6; --panel: #ffffff; --panel-2: #f7f7f8; --ink: #16181d; --soft: #5b6170; --line: #dcdfe4;
+    --focus: #16181d; --why-bg: #eef0f3; --why-ink: #16181d; --warn-bg: #fff2d1; --warn-ink: #6b4a00;
+    --left: #2f62d8; --center: #6b7589; --right: #d23c33; --dot: rgba(0, 0, 0, 0.05);
     --tech: #3d63d6; --finance: #13895e; --politics: #b37708; --world: #0f84b5; --science: #7d4fd0;
   }
 }
@@ -155,7 +155,7 @@ section.cat { margin-top: 30px; scroll-margin-top: 130px; }
 .story ul.pts li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 2px; background: var(--c); }
 .story.lead ul.pts li { font-size: 19px; }
 .why, .disputed { margin: 14px 0 0; border-radius: 8px; padding: 10px 14px; font-size: 16px; line-height: 1.5; }
-.why { background: var(--why-bg); color: var(--why-ink); }
+.why { background: var(--why-bg); color: var(--why-ink); border-left: 3px solid var(--c); }
 .disputed { background: var(--warn-bg); color: var(--warn-ink); }
 .why b, .disputed b { font-weight: 700; margin-right: 4px; }
 .story .foot { margin-top: auto; padding-top: 16px; display: flex; flex-direction: column; gap: 10px; }
