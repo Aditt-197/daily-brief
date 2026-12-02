@@ -94,6 +94,21 @@ footer { margin-top: 48px; color: var(--muted); font-size: 12px; border-top: 1px
   .tldr li { font-size: 16px; }
   .hl { font-size: 17px; }
 }
+/* coverage marker */
+.cov { margin: 8px 0 0 20px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.cov .bar { display: inline-flex; gap: 3px; }
+.cov .seg { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--rule); color: var(--muted); opacity: .45; }
+.cov .seg.on { opacity: 1; color: var(--ink); background: var(--chip); }
+.cov .seg.on.l { border-color: #5b8def; } .cov .seg.on.c { border-color: #8a8a8a; } .cov .seg.on.r { border-color: #e0625a; }
+.cov .one { color: var(--warn-ink); }
+/* calendar */
+.cal { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 20px; margin-top: 16px; }
+.cal h2 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.cal ul { list-style: none; margin: 0; padding: 0; }
+.cal li { display: flex; gap: 12px; padding: 5px 0; border-top: 1px solid var(--rule); font-size: 15px; }
+.cal li:first-child { border-top: 0; }
+.cal .when { flex: none; width: 92px; color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; padding-top: 2px; }
+.cal a { color: var(--accent); text-decoration: none; font-size: 12px; margin-left: 6px; }
 </style>
 </head>
 <body>
@@ -154,6 +169,24 @@ footer { margin-top: 48px; color: var(--muted); font-size: 12px; border-top: 1px
     this.textContent = allOpen ? 'Collapse all' : 'Expand all';
   };
 
+  // "Covered by 12 outlets · Left · Center · Right" — leans come from feeds.txt via publish.py
+  function coverage(it) {
+    var c = it.coverage;
+    if (!c) return '';
+    var rated = c.left + c.center + c.right;
+    var n = it.outlet_count || (rated + (c.unrated || 0));
+    var h = '<div class="cov"><span>Covered by ' + esc(n) + ' outlet' + (n === 1 ? '' : 's') + '</span>';
+    if (rated) {
+      h += '<span class="bar">' +
+        '<span class="seg l' + (c.left ? ' on' : '') + '" title="' + c.left + ' left-leaning">Left</span>' +
+        '<span class="seg c' + (c.center ? ' on' : '') + '" title="' + c.center + ' center">Center</span>' +
+        '<span class="seg r' + (c.right ? ' on' : '') + '" title="' + c.right + ' right-leaning">Right</span></span>';
+      var sides = (c.left ? 1 : 0) + (c.right ? 1 : 0);
+      if (rated >= 2 && sides === 1 && !c.center) h += '<span class="one">Covered mainly by one side</span>';
+    }
+    return h + '</div>';
+  }
+
   function render(b) {
     document.title = 'Daily Brief · ' + b.date;
     document.getElementById('dateline').textContent = fmtDate(b.date);
@@ -183,12 +216,22 @@ footer { margin-top: 48px; color: var(--muted); font-size: 12px; border-top: 1px
       h += '</ol></div>';
     }
 
+    if (b.calendar && b.calendar.length) {
+      h += '<div class="cal"><h2>On the calendar today</h2><ul>';
+      b.calendar.forEach(function (c) {
+        var src = (c.sources || [])[0];
+        h += '<li><span class="when">' + esc(c.when || 'Today') + '</span><span>' + esc(c.what) +
+          (src ? '<a href="' + esc(safeUrl(src.url)) + '" target="_blank" rel="noopener">' + esc(src.name) + '</a>' : '') + '</span></li>';
+      });
+      h += '</ul></div>';
+    }
+
     var secs = (b.sections || []).filter(function (s) { return s.items && s.items.length; });
     h += '<nav class="jump">' + secs.map(function (s) { return '<a href="#' + esc(s.id) + '">' + esc(s.title) + '</a>'; }).join('') + '</nav>';
     secs.forEach(function (s) {
       h += '<section class="cat" id="' + esc(s.id) + '"><h2>' + esc(s.title) + '</h2>';
       s.items.forEach(function (it) {
-        h += '<details class="item"><summary><div class="hl">' + esc(it.headline) + '</div><p class="sum">' + esc(it.summary) + '</p></summary>';
+        h += '<details class="item"><summary><div class="hl">' + esc(it.headline) + '</div><p class="sum">' + esc(it.summary) + '</p>' + coverage(it) + '</summary>';
         if (it.why) h += '<p class="why"><b>Why it matters:</b> ' + esc(it.why) + '</p>';
         if (it.disputed) h += '<p class="disputed"><b>Disputed / unclear:</b> ' + esc(it.disputed) + '</p>';
         h += '<p class="src">Sources: ' + (it.sources || []).map(function (x) {

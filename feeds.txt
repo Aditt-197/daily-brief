@@ -1,48 +1,85 @@
-# outlet | section hint | RSS/Atom URL
-# Section hint: top, tech, finance, politics, world, science. Edit freely.
-# Domains here must be allowed in the cloud environment's network settings.
+# outlet | lean | section hint | RSS/Atom URL
+#
+# lean: left, center, right, or "-" for outlets where a political lean isn't
+# meaningful (science journals, government agencies, tech trade press).
+# Leans are approximate overall ratings for the outlet's news coverage, in the
+# spirit of AllSides / Ad Fontes media-bias charts. Edit them if you disagree.
+# They power the "Covered by: left / center / right" marker on each story.
+#
+# section hint: top, tech, finance, politics, world, science.
+# Every domain here must be allowed in the cloud environment's network settings.
 
-BBC | top | https://feeds.bbci.co.uk/news/rss.xml
-BBC | world | https://feeds.bbci.co.uk/news/world/rss.xml
-BBC | tech | https://feeds.bbci.co.uk/news/technology/rss.xml
-BBC | finance | https://feeds.bbci.co.uk/news/business/rss.xml
-BBC | science | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
-NPR | top | https://feeds.npr.org/1001/rss.xml
-NPR | politics | https://feeds.npr.org/1014/rss.xml
-NPR | finance | https://feeds.npr.org/1006/rss.xml
-NPR | science | https://feeds.npr.org/1007/rss.xml
-NPR | science | https://feeds.npr.org/1128/rss.xml
-Al Jazeera | world | https://www.aljazeera.com/xml/rss/all.xml
-DW | world | https://rss.dw.com/rdf/rss-en-all
-France 24 | world | https://www.france24.com/en/rss
-The Guardian | world | https://www.theguardian.com/world/rss
-The Guardian | politics | https://www.theguardian.com/us-news/rss
-The Guardian | tech | https://www.theguardian.com/technology/rss
-The Guardian | science | https://www.theguardian.com/science/rss
-New York Times | top | https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
-New York Times | politics | https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml
-New York Times | finance | https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
-New York Times | tech | https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml
-New York Times | science | https://rss.nytimes.com/services/xml/rss/nyt/Science.xml
-Wall Street Journal | world | https://feeds.content.dowjones.io/public/rss/RSSWorldNews
-Wall Street Journal | finance | https://feeds.content.dowjones.io/public/rss/RSSMarketsMain
-Wall Street Journal | politics | https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed
-MarketWatch | finance | https://feeds.content.dowjones.io/public/rss/mw_topstories
-Fox News | politics | https://moxie.foxnews.com/google-publisher/politics.xml
-Fox News | world | https://moxie.foxnews.com/google-publisher/world.xml
-Fox News | tech | https://moxie.foxnews.com/google-publisher/tech.xml
-New York Post | top | https://nypost.com/news/feed/
-Washington Examiner | politics | https://www.washingtonexaminer.com/feed/
-Politico | politics | https://rss.politico.com/politics-news.xml
-The Hill | politics | https://thehill.com/news/feed/
-CNBC | finance | https://www.cnbc.com/id/100003114/device/rss/rss.html
-CNBC | tech | https://www.cnbc.com/id/19854910/device/rss/rss.html
-The Verge | tech | https://www.theverge.com/rss/index.xml
-Ars Technica | tech | https://feeds.arstechnica.com/arstechnica/index
-TechCrunch | tech | https://techcrunch.com/feed/
-Wired | tech | https://www.wired.com/feed/rss
-STAT | science | https://www.statnews.com/feed/
-Nature | science | https://www.nature.com/nature.rss
-Science | science | https://www.science.org/rss/news_current.xml
-NASA | science | https://www.nasa.gov/news-release/feed/
-Federal Reserve | finance | https://www.federalreserve.gov/feeds/press_all.xml
+# --- Broad / public broadcasters ---
+BBC | center | top | https://feeds.bbci.co.uk/news/rss.xml
+BBC | center | world | https://feeds.bbci.co.uk/news/world/rss.xml
+BBC | center | tech | https://feeds.bbci.co.uk/news/technology/rss.xml
+BBC | center | finance | https://feeds.bbci.co.uk/news/business/rss.xml
+BBC | center | science | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
+BBC | center | science | https://feeds.bbci.co.uk/news/health/rss.xml
+NPR | left | top | https://feeds.npr.org/1001/rss.xml
+NPR | left | politics | https://feeds.npr.org/1014/rss.xml
+NPR | left | finance | https://feeds.npr.org/1006/rss.xml
+NPR | left | science | https://feeds.npr.org/1007/rss.xml
+NPR | left | science | https://feeds.npr.org/1128/rss.xml
+Al Jazeera | left | world | https://www.aljazeera.com/xml/rss/all.xml
+DW | center | world | https://rss.dw.com/rdf/rss-en-all
+France 24 | center | world | https://www.france24.com/en/rss
+
+# --- US national ---
+New York Times | left | top | https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+New York Times | left | politics | https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml
+New York Times | left | finance | https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+New York Times | left | tech | https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml
+New York Times | left | science | https://rss.nytimes.com/services/xml/rss/nyt/Science.xml
+New York Times | left | science | https://rss.nytimes.com/services/xml/rss/nyt/Health.xml
+Washington Post | left | politics | https://feeds.washingtonpost.com/rss/national
+The Guardian | left | world | https://www.theguardian.com/world/rss
+The Guardian | left | politics | https://www.theguardian.com/us-news/rss
+The Guardian | left | finance | https://www.theguardian.com/business/rss
+The Guardian | left | tech | https://www.theguardian.com/technology/rss
+The Guardian | left | science | https://www.theguardian.com/science/rss
+Politico | left | politics | https://rss.politico.com/politics-news.xml
+Axios | center | politics | https://api.axios.com/feed/
+The Hill | center | politics | https://thehill.com/news/feed/
+Wall Street Journal | center | world | https://feeds.content.dowjones.io/public/rss/RSSWorldNews
+Wall Street Journal | center | finance | https://feeds.content.dowjones.io/public/rss/RSSMarketsMain
+Wall Street Journal | center | finance | https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness
+Wall Street Journal | center | politics | https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed
+Fox News | right | politics | https://moxie.foxnews.com/google-publisher/politics.xml
+Fox News | right | world | https://moxie.foxnews.com/google-publisher/world.xml
+Fox News | right | tech | https://moxie.foxnews.com/google-publisher/tech.xml
+Fox News | right | science | https://moxie.foxnews.com/google-publisher/health.xml
+Fox News | right | science | https://moxie.foxnews.com/google-publisher/science.xml
+Fox Business | right | finance | https://feeds.foxbusiness.com/foxbusiness/latest
+New York Post | right | top | https://nypost.com/news/feed/
+New York Post | right | finance | https://nypost.com/business/feed/
+Washington Examiner | right | politics | https://www.washingtonexaminer.com/feed/
+
+# --- Finance ---
+MarketWatch | center | finance | https://feeds.content.dowjones.io/public/rss/mw_topstories
+CNBC | center | finance | https://www.cnbc.com/id/100003114/device/rss/rss.html
+CNBC | center | finance | https://www.cnbc.com/id/20910258/device/rss/rss.html
+CNBC | center | tech | https://www.cnbc.com/id/19854910/device/rss/rss.html
+Financial Times | center | finance | https://www.ft.com/rss/home
+Federal Reserve | - | finance | https://www.federalreserve.gov/feeds/press_all.xml
+Bank of Canada | - | finance | https://www.bankofcanada.ca/content_type/press-releases/feed/
+
+# --- Canada ---
+Globe and Mail | center | world | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/
+Globe and Mail | center | world | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/
+Globe and Mail | center | finance | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/
+Global News | center | world | https://globalnews.ca/feed/
+
+# --- Tech ---
+The Verge | - | tech | https://www.theverge.com/rss/index.xml
+Ars Technica | - | tech | https://feeds.arstechnica.com/arstechnica/index
+TechCrunch | - | tech | https://techcrunch.com/feed/
+Wired | - | tech | https://www.wired.com/feed/rss
+
+# --- Science & Health ---
+STAT | - | science | https://www.statnews.com/feed/
+ScienceDaily | - | science | https://www.sciencedaily.com/rss/top/science.xml
+ScienceDaily | - | science | https://www.sciencedaily.com/rss/top/health.xml
+Nature | - | science | https://www.nature.com/nature.rss
+Science | - | science | https://www.science.org/rss/news_current.xml
+NASA | - | science | https://www.nasa.gov/news-release/feed/

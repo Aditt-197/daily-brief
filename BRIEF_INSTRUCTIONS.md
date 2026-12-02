@@ -7,11 +7,17 @@ You are producing today's Daily Brief: a neutral, fact-only summary of the most 
 **Start with the feeds. They are the main source.**
 
 ```bash
-python3 scripts/fetch_news.py > /tmp/news.txt   # fresh headlines from ~25 outlets, last 26h
+python3 scripts/gather.py > /tmp/events.txt      # ~30 outlets' feeds, grouped into events
 python3 scripts/markets.py > /tmp/markets.json   # markets strip, already in the right format
 ```
 
-Read `/tmp/news.txt` in full (in chunks if needed). It lists every article from the last 26 hours with outlet, time, link and a short snippet, grouped by section hint. The same event will appear from several outlets. That's how you find what matters and how you meet the 2-outlet rule. Use only links that appear in this file or in WebSearch results.
+Read `/tmp/events.txt` in full (in chunks if needed). The script has already grouped articles from the last 26 hours into **events**, ranked by how many different outlets covered them. Each event header shows e.g. `## E3 · 8 outlets (left 2 · center 4 · right 2)`, followed by every article (outlet, lean, time, link, snippet). After the events comes a list of single-outlet headlines.
+
+How to use it:
+- **Events are your candidate stories.** Outlet count is your main signal of importance, combined with real-world impact.
+- Grouping is automatic and imperfect. Check that the articles in an event really describe the same thing before using it. If an event mixes two stories, treat them separately and count outlets per story.
+- A single-outlet headline can be used only if you find a second independent outlet for it (WebSearch).
+- Use only links that appear in this file or in WebSearch results.
 
 Cover these five sections:
 
@@ -23,7 +29,7 @@ Cover these five sections:
 | `world` | World | International events, conflicts, diplomacy, elections abroad. Include Canada when significant. |
 | `science` | Science & Health | Research, public health, space, climate/environment data |
 
-For each story, cite **at least two independent outlets**. For politics, compare how outlets that lean left (NYT, Guardian) and right (Fox News, WSJ, NY Post, Washington Examiner) covered the same event, and write only what they agree on as fact. Never use opinion, editorial, column, or analysis pieces.
+For each story, cite **at least two independent outlets**, and cite **every outlet in the event that covered it, one link per outlet, up to 8**. The page shows "Covered by N outlets · Left / Center / Right" based on exactly the outlets you cite, so citing all of them gives an accurate picture. Set `outlet_count` to the number of distinct outlets in the event, even if it's more than 8. For politics, compare how outlets that lean left (NYT, Guardian) and right (Fox News, WSJ, NY Post, Washington Examiner) covered the same event, and write only what they agree on as fact. Never use opinion, editorial, column, or analysis pieces.
 
 **Use WebSearch only to fill gaps:** to find a second outlet for an important story that only one feed covered, or when a section is thin. Don't put the year or full date in search queries (the index matches old pages); use words like "today" or "latest" and check result dates yourself. Don't retry a site that WebFetch can't reach.
 
@@ -48,11 +54,19 @@ Don't stop without publishing unless the feeds script failed completely **and** 
 - Don't predict outcomes. Don't characterize motives.
 - Before publishing, re-read every sentence and ask: "Would a reader on the left and a reader on the right both accept this as accurate?" If not, rewrite it.
 
-## 4. Markets strip
+## 4. On the calendar today
+
+Add a `calendar` list of up to 6 **scheduled** events happening today that matter for the sections above: central bank decisions (Fed, Bank of Canada), major economic data releases (jobs, CPI, GDP), big earnings reports, key votes or hearings in Congress or Parliament, court rulings expected today, major summits, launches.
+
+- Only include events whose date is confirmed as today by a source you saw (feeds or WebSearch, e.g. "Fed decision Wednesday", "earnings calendar this week"). Each needs at least one source link.
+- `when` is the local time if known (e.g. "2:00 PM ET"), otherwise "Today".
+- If you can't confirm anything, leave `calendar` empty. Don't guess.
+
+## 5. Markets strip
 
 Use the JSON from `scripts/markets.py` as-is for `markets`. If the script failed for some tickers, leave them out. Never fill in market numbers from memory or from article text.
 
-## 5. Output format
+## 6. Output format
 
 Write `data/YYYY-MM-DD.json` (today's date in America/Toronto) with exactly this shape:
 
@@ -67,6 +81,9 @@ Write `data/YYYY-MM-DD.json` (today's date in America/Toronto) with exactly this
   "markets": [
     { "name": "S&P 500", "value": "6,812.40", "change_pct": -0.42, "as_of": "Dec 1 close" }
   ],
+  "calendar": [
+    { "when": "2:00 PM ET", "what": "Federal Reserve interest-rate decision", "sources": [ { "name": "CNBC", "url": "https://..." } ] }
+  ],
   "sections": [
     {
       "id": "tech",
@@ -77,9 +94,11 @@ Write `data/YYYY-MM-DD.json` (today's date in America/Toronto) with exactly this
           "summary": "One to two factual sentences.",
           "why": "Optional single sentence, or empty string.",
           "disputed": "Optional, or empty string.",
+          "outlet_count": 6,
           "sources": [
-            { "name": "Reuters", "url": "https://..." },
-            { "name": "AP", "url": "https://..." }
+            { "name": "BBC", "url": "https://..." },
+            { "name": "Fox News", "url": "https://..." },
+            { "name": "New York Times", "url": "https://..." }
           ]
         }
       ]
@@ -88,11 +107,11 @@ Write `data/YYYY-MM-DD.json` (today's date in America/Toronto) with exactly this
 }
 ```
 
-`sections` must contain all five ids in the order of the table above. `sources_consulted` is the number of distinct outlets you actually read today.
+`sections` must contain all five ids in the order of the table above. `sources_consulted` is the number of outlets in the events file header. Source `name`s must match the outlet names in `feeds.txt` exactly (e.g. "New York Times", "Fox News") so their lean is recognized. Don't add a `coverage` field: `publish.py` calculates it.
 
 Every source URL must be a real article URL that you saw in search results or fetched. Never invent or reconstruct a URL.
 
-## 6. Publish
+## 7. Publish
 
 ```bash
 python3 scripts/publish.py data/YYYY-MM-DD.json

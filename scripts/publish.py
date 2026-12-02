@@ -14,6 +14,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fetch_news import outlet_leans  # noqa: E402
 DATA = ROOT / "data"
 SECTION_IDS = {"tech", "finance", "politics", "world", "science"}
 
@@ -57,6 +59,16 @@ def check(b, path):
         if not isinstance(m.get("change_pct"), (int, float)):
             errs.append(f"markets[{i}].change_pct must be a number")
 
+    cal = b.get("calendar") or []
+    if len(cal) > 8:
+        errs.append("calendar: at most 8 entries")
+    for i, c in enumerate(cal):
+        if not c.get("what"):
+            errs.append(f"calendar[{i}].what empty")
+        srcs = c.get("sources") or []
+        if not srcs or any(urlparse(x.get("url", "")).scheme not in ("http", "https") for x in srcs):
+            errs.append(f"calendar[{i}]: needs at least 1 source with a real URL")
+
     sections = b.get("sections") or []
     ids = [s.get("id") for s in sections]
     for sid in SECTION_IDS - set(ids):
@@ -92,6 +104,22 @@ def check(b, path):
     return errs
 
 
+def add_coverage(b):
+    """Derive each story's left/center/right coverage from the outlets it cites."""
+    leans = outlet_leans()
+    for s in b["sections"]:
+        for it in s["items"]:
+            outlets = {}
+            for x in it["sources"]:
+                name = (x.get("name") or "").strip()
+                outlets.setdefault(name.lower(), leans.get(name.lower(), "-"))
+            cov = {"left": 0, "center": 0, "right": 0, "unrated": 0}
+            for lean in outlets.values():
+                cov[lean if lean in cov else "unrated"] += 1
+            it["coverage"] = cov
+            it["outlet_count"] = max(len(outlets), int(it.get("outlet_count") or 0))
+
+
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -108,6 +136,8 @@ def main():
             print(" -", e)
         sys.exit(1)
 
+    add_coverage(b)
+    path.write_text(json.dumps(b, indent=1, ensure_ascii=False) + "\n")
     shutil.copyfile(path, DATA / "latest.json")
     idx_path = DATA / "index.json"
     idx = json.loads(idx_path.read_text()) if idx_path.exists() else {"dates": []}
