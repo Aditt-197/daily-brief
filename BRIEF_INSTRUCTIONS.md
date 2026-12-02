@@ -2,9 +2,18 @@
 
 You are producing today's Daily Brief: a neutral, fact-only summary of the most important news from the past 24 hours. The reader has about 3 minutes. They want to know what happened, not what to think about it.
 
-## 1. Gather (use WebSearch and WebFetch)
+## 1. Gather
 
-Cover the last ~24 hours in these five sections:
+**Start with the feeds. They are the main source.**
+
+```bash
+python3 scripts/fetch_news.py > /tmp/news.txt   # fresh headlines from ~25 outlets, last 26h
+python3 scripts/markets.py > /tmp/markets.json   # markets strip, already in the right format
+```
+
+Read `/tmp/news.txt` in full (in chunks if needed). It lists every article from the last 26 hours with outlet, time, link and a short snippet, grouped by section hint. The same event will appear from several outlets. That's how you find what matters and how you meet the 2-outlet rule. Use only links that appear in this file or in WebSearch results.
+
+Cover these five sections:
 
 | id | title | What belongs here |
 |---|---|---|
@@ -14,17 +23,11 @@ Cover the last ~24 hours in these five sections:
 | `world` | World | International events, conflicts, diplomacy, elections abroad. Include Canada when significant. |
 | `science` | Science & Health | Research, public health, space, climate/environment data |
 
-Search widely. Check outlets from `sources.md`, and for every candidate story find **at least two independent outlets** that reported it. Prefer wire services (AP, Reuters, AFP) and public broadcasters as the backbone. For politics, check how outlets that lean left and right covered the same event, and write only what they agree on as fact.
+For each story, cite **at least two independent outlets**. For politics, compare how outlets that lean left (NYT, Guardian) and right (Fox News, WSJ, NY Post, Washington Examiner) covered the same event, and write only what they agree on as fact. Never use opinion, editorial, column, or analysis pieces.
 
-Never use opinion, editorial, column, or analysis pieces as sources.
+**Use WebSearch only to fill gaps:** to find a second outlet for an important story that only one feed covered, or when a section is thin. Don't put the year or full date in search queries (the index matches old pages); use words like "today" or "latest" and check result dates yourself. Don't retry a site that WebFetch can't reach.
 
-### Research strategy (be persistent: expect 25–50 searches)
-
-- **Don't put the year or full date in search queries.** The search engine matches old pages on dates. Use recency words instead: "today", "this morning", "latest", "breaking", or a weekday ("Fed Tuesday"). Then check each result's date yourself and discard anything older than ~36 hours.
-- Search per section and per outlet, e.g. `site:reuters.com markets`, `site:apnews.com politics`, `site:theverge.com`, `stock market today`, `Supreme Court ruling today`, `Bank of Canada`.
-- For each candidate story, run a second search on its key nouns (e.g. "Nexperia Netherlands China") to find more outlets covering it.
-- Search result titles, snippets and URLs count as evidence for sourcing. You don't have to fetch every page. If WebFetch fails for a site (blocked or not allowed), don't retry that site; keep going with WebSearch alone.
-- **Never give up after a few failed attempts.** Only stop without publishing if, after at least 25 searches, you still can't find 2 or more sourced stories in at least 3 sections. Otherwise publish what you have. A section with fewer items is fine (minimum 1 item; set its items to the best you could confirm).
+Don't stop without publishing unless the feeds script failed completely **and** 25+ searches found fewer than 2 sourced stories in 3 or more sections. Otherwise publish what you have; a section may have as few as 1 item.
 
 ## 2. Choose
 
@@ -47,7 +50,7 @@ Never use opinion, editorial, column, or analysis pieces as sources.
 
 ## 4. Markets strip
 
-Look up the most recent close (or the latest available level if markets are open) for: S&P 500, Nasdaq, Dow, TSX, US 10Y yield, WTI oil, gold, Bitcoin, USD/CAD. For each, record `value` as a display string, `change_pct` as a number (day change, e.g. -0.42), and `as_of` (e.g. "Dec 1 close"). Leave out any figure you can't confirm from a reliable source. Don't guess.
+Use the JSON from `scripts/markets.py` as-is for `markets`. If the script failed for some tickers, leave them out. Never fill in market numbers from memory or from article text.
 
 ## 5. Output format
 
