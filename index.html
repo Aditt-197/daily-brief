@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --ink: #1b1b1a;
+  --muted: #6b6860;
+  --rule: #e4e0d6;
+  --accent: #1f4e79;
+  --up: #1a7f4b;
+  --down: #b3261e;
+  --chip: #efece4;
+  --warn-bg: #fff6e0;
+  --warn-ink: #7a5600;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121212; --surface: #1b1b1b; --ink: #ecebe7; --muted: #9c998f;
+    --rule: #2e2d2a; --accent: #8cb8e6; --up: #5fcf91; --down: #ff8a80;
+    --chip: #262522; --warn-bg: #2d2611; --warn-ink: #f0c661;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121212; --surface: #1b1b1b; --ink: #ecebe7; --muted: #9c998f;
+  --rule: #2e2d2a; --accent: #8cb8e6; --up: #5fcf91; --down: #ff8a80;
+  --chip: #262522; --warn-bg: #2d2611; --warn-ink: #f0c661;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.55 Inter, system-ui, -apple-system, sans-serif;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 16px 80px; }
+header.top { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 12px; }
+h1 { font-family: "Source Serif 4", Georgia, serif; font-size: 40px; line-height: 1; margin: 0; letter-spacing: -0.5px; }
+.dateline { color: var(--muted); font-size: 14px; margin-top: 8px; }
+.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.toolbar select, .toolbar button {
+  font: inherit; font-size: 13px; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--rule); border-radius: 6px; padding: 5px 8px; cursor: pointer;
+}
+.meta { color: var(--muted); font-size: 12px; margin: 10px 0 0; }
+.stale { background: var(--warn-bg); color: var(--warn-ink); padding: 10px 12px; border-radius: 8px; margin-top: 16px; font-size: 14px; }
+
+.markets { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; margin: 24px 0; }
+.mkt { background: var(--surface); padding: 10px 12px; }
+.mkt .n { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.mkt .v { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 15px; }
+.mkt .c { font-variant-numeric: tabular-nums; font-size: 13px; }
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--muted); }
+
+.tldr { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; }
+.tldr h2 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.tldr ol { margin: 0; padding-left: 22px; }
+.tldr li { margin: 6px 0; font-family: "Source Serif 4", Georgia, serif; font-size: 18px; line-height: 1.4; }
+.tldr li a { color: inherit; text-decoration: none; }
+.tldr li a:hover { text-decoration: underline; }
+.tag { font-family: Inter, system-ui, sans-serif; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin-left: 6px; }
+
+nav.jump { display: flex; gap: 6px; flex-wrap: wrap; margin: 28px 0 4px; position: sticky; top: 0; background: var(--bg); padding: 10px 0; z-index: 2; }
+nav.jump a { font-size: 13px; text-decoration: none; color: var(--ink); background: var(--chip); padding: 4px 10px; border-radius: 999px; }
+nav.jump a:hover { background: var(--rule); }
+
+section.cat { margin-top: 28px; scroll-margin-top: 56px; }
+section.cat > h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 26px; margin: 0 0 6px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+details.item { border-bottom: 1px solid var(--rule); padding: 12px 0; }
+details.item summary { cursor: pointer; list-style: none; }
+details.item summary::-webkit-details-marker { display: none; }
+.hl { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.3; display: flex; gap: 8px; }
+.hl::before { content: "+"; color: var(--muted); font-family: Inter, sans-serif; font-weight: 400; width: 12px; flex: none; }
+details[open] .hl::before { content: "–"; }
+.sum { margin: 6px 0 0 20px; }
+.why { margin: 8px 0 0 20px; color: var(--muted); font-size: 15px; }
+.why b { color: var(--ink); font-weight: 600; }
+.disputed { margin: 8px 0 0 20px; background: var(--warn-bg); color: var(--warn-ink); border-radius: 6px; padding: 6px 10px; font-size: 14px; }
+.src { margin: 10px 0 0 20px; font-size: 13px; color: var(--muted); }
+.src a { color: var(--accent); text-decoration: none; }
+.src a:hover { text-decoration: underline; }
+.src .sep { margin: 0 6px; }
+.empty { color: var(--muted); padding: 40px 0; text-align: center; }
+footer { margin-top: 48px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--rule); padding-top: 12px; }
+@media (max-width: 520px) {
+  h1 { font-size: 30px; }
+  header.top { flex-direction: column; align-items: flex-start; }
+  .tldr li { font-size: 16px; }
+  .hl { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Daily Brief</h1>
+      <div class="dateline" id="dateline">Loading…</div>
+    </div>
+    <div class="toolbar">
+      <select id="archive" aria-label="Choose a day"></select>
+      <button id="expand" type="button">Expand all</button>
+      <button id="theme" type="button" aria-label="Toggle theme">◐</button>
+    </div>
+  </header>
+  <div id="stale"></div>
+  <main id="main"></main>
+  <footer>Facts only. Every story is reported by at least two independent outlets; follow the source links to verify. Opinion and analysis pieces are excluded.</footer>
+</div>
+<script>
+(function () {
+  var main = document.getElementById('main');
+  var params = new URLSearchParams(location.search);
+  var wanted = params.get('d');
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : '#'; }
+  function fmtDate(iso) {
+    var p = iso.split('-');
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return d.toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+  }
+  function todayLocal() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function nocache(u) { return u + (u.indexOf('?') < 0 ? '?' : '&') + 't=' + Date.now(); }
+
+  // theme toggle (per-viewer convenience only)
+  var root = document.documentElement;
+  try { var t = localStorage.getItem('db-theme'); if (t) root.setAttribute('data-theme', t); } catch (e) {}
+  document.getElementById('theme').onclick = function () {
+    var dark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('db-theme', next); } catch (e) {}
+  };
+
+  var allOpen = false;
+  document.getElementById('expand').onclick = function () {
+    allOpen = !allOpen;
+    document.querySelectorAll('details.item').forEach(function (d) { d.open = allOpen; });
+    this.textContent = allOpen ? 'Collapse all' : 'Expand all';
+  };
+
+  function render(b) {
+    document.title = 'Daily Brief · ' + b.date;
+    document.getElementById('dateline').textContent = fmtDate(b.date);
+    var stale = document.getElementById('stale');
+    stale.innerHTML = (!wanted && b.date !== todayLocal())
+      ? '<div class="stale">Today\'s brief isn\'t published yet. Showing the most recent one (' + esc(fmtDate(b.date)) + ').</div>' : '';
+
+    var h = '';
+    var gen = b.generated_at ? new Date(b.generated_at).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }) : '';
+    h += '<p class="meta">Generated ' + esc(gen) + (b.sources_consulted ? ' · ' + esc(b.sources_consulted) + ' outlets checked' : '') + '</p>';
+
+    if (b.markets && b.markets.length) {
+      h += '<div class="markets">';
+      b.markets.forEach(function (m) {
+        var c = Number(m.change_pct), cls = isNaN(c) ? 'flat' : c > 0 ? 'up' : c < 0 ? 'down' : 'flat';
+        var ct = isNaN(c) ? '—' : (c > 0 ? '▲ ' : c < 0 ? '▼ ' : '') + Math.abs(c).toFixed(2) + '%';
+        h += '<div class="mkt" title="' + esc(m.as_of || '') + '"><div class="n">' + esc(m.name) + '</div><div class="v">' + esc(m.value) + '</div><div class="c ' + cls + '">' + ct + '</div></div>';
+      });
+      h += '</div>';
+    }
+
+    if (b.top && b.top.length) {
+      h += '<div class="tldr"><h2>Today in 30 seconds</h2><ol>';
+      b.top.forEach(function (t) {
+        h += '<li><a href="#' + esc(t.section || '') + '">' + esc(t.text) + '</a>' + (t.section ? '<span class="tag">' + esc(t.section) + '</span>' : '') + '</li>';
+      });
+      h += '</ol></div>';
+    }
+
+    var secs = (b.sections || []).filter(function (s) { return s.items && s.items.length; });
+    h += '<nav class="jump">' + secs.map(function (s) { return '<a href="#' + esc(s.id) + '">' + esc(s.title) + '</a>'; }).join('') + '</nav>';
+    secs.forEach(function (s) {
+      h += '<section class="cat" id="' + esc(s.id) + '"><h2>' + esc(s.title) + '</h2>';
+      s.items.forEach(function (it) {
+        h += '<details class="item"><summary><div class="hl">' + esc(it.headline) + '</div><p class="sum">' + esc(it.summary) + '</p></summary>';
+        if (it.why) h += '<p class="why"><b>Why it matters:</b> ' + esc(it.why) + '</p>';
+        if (it.disputed) h += '<p class="disputed"><b>Disputed / unclear:</b> ' + esc(it.disputed) + '</p>';
+        h += '<p class="src">Sources: ' + (it.sources || []).map(function (x) {
+          return '<a href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="noopener">' + esc(x.name) + '</a>';
+        }).join('<span class="sep">·</span>') + '</p></details>';
+      });
+      h += '</section>';
+    });
+    main.innerHTML = h;
+  }
+
+  function loadArchive(current) {
+    fetch(nocache('data/index.json')).then(function (r) { return r.json(); }).then(function (idx) {
+      var sel = document.getElementById('archive');
+      sel.innerHTML = (idx.dates || []).map(function (d) {
+        return '<option value="' + esc(d) + '"' + (d === current ? ' selected' : '') + '>' + esc(d) + '</option>';
+      }).join('');
+      sel.onchange = function () { location.search = '?d=' + encodeURIComponent(sel.value); };
+    }).catch(function () {});
+  }
+
+  var url = wanted && /^\d{4}-\d{2}-\d{2}$/.test(wanted) ? 'data/' + wanted + '.json' : 'data/latest.json';
+  fetch(nocache(url)).then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(function (b) { render(b); loadArchive(b.date); })
+    .catch(function () {
+      document.getElementById('dateline').textContent = '';
+      main.innerHTML = '<p class="empty">No brief published yet. The first one arrives with the next morning run.</p>';
+      loadArchive(null);
+    });
+})();
+</script>
+</body>
+</html>

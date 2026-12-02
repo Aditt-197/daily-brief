@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Validate a day's brief JSON and publish it.
+
+Usage: python3 scripts/publish.py data/YYYY-MM-DD.json
+
+On success: copies it to data/latest.json and adds the date to data/index.json.
+On failure: prints every problem and exits 1 so the agent fixes the file and retries.
+"""
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+SECTION_IDS = {"tech", "finance", "politics", "world", "science"}
+
+# Words that usually signal judgement rather than fact. Hits are errors unless
+# they appear inside a direct quote ("...").
+LOADED = [
+    "shocking", "stunning", "slammed", "slams", "blasted", "blasts", "destroyed",
+    "eviscerated", "outrageous", "disastrous", "catastrophic", "radical", "extremist",
+    "far-left", "far-right", "controversial", "embattled", "brazen", "chaos", "chaotic",
+    "historic", "unprecedented", "massive", "huge", "devastating", "alarming",
+    "landmark", "bombshell", "explosive", "scathing", "furious", "baseless", "debunked",
+    "clearly", "obviously", "of course", "unfortunately", "fortunately", "sadly",
+    "experts warn", "critics say", "many believe", "some say",
+]
+OPINION_URL = re.compile(r"/(opinion|opinions|commentary|editorial|editorials|op-ed|oped|analysis|perspective|blogs?)/", re.I)
+
+
+def check(b, path):
+    errs = []
+    date = b.get("date", "")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+        errs.append("date must be YYYY-MM-DD")
+    elif path.stem != date:
+        errs.append(f"file name {path.name} does not match date {date}")
+    if not b.get("generated_at"):
+        errs.append("generated_at missing (ISO 8601 with timezone)")
+
+    top = b.get("top") or []
+    if not 3 <= len(top) <= 6:
+        errs.append(f"top must have 3-6 items (has {len(top)})")
+    for i, t in enumerate(top):
+        if not t.get("text"):
+            errs.append(f"top[{i}].text empty")
+        if t.get("section") not in SECTION_IDS:
+            errs.append(f"top[{i}].section must be one of {sorted(SECTION_IDS)}")
+
+    for i, m in enumerate(b.get("markets") or []):
+        for k in ("name", "value"):
+            if not m.get(k):
+                errs.append(f"markets[{i}].{k} empty")
+        if not isinstance(m.get("change_pct"), (int, float)):
+            errs.append(f"markets[{i}].change_pct must be a number")
+
+    sections = b.get("sections") or []
+    ids = [s.get("id") for s in sections]
+    for sid in SECTION_IDS - set(ids):
+        errs.append(f"missing section '{sid}'")
+    for s in sections:
+        items = s.get("items") or []
+        if not 2 <= len(items) <= 6:
+            errs.append(f"section {s.get('id')}: needs 2-6 items (has {len(items)})")
+        for j, it in enumerate(items):
+            where = f"{s.get('id')}[{j}]"
+            hl = it.get("headline", "")
+            if not hl:
+                errs.append(f"{where}: headline empty")
+            elif len(hl.split()) > 14:
+                errs.append(f"{where}: headline over 14 words")
+            if not it.get("summary"):
+                errs.append(f"{where}: summary empty")
+            srcs = it.get("sources") or []
+            outlets = {(x.get("name") or "").strip().lower() for x in srcs}
+            if len(outlets) < 2:
+                errs.append(f"{where}: needs at least 2 different outlets")
+            for x in srcs:
+                u = x.get("url", "")
+                if urlparse(u).scheme not in ("http", "https"):
+                    errs.append(f"{where}: bad url {u!r}")
+                elif OPINION_URL.search(u):
+                    errs.append(f"{where}: looks like an opinion/analysis URL: {u}")
+            text = " ".join(str(it.get(k, "")) for k in ("headline", "summary", "why", "disputed"))
+            unquoted = re.sub(r"[\"“][^\"”]*[\"”]", "", text).lower()
+            for w in LOADED:
+                if re.search(r"\b" + re.escape(w) + r"\b", unquoted):
+                    errs.append(f"{where}: loaded word '{w}' (rephrase neutrally or quote the speaker)")
+    return errs
+
+
+def main():
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    path = Path(sys.argv[1]).resolve()
+    try:
+        b = json.loads(path.read_text())
+    except Exception as e:
+        print(f"INVALID JSON: {e}")
+        sys.exit(1)
+    errs = check(b, path)
+    if errs:
+        print("NOT PUBLISHED. Fix these and run again:")
+        for e in errs:
+            print(" -", e)
+        sys.exit(1)
+
+    shutil.copyfile(path, DATA / "latest.json")
+    idx_path = DATA / "index.json"
+    idx = json.loads(idx_path.read_text()) if idx_path.exists() else {"dates": []}
+    dates = set(idx.get("dates", [])) | {b["date"]}
+    idx["dates"] = sorted(dates, reverse=True)
+    idx_path.write_text(json.dumps(idx, indent=2) + "\n")
+    n = sum(len(s["items"]) for s in b["sections"])
+    print(f"PUBLISHED {b['date']}: {n} stories, {len(b.get('markets') or [])} market tiles")
+
+
+if __name__ == "__main__":
+    main()
