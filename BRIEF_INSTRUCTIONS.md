@@ -18,17 +18,18 @@ How to use it:
 - A single-outlet headline can be used only if you find a second independent outlet for it (WebSearch).
 - Use only links that appear in this file or in WebSearch results.
 
-Cover these five sections:
+Cover these six sections:
 
 | id | title | What belongs here |
 |---|---|---|
 | `tech` | Tech | Big tech companies, AI, chips, cybersecurity, major product or regulatory news |
 | `finance` | Finance & Markets | Markets, central banks, economic data, major corporate earnings or deals |
 | `politics` | US Politics | Federal government, Congress, courts, elections, major state-level actions |
-| `world` | World | International events, conflicts, diplomacy, elections abroad. Include Canada when significant. |
+| `canada` | Canada | Canadian federal and provincial politics, Parliament, courts, elections, and major national news |
+| `world` | World | International events, conflicts, diplomacy, elections abroad (not the US or Canada) |
 | `science` | Science & Health | Research, public health, space, climate/environment data |
 
-For each story, cite **at least two independent outlets**, and cite **every outlet in the event that covered it, one link per outlet, up to 8**. The page shows "Covered by N outlets · Left / Center / Right" based on exactly the outlets you cite, so citing all of them gives an accurate picture. Set `outlet_count` to the number of distinct outlets in the event, even if it's more than 8. For politics, compare how outlets that lean left (NYT, Guardian) and right (Fox News, WSJ, NY Post, Washington Examiner) covered the same event, and write only what they agree on as fact. Never use opinion, editorial, column, or analysis pieces.
+For each story, cite **at least two independent outlets**, and cite **every outlet in the event that covered it, one link per outlet, up to 8**. The page shows "Covered by N outlets · Left / Center / Right" based on exactly the outlets you cite, so citing all of them gives an accurate picture. Set `outlet_count` to the number of distinct outlets in the event, even if it's more than 8. For politics, compare how outlets that lean left (NYT, Guardian; in Canada, Toronto Star, The Tyee) and right (Fox News, WSJ, NY Post, Washington Examiner; in Canada, Toronto Sun, True North) covered the same event, and write only what they agree on as fact. Never use opinion, editorial, column, or analysis pieces.
 
 **Use WebSearch only to fill gaps:** to find a second outlet for an important story that only one feed covered, or when a section is thin. Don't put the year or full date in search queries (the index matches old pages); use words like "today" or "latest" and check result dates yourself. Don't retry a site that WebFetch can't reach.
 
@@ -108,7 +109,7 @@ Write `data/YYYY-MM-DD.json` (today's date in America/Toronto) with exactly this
 }
 ```
 
-`sections` must contain all five ids in the order of the table above. `sources_consulted` is the number of outlets in the events file header. Source `name`s must match the outlet names in `feeds.txt` exactly (e.g. "New York Times", "Fox News") so their lean is recognized. Don't add a `coverage` field: `publish.py` calculates it.
+`sections` must contain all six ids in the order of the table above. `sources_consulted` is the number of outlets in the events file header. Source `name`s must match the outlet names in `feeds.txt` exactly (e.g. "New York Times", "Fox News") so their lean is recognized. Don't add a `coverage` field: `publish.py` calculates it.
 
 Every source URL must be a real article URL that you saw in search results or fetched. Never invent or reconstruct a URL.
 

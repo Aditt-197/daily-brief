@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_news import outlet_leans  # noqa: E402
 DATA = ROOT / "data"
-SECTION_IDS = {"tech", "finance", "politics", "world", "science"}
+SECTION_IDS = {"tech", "finance", "politics", "canada", "world", "science"}
 
 # Words that usually signal judgement rather than fact. Hits are errors unless
 # they appear inside a direct quote ("...").

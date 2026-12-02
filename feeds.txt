@@ -6,7 +6,7 @@
 # spirit of AllSides / Ad Fontes media-bias charts. Edit them if you disagree.
 # They power the "Covered by: left / center / right" marker on each story.
 #
-# section hint: top, tech, finance, politics, world, science.
+# section hint: top, tech, finance, politics (US), canada, world, science.
 # Every domain here must be allowed in the cloud environment's network settings.
 
 # --- Broad / public broadcasters ---
@@ -65,10 +65,23 @@ Federal Reserve | - | finance | https://www.federalreserve.gov/feeds/press_all.x
 Bank of Canada | - | finance | https://www.bankofcanada.ca/content_type/press-releases/feed/
 
 # --- Canada ---
-Globe and Mail | center | world | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/
-Globe and Mail | center | world | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/
+# (CBC is not included: its feeds block automated readers. National Post has no working feed.)
+CTV News | center | canada | https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml
+CTV News | center | canada | https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml
+Global News | center | canada | https://globalnews.ca/politics/feed/
+Global News | center | canada | https://globalnews.ca/canada/feed/
+Globe and Mail | center | canada | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/
+Globe and Mail | center | canada | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/
 Globe and Mail | center | finance | https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/
-Global News | center | world | https://globalnews.ca/feed/
+CityNews | center | canada | https://toronto.citynews.ca/feed/
+iPolitics | center | canada | https://www.ipolitics.ca/feed/
+Maclean's | center | canada | https://macleans.ca/feed/
+Toronto Star | left | canada | https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc
+The Tyee | left | canada | https://thetyee.ca/rss2.xml
+Toronto Sun | right | canada | https://torontosun.com/category/news/national/feed/
+True North | right | canada | https://tnc.news/feed/
+Prime Minister of Canada | - | canada | https://www.pm.gc.ca/en/news.rss
+BNN Bloomberg | center | finance | https://www.bnnbloomberg.ca/arc/outboundfeeds/rss/?outputType=xml
 
 # --- Tech ---
 The Verge | - | tech | https://www.theverge.com/rss/index.xml

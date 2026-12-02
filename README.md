@@ -1,6 +1,6 @@
 # Daily Brief
 
-A neutral, fact-only morning news summary covering Tech, Finance & Markets, US Politics, World, and Science & Health.
+A neutral, fact-only morning news summary covering Tech, Money & Business, US Politics, Canada, World, and Science & Health.
 
 **Read it:** https://aditt-197.github.io/daily-brief/
 
@@ -37,7 +37,7 @@ The routine runs on your Claude plan's usage. There's no separate API key or bil
 The routine reads RSS feeds listed in `feeds.txt`. In the cloud environment's network settings (Custom), allow these domains:
 
 ```
-api.axios.com feeds.arstechnica.com feeds.bbci.co.uk feeds.content.dowjones.io feeds.foxbusiness.com feeds.npr.org feeds.washingtonpost.com globalnews.ca moxie.foxbusiness.com moxie.foxnews.com nypost.com rss.dw.com rss.nytimes.com rss.politico.com techcrunch.com thehill.com www.aljazeera.com www.bankofcanada.ca www.cnbc.com www.federalreserve.gov www.france24.com www.ft.com www.nasa.gov www.nature.com www.science.org www.sciencedaily.com www.statnews.com www.theglobeandmail.com www.theguardian.com www.theverge.com www.washingtonexaminer.com www.wired.com
+api.axios.com feeds.arstechnica.com feeds.bbci.co.uk feeds.content.dowjones.io feeds.foxbusiness.com feeds.npr.org feeds.washingtonpost.com globalnews.ca macleans.ca moxie.foxbusiness.com moxie.foxnews.com nypost.com rss.dw.com rss.nytimes.com rss.politico.com techcrunch.com thehill.com thetyee.ca tnc.news toronto.citynews.ca torontosun.com www.aljazeera.com www.bankofcanada.ca www.bnnbloomberg.ca www.cnbc.com www.ctvnews.ca www.federalreserve.gov www.france24.com www.ft.com www.ipolitics.ca www.nasa.gov www.nature.com www.pm.gc.ca www.science.org www.sciencedaily.com www.statnews.com www.theglobeandmail.com www.theguardian.com www.thestar.com www.theverge.com www.washingtonexaminer.com www.wired.com
 ```
 
 If you add a feed with a new domain, add that domain too.
