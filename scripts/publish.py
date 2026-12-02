@@ -63,8 +63,8 @@ def check(b, path):
         errs.append(f"missing section '{sid}'")
     for s in sections:
         items = s.get("items") or []
-        if not 2 <= len(items) <= 6:
-            errs.append(f"section {s.get('id')}: needs 2-6 items (has {len(items)})")
+        if not 1 <= len(items) <= 6:
+            errs.append(f"section {s.get('id')}: needs 1-6 items (has {len(items)})")
         for j, it in enumerate(items):
             where = f"{s.get('id')}[{j}]"
             hl = it.get("headline", "")

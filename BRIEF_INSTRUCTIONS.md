@@ -18,9 +18,17 @@ Search widely. Check outlets from `sources.md`, and for every candidate story fi
 
 Never use opinion, editorial, column, or analysis pieces as sources.
 
+### Research strategy (be persistent: expect 25–50 searches)
+
+- **Don't put the year or full date in search queries.** The search engine matches old pages on dates. Use recency words instead: "today", "this morning", "latest", "breaking", or a weekday ("Fed Tuesday"). Then check each result's date yourself and discard anything older than ~36 hours.
+- Search per section and per outlet, e.g. `site:reuters.com markets`, `site:apnews.com politics`, `site:theverge.com`, `stock market today`, `Supreme Court ruling today`, `Bank of Canada`.
+- For each candidate story, run a second search on its key nouns (e.g. "Nexperia Netherlands China") to find more outlets covering it.
+- Search result titles, snippets and URLs count as evidence for sourcing. You don't have to fetch every page. If WebFetch fails for a site (blocked or not allowed), don't retry that site; keep going with WebSearch alone.
+- **Never give up after a few failed attempts.** Only stop without publishing if, after at least 25 searches, you still can't find 2 or more sourced stories in at least 3 sections. Otherwise publish what you have. A section with fewer items is fine (minimum 1 item; set its items to the best you could confirm).
+
 ## 2. Choose
 
-- 3–5 stories per section (minimum 2 if it was genuinely a slow day).
+- 3–5 stories per section (fewer only if you genuinely could not confirm more).
 - Rank by real-world importance: how many outlets covered it and how many people it affects. Do not rank by outrage or engagement.
 - Skip celebrity gossip, sports (unless it is a major news event), and product reviews.
 - Pick the 5 most important stories overall for `top` ("Today in 30 seconds"). Write them as one plain sentence each, max ~20 words.
