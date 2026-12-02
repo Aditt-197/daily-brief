@@ -34,10 +34,10 @@ The routine runs on your Claude plan's usage. There's no separate API key or bil
 
 ## Cloud network access
 
-The routine reads RSS feeds listed in `feeds.txt` and market prices from Yahoo Finance. In the cloud environment's network settings (Custom), allow these domains:
+The routine reads RSS feeds listed in `feeds.txt`. In the cloud environment's network settings (Custom), allow these domains:
 
 ```
-api.axios.com feeds.arstechnica.com feeds.bbci.co.uk feeds.content.dowjones.io feeds.foxbusiness.com feeds.npr.org feeds.washingtonpost.com globalnews.ca moxie.foxbusiness.com moxie.foxnews.com nypost.com query1.finance.yahoo.com rss.dw.com rss.nytimes.com rss.politico.com techcrunch.com thehill.com www.aljazeera.com www.bankofcanada.ca www.cnbc.com www.federalreserve.gov www.france24.com www.ft.com www.nasa.gov www.nature.com www.science.org www.sciencedaily.com www.statnews.com www.theglobeandmail.com www.theguardian.com www.theverge.com www.washingtonexaminer.com www.wired.com
+api.axios.com feeds.arstechnica.com feeds.bbci.co.uk feeds.content.dowjones.io feeds.foxbusiness.com feeds.npr.org feeds.washingtonpost.com globalnews.ca moxie.foxbusiness.com moxie.foxnews.com nypost.com rss.dw.com rss.nytimes.com rss.politico.com techcrunch.com thehill.com www.aljazeera.com www.bankofcanada.ca www.cnbc.com www.federalreserve.gov www.france24.com www.ft.com www.nasa.gov www.nature.com www.science.org www.sciencedaily.com www.statnews.com www.theglobeandmail.com www.theguardian.com www.theverge.com www.washingtonexaminer.com www.wired.com
 ```
 
 If you add a feed with a new domain, add that domain too.

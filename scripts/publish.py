@@ -49,15 +49,10 @@ def check(b, path):
     for i, t in enumerate(top):
         if not t.get("text"):
             errs.append(f"top[{i}].text empty")
+        elif len(t["text"].split()) > 18:
+            errs.append(f"top[{i}].text over 18 words: shorten it")
         if t.get("section") not in SECTION_IDS:
             errs.append(f"top[{i}].section must be one of {sorted(SECTION_IDS)}")
-
-    for i, m in enumerate(b.get("markets") or []):
-        for k in ("name", "value"):
-            if not m.get(k):
-                errs.append(f"markets[{i}].{k} empty")
-        if not isinstance(m.get("change_pct"), (int, float)):
-            errs.append(f"markets[{i}].change_pct must be a number")
 
     cal = b.get("calendar") or []
     if len(cal) > 8:
@@ -82,10 +77,18 @@ def check(b, path):
             hl = it.get("headline", "")
             if not hl:
                 errs.append(f"{where}: headline empty")
-            elif len(hl.split()) > 14:
-                errs.append(f"{where}: headline over 14 words")
-            if not it.get("summary"):
-                errs.append(f"{where}: summary empty")
+            elif len(hl.split()) > 10:
+                errs.append(f"{where}: headline over 10 words")
+            pts = it.get("bullets") or []
+            if not 2 <= len(pts) <= 3:
+                errs.append(f"{where}: needs 2-3 bullets (has {len(pts)})")
+            for k, pt in enumerate(pts):
+                n = len(str(pt).split())
+                if n > 18:
+                    errs.append(f"{where}: bullet {k + 1} has {n} words (max 18), split or shorten")
+            for k in ("why", "disputed"):
+                if it.get(k) and len(it[k].split()) > 25:
+                    errs.append(f"{where}: '{k}' over 25 words")
             srcs = it.get("sources") or []
             outlets = {(x.get("name") or "").strip().lower() for x in srcs}
             if len(outlets) < 2:
@@ -96,7 +99,7 @@ def check(b, path):
                     errs.append(f"{where}: bad url {u!r}")
                 elif OPINION_URL.search(u):
                     errs.append(f"{where}: looks like an opinion/analysis URL: {u}")
-            text = " ".join(str(it.get(k, "")) for k in ("headline", "summary", "why", "disputed"))
+            text = " ".join([str(it.get(k, "")) for k in ("headline", "why", "disputed")] + [str(x) for x in pts])
             unquoted = re.sub(r"[\"“][^\"”]*[\"”]", "", text).lower()
             for w in LOADED:
                 if re.search(r"\b" + re.escape(w) + r"\b", unquoted):
@@ -145,7 +148,7 @@ def main():
     idx["dates"] = sorted(dates, reverse=True)
     idx_path.write_text(json.dumps(idx, indent=2) + "\n")
     n = sum(len(s["items"]) for s in b["sections"])
-    print(f"PUBLISHED {b['date']}: {n} stories, {len(b.get('markets') or [])} market tiles")
+    print(f"PUBLISHED {b['date']}: {n} stories, {len(b.get('calendar') or [])} calendar items")
 
 
 if __name__ == "__main__":
