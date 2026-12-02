@@ -1,67 +1,65 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T12:40:00-05:00",
- "sources_consulted": 31,
+ "generated_at": "2026-12-02T14:35:00-05:00",
+ "sources_consulted": 41,
  "top": [
   {
-   "text": "Nvidia CEO Jensen Huang faced 12 hours of closed-door questions from House lawmakers.",
+   "text": "Nvidia CEO Jensen Huang faced 12 hours of closed-door questions from lawmakers.",
    "section": "tech"
   },
   {
-   "text": "Investor Warren Buffett died at 96 after leading Berkshire Hathaway for over 60 years.",
+   "text": "Investor Warren Buffett died at 96, Berkshire Hathaway said.",
    "section": "finance"
   },
   {
-   "text": "Congress passed a bill letting Epstein survivors sue the Justice Department for records.",
+   "text": "Congress passed a second Epstein files bill, now headed to President Trump.",
    "section": "politics"
   },
   {
-   "text": "The Supreme Court heard challenges to state bans on AR-15-style rifles.",
+   "text": "The Supreme Court heard arguments on state bans of AR-15-style rifles.",
    "section": "politics"
   },
   {
-   "text": "Russian strikes killed people in Kyiv and Kharkiv as NATO ministers met.",
+   "text": "Russian drone attacks killed at least eight people in Kyiv, Ukraine said.",
    "section": "world"
   }
  ],
  "calendar": [
   {
    "when": "Today",
-   "what": "Supreme Court hears arguments on AR-15-style rifle bans",
+   "what": "Nvidia general counsel Tim Teter gives closed-door testimony to Congress",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+    },
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46"
     }
    ]
   },
   {
    "when": "Today",
-   "what": "Nvidia general counsel Tim Teter faces closed-door House questions",
+   "what": "Transportation Secretary Sean Duffy testifies to the Senate on the FAA ground stop",
    "sources": [
     {
-     "name": "Globe and Mail",
-     "url": "https://www.theglobeandmail.com/business/article-nvidia-general-counsel-tim-teter-to-face-questions-from-us-lawmakers/"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6254606-duffy-admits-faa-oversight-failure/"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/transportation/2026/12/02/duffy-faces-senate-skepticism-he-deflects-blame-ground-stop/"
     }
    ]
   },
   {
-   "when": "Today",
-   "what": "Sen. Bernie Sanders to call AI a national emergency on the Senate floor",
+   "when": "Afternoon",
+   "what": "House vote on a Republican procedural rule, in limbo over a stock-trading ban",
    "sources": [
     {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency"
-    }
-   ]
-  },
-  {
-   "when": "Today",
-   "what": "NATO foreign ministers meet in Brussels",
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/house/6254450-gop-stock-trading-ban-vote/"
     }
    ]
   }
@@ -72,15 +70,15 @@
    "title": "Tech",
    "items": [
     {
-     "headline": "Nvidia CEO Jensen Huang questioned by Congress",
+     "headline": "Nvidia CEO Huang questioned by Congress for 12 hours",
      "bullets": [
-      "Huang spent about 12 hours in a closed-door House interview Tuesday.",
-      "He said he does not believe he gave sensitive information to Alice Huang, an alleged Chinese spy.",
-      "A Republican committee chair accused him of \"willful blindness\"."
+      "Jensen Huang told lawmakers he does not believe he gave sensitive information to Alice Huang.",
+      "Lawmakers are examining whether Nvidia AI chips reached China through smuggling.",
+      "A top Republican accused him of \"wilful blindness\" after the closed-door interview."
      ],
-     "why": "The questions cover whether banned AI chips reached China and how the US government handled sales.",
+     "why": "",
      "disputed": "",
-     "outlet_count": 14,
+     "outlet_count": 17,
      "sources": [
       {
        "name": "Axios",
@@ -99,20 +97,20 @@
        "url": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang"
       },
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/congress-turns-heat-nvidia-top-lawyer-faces-questions-suspected-chinese-spy-ties"
-      },
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900"
-      },
-      {
        "name": "Wall Street Journal",
        "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168"
       },
       {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle"
+      },
+      {
        "name": "New York Post",
-       "url": "https://nypost.com/2026/12/02/us-news/jensen-huang-surprises-nvidias-gtc-conference-in-dc-after-grueling-12-hour-testimony-on-chinese-spy-scandal/"
+       "url": "https://nypost.com/2026/12/02/us-news/nvidia-boss-jensen-huang-slinks-back-onto-capitol-hill-for-mystery-powwow-with-incoming-intel-chair-jim-himes/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-nvidia-ceo-jensen-huang-on-capitol-hill-again-on-wednesday-morning/"
       }
      ],
      "coverage": {
@@ -123,20 +121,42 @@
      }
     },
     {
-     "headline": "Anthropic publishes encryption-breaking research, but only in theory",
+     "headline": "Google launches faster Gemini 4 Live voice model",
      "bullets": [
-      "Anthropic announced a theoretical result on cracking the codes that secure online data.",
-      "Ars Technica said the new algorithm is impractical to use today.",
-      "The announcement followed days of rumors that AI firms had broken encryption."
+      "Google says Gemini 4 Live responds three times faster than the previous version.",
+      "It also released Gemini 4 Live Translate."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 2,
      "sources": [
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html"
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
       },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Anthropic publishes paper on new encryption-cracking algorithm",
+     "bullets": [
+      "Anthropic announced an algorithm that its AI helped use against encryption.",
+      "Ars Technica reports the algorithm is currently wildly impractical.",
+      "The Guardian advised readers not to panic."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
       {
        "name": "Ars Technica",
        "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
@@ -147,17 +167,43 @@
       }
      ],
      "coverage": {
-      "left": 2,
+      "left": 1,
       "center": 0,
       "right": 0,
       "unrated": 1
      }
     },
     {
-     "headline": "Uber and Motional start driverless taxi rides in Las Vegas",
+     "headline": "Instagram limits unlabeled realistic AI content",
+     "bullets": [
+      "Meta said Instagram will not recommend realistic AI content that lacks a label.",
+      "AI content that could pass as a real photo needs an AI disclosure."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Uber adds driverless Motional rides in Las Vegas",
      "bullets": [
       "Motional, majority-owned by Hyundai, launched a fully driverless service through Uber.",
-      "Las Vegas now has three robotaxi services, joining Zoox and Waymo."
+      "Las Vegas now has three robotaxi services, including Zoox and Waymo."
      ],
      "why": "",
      "disputed": "",
@@ -182,63 +228,6 @@
       "right": 0,
       "unrated": 2
      }
-    },
-    {
-     "headline": "Parents in eight states sue Google over Gemini",
-     "bullets": [
-      "The federal class-action suit asks to remove Gemini tools from classroom products.",
-      "It seeks no money and calls for an investigation, the Guardian reported.",
-      "The parents say millions of students use the products."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/01/business/parents-sue-google-amid-ai-takeover-in-schools/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "OpenAI adds Dots agent to ChatGPT Plus",
-     "bullets": [
-      "OpenAI said Dots AI agents are now available to Plus subscribers.",
-      "The company also redesigned the ChatGPT mobile app with a tab for Dots."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
-      },
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 0,
-      "right": 0,
-      "unrated": 2
-     }
     }
    ]
   },
@@ -249,13 +238,13 @@
     {
      "headline": "Investor Warren Buffett dies at 96",
      "bullets": [
-      "Buffett led Berkshire Hathaway for more than 60 years, the Guardian reported.",
-      "He built it from a textile firm into a $1.1 trillion company.",
-      "Greg Abel is CEO, and Buffett's son Howard is board chair."
+      "Berkshire Hathaway said Warren Buffett died Tuesday at 96.",
+      "He led Berkshire for more than 60 years and built it into a $1.1-trillion company.",
+      "The Associated Press reported little is expected to change at Berkshire right away."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 12,
+     "outlet_count": 15,
      "sources": [
       {
        "name": "NPR",
@@ -266,10 +255,6 @@
        "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
       },
       {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary"
-      },
-      {
        "name": "BBC",
        "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko"
       },
@@ -278,16 +263,20 @@
        "url": "https://www.wsj.com/finance/investing/warren-buffett-tribute-video-20c6dc84"
       },
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
-      },
-      {
        "name": "Fox Business",
        "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
       },
       {
        "name": "New York Post",
        "url": "https://nypost.com/2026/12/01/business/legendary-investor-warren-buffett-dead-at-96/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-warren-buffett-dead-obit-berkshire-hathaway/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
       }
      ],
      "coverage": {
@@ -298,72 +287,46 @@
      }
     },
     {
-     "headline": "ADP says US employers added 76,000 jobs in November",
+     "headline": "BMO and Scotiabank report higher quarterly profits",
      "bullets": [
-      "The figure was below economists' forecast of 80,000 jobs.",
-      "October's number was revised down to 67,000."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210"
-      },
-      {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/economy/private-sector-added-76000-jobs-november-below-expectations-adp-says"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 1,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Ford to end car production in Germany in 2028",
-     "bullets": [
-      "Ford said it will stop making cars in Cologne in mid-2028.",
-      "About 2,300 jobs are affected.",
-      "Ford cited high costs and competition from Chinese rivals."
+      "Scotiabank said fourth-quarter profit rose and it set aside less for loan losses.",
+      "BMO beat profit estimates and raised its dividend.",
+      "Both banks flagged pressure on some mortgage customers."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444"
-      },
-      {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/video-ford-quits-germany-another-crisis-point-for-europes-auto-sector/"
+       "url": "https://www.theglobeandmail.com/business/article-bmo-fourth-quarter-results-earnings-december-2026/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12175201/bmo-scotiabank-earnings-mortgages/"
       }
      ],
      "coverage": {
-      "left": 1,
-      "center": 2,
+      "left": 0,
+      "center": 3,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Ford recalls about 704,000 US vehicles over carbon monoxide risk",
+     "headline": "Ford recalls about 704,000 SUVs over carbon monoxide risk",
      "bullets": [
-      "The recall covers 2020 to 2022 Escape and 2021 to 2024 Bronco Sport SUVs.",
-      "The Wall Street Journal reported two deaths from carbon monoxide poisoning.",
-      "Ford said some drivers reported headaches, dizziness and fainting."
+      "The recall covers 2020-2022 Escape and 2021-2024 Bronco Sport SUVs.",
+      "A cracked exhaust defect can let carbon monoxide into the cabin.",
+      "Regulators said the defect may be linked to two deaths."
      ],
      "why": "",
-     "disputed": "",
-     "outlet_count": 3,
+     "disputed": "Al Jazeera reports nearly 800,000 SUVs. Other outlets report 704,152 in the US.",
+     "outlet_count": 5,
      "sources": [
       {
        "name": "Wall Street Journal",
@@ -374,23 +337,65 @@
        "url": "https://nypost.com/2026/12/02/business/ford-recalls-over-704000-us-vehicles-due-to-potential-carbon-monoxide-leak-in-the-cabin/"
       },
       {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12175342/ford-escape-bronco-sport-recalls-carbon-monoxide/"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/lifestyle/ford-recalls-escape-bronco-sport-suvs-carbon-monoxide-risk"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 1,
+      "left": 2,
+      "center": 1,
+      "right": 2,
       "unrated": 0
      }
     },
     {
-     "headline": "Scotiabank and BMO report higher quarterly profits",
+     "headline": "Ford to end car production in Germany",
      "bullets": [
-      "Both Canadian banks reported fourth-quarter profit increases.",
-      "BMO raised its dividend, the Wall Street Journal reported.",
-      "Scotiabank's CEO flagged cybersecurity concerns."
+      "Ford will end vehicle production at its Cologne factory in June 2028.",
+      "About 2,300 jobs are affected.",
+      "Ford cited high labour and energy costs and Chinese competition."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/ford-to-end-a-century-of-auto-production-in-germany-citing-high-costs-and-chinese-competition/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/world/video-ford-quits-germany-another-crisis-point-for-europes-auto-sector/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Telus sells health unit for about $725 million",
+     "bullets": [
+      "Telus agreed to sell its retirement and benefits business to Birch Hill Equity Partners.",
+      "The Globe and Mail called it the first step in CEO Victor Dodig's plan to sell assets."
      ],
      "why": "",
      "disputed": "",
@@ -398,11 +403,11 @@
      "sources": [
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-bmo-fourth-quarter-results-earnings-december-2026/"
+       "url": "https://www.theglobeandmail.com/business/article-telus-sells-health-unit-to-private-equity-fund-birch-hill/"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee"
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/telus-selling-telus-healths-retirement-and-benefits-business-to-private-equity-firm/"
       }
      ],
      "coverage": {
@@ -421,13 +426,13 @@
     {
      "headline": "Congress passes second Epstein files bill",
      "bullets": [
-      "The House passed the bill Tuesday, and the Senate passed it unanimously Wednesday.",
-      "It lets survivors and state prosecutors sue the Justice Department over withheld records.",
-      "Rank-and-file Republicans joined Democrats in the House vote, the New York Times reported."
+      "The Senate passed the bill unanimously Wednesday after the House passed it Tuesday.",
+      "It lets survivors and states sue the Justice Department over withheld files.",
+      "President Trump has not said whether he will sign it."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 6,
+     "outlet_count": 11,
      "sources": [
       {
        "name": "Axios",
@@ -435,41 +440,49 @@
       },
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
       },
       {
        "name": "New York Times",
        "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
       },
       {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
+      },
+      {
        "name": "Wall Street Journal",
        "url": "https://www.wsj.com/politics/policy/house-passes-bill-promising-more-access-to-epstein-files-2932cc39"
       },
       {
-       "name": "Washington Examiner",
-       "url": "https://www.washingtonexaminer.com/news/senate/4820244/senate-unanimously-pass-epstein-file-disclosure-bill/"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii"
       },
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/justice/4820124/epstein-files-transparency-act-2-what-to-know/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/02/us-news/congress-sends-trump-second-jeffrey-epstein-transparency-bill-to-compel-further-disclosures/"
       }
      ],
      "coverage": {
-      "left": 2,
+      "left": 3,
       "center": 2,
-      "right": 2,
+      "right": 3,
       "unrated": 0
      }
     },
     {
-     "headline": "Supreme Court hears challenge to AR-15-style rifle bans",
+     "headline": "Supreme Court hears AR-15 ban challenges",
      "bullets": [
-      "The justices heard cases on bans in Connecticut and Cook County, Illinois.",
-      "The cases test how far the court's 2022 Bruen gun ruling reaches."
+      "The justices heard arguments on bans in Cook County, Illinois, and Connecticut.",
+      "The Hill said it was the court's first oral arguments on assault weapons bans."
      ],
-     "why": "A ruling could decide whether states can ban these rifles.",
-     "disputed": "",
-     "outlet_count": 6,
+     "why": "",
+     "disputed": "Outlets differ on the justices' leaning. Washington Post and Washington Examiner say skeptical of the bans. The Hill and Guardian say split.",
+     "outlet_count": 8,
      "sources": [
       {
        "name": "NPR",
@@ -484,34 +497,89 @@
        "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know"
+       "name": "The Hill",
+       "url": "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4819893/supreme-court-appears-likely-to-strike-down-pair-of-assault-weapons-bans/"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6253966-state-bans-assault-weapons-supreme-court-arguments-live-discussion/"
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates"
       }
      ],
      "coverage": {
       "left": 4,
-      "center": 1,
-      "right": 1,
+      "center": 2,
+      "right": 2,
       "unrated": 0
      }
     },
     {
-     "headline": "Congress sends energy permitting bill to Trump",
+     "headline": "Lutnick to testify in private on Nvidia chip exports",
      "bullets": [
-      "The House passed a bill to speed approval of energy and other building projects.",
-      "It covers both clean energy and fossil fuel projects.",
-      "House Democrats split on the vote, the Wall Street Journal reported."
+      "Commerce Secretary Howard Lutnick will appear before the Senate Banking Committee.",
+      "Chair Tim Scott agreed to hold it behind closed doors.",
+      "Critics from both parties want a public hearing, the Wall Street Journal reported."
      ],
      "why": "",
-     "disputed": "NPR reports the bill weakens some environmental laws and split environmental groups. Fox News says Trump promised lower electric bills.",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6254542-lutnick-agrees-transcribed-banking-hearing/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/2/white-house-lutnick-to-testify-at-rescheduled-us-senate-panel-hearing"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/02/business/commerce-secretary-howard-lutnick-will-appear-before-senate-after-trying-to-back-out-committee-says/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/plan-for-lutnick-to-give-closed-door-nvidia-briefing-angers-some-lawmakers-ecd3b971"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "House sends energy permitting bill to Trump",
+     "bullets": [
+      "The bipartisan bill aims to cut permit times for energy and infrastructure projects.",
+      "It covers both clean energy and fossil fuel projects.",
+      "NPR and the Wall Street Journal reported it split Democrats and environmental groups."
+     ],
+     "why": "",
+     "disputed": "",
      "outlet_count": 4,
      "sources": [
       {
@@ -539,84 +607,216 @@
      }
     },
     {
-     "headline": "Commerce Secretary Lutnick to testify to Senate on Nvidia",
+     "headline": "Senate Democrats re-elect Schumer as leader",
      "bullets": [
-      "Lutnick first refused, according to Sen. Tim Scott, who floated a subpoena.",
-      "The White House then said Lutnick will testify to the Senate Banking Committee.",
-      "Axios reported the testimony was rescheduled and will be behind closed doors."
+      "Sen. Chuck Schumer defeated challenger Sen. Chris Van Hollen in a secret ballot.",
+      "Rep. Alexandria Ocasio-Cortez said voters want \"generational change.\""
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 5,
+     "outlet_count": 4,
      "sources": [
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/01/business/commerce-secretary-howard-lutnick-refuses-to-testify-about-china-chip-sales-senator-says/"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia"
-      },
       {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 2,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Senate Democrats re-elect Chuck Schumer as leader",
-     "bullets": [
-      "Schumer won Tuesday's vote over challenger Sen. Chris Van Hollen.",
-      "He will lead the 56-seat Democratic caucus next year.",
-      "Some senators declined to say how they voted, the Wall Street Journal reported."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 6,
-     "sources": [
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/01/chuck-schumer-senate-democrats-leadership-elections-van-hollen"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader"
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/inside-the-secret-ballot-how-divided-senate-democrats-voted-4a4b91aa"
+       "url": "https://www.wsj.com/politics/policy/chuck-schumer-defeats-chris-van-hollen-for-senate-majority-leader-a68f83d5"
       },
       {
        "name": "Fox News",
        "url": "https://www.foxnews.com/politics/aoc-acknowledges-voters-want-generational-change-schumer-beats-back-leadership-challenge"
       },
       {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/senate/6254062-democrats-negotiate-shutdown-avoidance/"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/02/us-news/aoc-says-voters-want-generational-change-after-schumer-wins-leadership-fight/"
       }
      ],
      "coverage": {
-      "left": 2,
+      "left": 1,
+      "center": 1,
+      "right": 2,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Carney says Liberals expected to back Bill C-39",
+     "bullets": [
+      "Prime Minister Mark Carney said all Liberal MPs are expected to support the bill.",
+      "Reports say some Liberal MPs face pushback from voters in their ridings.",
+      "A vote on the bill is coming."
+     ],
+     "why": "",
+     "disputed": "The Toronto Star, citing sources, reported MPs were warned of caucus removal. The party whip's office denied threats.",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/pm-says-liberals-still-expected-to-back-c-39-as-reports-of-caucus-discontent-emerge/article_e2cffdb9-cbb3-5062-bb87-b212513dd7af.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/02/pm-says-liberals-still-expected-to-back-c-39-as-reports-of-caucus-discontent-emerge/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12175595/bill-c39-liberal-mps-discontent/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/pm-says-liberals-still-expected-to-back-c-39-as-reports-of-caucus-discontent-emerge/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/02/pm-says-liberals-still-expected-to-back-c-39-as-reports-of-caucus-discontent-emerge/"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/01/liberal-mp-will-greaves-skips-time-allocation-vote-on-bill-c-39/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 5,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Over 125,000 files hit in Global Affairs cyberattack",
+     "bullets": [
+      "Foreign Affairs Minister Anita Anand said an export controls system was breached.",
+      "About 4,600 people and organizations were affected.",
+      "Defence Minister David McGuinty said the apparent attack is under control."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/news/canada/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/article_d0a0098d-a8ab-52fc-a519-13db6c9b713e.html"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/02/mcguinty-says-its-difficult-to-ascribe-motive-for-apparent-cyberattack/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
       "center": 3,
-      "right": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada sees chance of interim U.S. trade deal",
+     "bullets": [
+      "Ottawa's chief U.S. trade negotiator, Charette, said an interim deal is possible.",
+      "Carney said the 50 per cent U.S. tariffs from August must be removed in any deal.",
+      "The Globe and Mail reported hopes for a preliminary deal before mid-December G20 talks in Miami."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-canada-g20-us-tariffs-deal-trade-war/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/02/charette-says-interim-deal-possible-after-u-s-midterms-sent-affordability-message/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/02/canada-taking-trumps-threat-of-new-tariffs-seriously-negotiator-says/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/pm-carney-expects-all-section-338-tariffs-to-be-lifted-in-any-us-trade-deal/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ten charged in Peel gun-for-hire investigation",
+     "bullets": [
+      "Peel police said a network used encrypted apps to hire young people for shootings.",
+      "The shootings include one at a U.S. consulate.",
+      "A man accused of killing a Toronto police officer is among the ten charged."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/toronto/article-gun-for-hire-probe-arrests/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12175140/peel-project-nexus-criminal-for-hire-network/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Conservatives push to simplify Canada's tax code",
+     "bullets": [
+      "Conservative Leader Pierre Poilievre called the Income Tax Act too complex.",
+      "He said it punishes Canadians and holds back the economy."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/conservatives-push-for-reform-of-canada-s-overly-complex-tax-code/article_8aeb59f6-0ff2-5f12-ad89-c20d6e29a005.html"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/02/conservatives-push-for-reform-of-canadas-overly-complex-tax-code/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/conservatives-push-for-reform-of-canadas-overly-complex-tax-code/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/02/conservatives-push-for-reform-of-canadas-overly-complex-tax-code/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
       "unrated": 0
      }
     }
@@ -627,66 +827,15 @@
    "title": "World",
    "items": [
     {
-     "headline": "NATO ministers meet as Rubio warns Ukraine war could spread",
+     "headline": "Russian attacks kill at least eight in Kyiv",
      "bullets": [
-      "Secretary of State Marco Rubio said the war risks \"metastasizing\" into other countries.",
-      "NATO foreign ministers met in Brussels.",
-      "Alliance chief Mark Rutte said there was no consensus on Poland shooting down missiles over Ukraine."
+      "Ukraine said drone strikes killed at least eight people in the capital.",
+      "A strike near Germany's embassy damaged the building.",
+      "Another strike killed six at a bus station in Kharkiv, France 24 reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 9,
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/02/us-news/rubio-warns-russian-invasion-of-ukraine-could-metastasize/"
-      },
-      {
-       "name": "Washington Examiner",
-       "url": "https://www.washingtonexaminer.com/news/world/4819921/marco-rubio-warns-danger-russia-ukraine-war-spreading/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 4,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Russian strikes kill people in Kyiv and Kharkiv",
-     "bullets": [
-      "Ukraine said eight people died in Russian drone attacks on Kyiv.",
-      "A drone strike damaged the German embassy in Kyiv, Ukraine said.",
-      "A strike on a Kharkiv bus station killed six people, France 24 reported."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 6,
+     "outlet_count": 5,
      "sources": [
       {
        "name": "BBC",
@@ -702,30 +851,68 @@
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+       "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
       },
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/russian-strikes-in-ukraine-kill-five-damage-major-bridge-0add74f4"
       }
      ],
      "coverage": {
       "left": 2,
-      "center": 4,
+      "center": 3,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Pope Leo condemns settler attacks on West Bank churches",
+     "headline": "NATO ministers split on shooting down missiles over Ukraine",
      "bullets": [
-      "Two churches in the West Bank were damaged in arson attacks.",
-      "Pope Leo called the attacks by Israeli settlers \"racist\".",
-      "DW reported the Israeli military dismissed an officer in a rare move."
+      "NATO foreign ministers met in Brussels and reached no consensus on Poland's request.",
+      "US Secretary of State Marco Rubio warned the war could spread to other countries."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/europe/nato-split-on-countering-russian-hybrid-attacks-as-war-creeps-toward-its-borders-bbc1f1dc"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/02/us-news/rubio-warns-russian-invasion-of-ukraine-could-metastasize/"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Two West Bank churches hit by arson",
+     "bullets": [
+      "Attackers left graffiti reading \"religious war,\" the BBC reported.",
+      "Pope Leo condemned the attacks by Israeli settlers.",
+      "Israeli authorities demolished settler outposts afterward, Al Jazeera reported."
      ],
      "why": "",
      "disputed": "",
@@ -736,12 +923,43 @@
        "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o"
       },
       {
+       "name": "DW",
+       "url": "https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416"
+      },
+      {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/israeli-authorities-demolish-settler-outposts-after-church-attacks"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Pentagon says China tested a space weapon",
+     "bullets": [
+      "The Pentagon said China is developing weapons that threaten US interests.",
+      "China said it is committed to the peaceful use of outer space.",
+      "President Trump said the US also tests weapons in space."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
       },
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416"
+       "url": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon"
       }
      ],
      "coverage": {
@@ -754,8 +972,8 @@
     {
      "headline": "Kim Jong Un makes first state visit to China",
      "bullets": [
-      "China and North Korea pledged closer ties during the visit.",
-      "NPR said Xi Jinping and Kim agreed to deepen cooperation."
+      "North Korea and China pledged closer ties during the visit.",
+      "Xi Jinping and Kim agreed to deepen cooperation, NPR reported."
      ],
      "why": "",
      "disputed": "",
@@ -780,32 +998,6 @@
       "right": 0,
       "unrated": 0
      }
-    },
-    {
-     "headline": "Migrant boat capsizes off Mauritania with at least 100 dead",
-     "bullets": [
-      "The boat was heading to Europe from Senegal, France 24 reported.",
-      "It is the latest deadly crossing on the route to Spain's Canary Islands."
-     ],
-     "why": "",
-     "disputed": "The BBC reports more than 220 dead, citing an official. France 24 reports at least 100, citing the IOM.",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
     }
    ]
   },
@@ -814,15 +1006,15 @@
    "title": "Science & Health",
    "items": [
     {
-     "headline": "Storm floods Southern California, setting rain records",
+     "headline": "Heavy storm floods Southern California",
      "bullets": [
-      "Heavy rain caused flash floods, mudslides and water rescues across the region.",
-      "Death Valley got about a year's worth of rain in one day, Wired reported.",
-      "Officials said damage checks in the worst-hit areas could take days."
+      "A slow-moving storm brought flash flooding, mudslides and water rescues.",
+      "The National Weather Service said some areas could get a month of rain in 24 hours.",
+      "Wired reported Death Valley got a year's worth of rain in one day."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 6,
+     "outlet_count": 5,
      "sources": [
       {
        "name": "BBC",
@@ -837,83 +1029,62 @@
        "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/"
       },
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html"
-      },
-      {
        "name": "France 24",
        "url": "https://www.france24.com/en/video/20261202-massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm"
       }
      ],
      "coverage": {
-      "left": 3,
+      "left": 2,
       "center": 2,
       "right": 0,
       "unrated": 1
      }
     },
     {
-     "headline": "Gaia telescope releases new Milky Way map",
+     "headline": "Independent tests find no lead plume after Iowa blast",
      "bullets": [
-      "The European Space Agency released its latest Gaia data.",
-      "The Guardian said it includes thousands of possible planets and the nearest known black hole."
+      "The Army detonated about 5 tons of lead azide at an Iowa ammunition plant.",
+      "University of Iowa researchers found no elevated lead in the expected plume path.",
+      "Some Democrats called for an investigation of the Army's handling of the material."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12175153/gaia-space-telescope-milky-way-map/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Wisconsin newborn dies from measles caught in the womb",
-     "bullets": [
-      "It is the state's first death from congenital measles, Fox News reported.",
-      "The Guardian counted it as the fourth deadly measles case in Wisconsin this year.",
-      "Health officials urged the MMR vaccine before pregnancy."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/health/wisconsin-newborn-dies-congenital-measles-contracted-womb-health-officials-say"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/02/measles-death-wisconsin-baby"
+       "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/02/us-news/armys-iowa-lead-explosion-shows-no-sign-of-toxic-plume-independent-team/"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/02/democrats-call-investigation-army-over-management-lead-azide-iowa/"
       }
      ],
      "coverage": {
-      "left": 1,
+      "left": 3,
       "center": 0,
       "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "NHS to offer AI heart attack risk test",
+     "headline": "NHS England to offer AI test for heart attack risk",
      "bullets": [
-      "The test looks for hidden inflammation in heart arteries.",
-      "The Guardian said it can predict heart attacks up to a decade ahead."
+      "The test detects hidden signs of inflammation in heart arteries.",
+      "The Guardian reported it could predict heart attacks a decade ahead.",
+      "The BBC reported the test was approved for NHS use."
      ],
      "why": "",
      "disputed": "",
@@ -936,10 +1107,37 @@
      }
     },
     {
-     "headline": "RFK Jr. names Sara Brenner acting FDA commissioner",
+     "headline": "Gaia telescope releases new Milky Way data",
      "bullets": [
-      "Health Secretary Robert F. Kennedy Jr. announced the appointment.",
-      "Brenner has worked at the FDA before."
+      "The European Space Agency released half of Gaia's observations from 11 years.",
+      "The Guardian said finds include thousands of potential planets.",
+      "It also said the data shows the nearest known black hole to Earth."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/billions-of-stars-found-in-new-map-of-the-milky-way-and-beyond"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Kennedy names Sara Brenner acting FDA commissioner",
+     "bullets": [
+      "Health Secretary Robert F. Kennedy Jr. announced the pick Tuesday.",
+      "Dr. Brenner has worked at the FDA before."
      ],
      "why": "",
      "disputed": "",
