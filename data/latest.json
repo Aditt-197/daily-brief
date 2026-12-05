@@ -1,41 +1,55 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T09:30:00-05:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T09:30:00-05:00",
  "sources_consulted": 40,
  "top": [
   {
-   "text": "Nvidia CEO Jensen Huang told senators his chips are being smuggled into China.",
+   "text": "Nvidia CEO Jensen Huang faced Senate questions over chips smuggled into China.",
    "section": "tech"
   },
   {
-   "text": "US employers cut 6,000 jobs in November, far below forecasts.",
-   "section": "finance"
+   "text": "Nvidia delayed its quarterly report, citing weak internal financial controls.",
+   "section": "tech"
   },
   {
-   "text": "Canada's prime minister said the country will miss its 2030 climate target.",
-   "section": "canada"
-  },
-  {
-   "text": "A blast at a Russian nuclear research centre killed five people.",
-   "section": "world"
-  },
-  {
-   "text": "Democrats reached 260 House seats, their most since 1990.",
+   "text": "Trump named UN Ambassador Mike Waltz as White House press secretary.",
    "section": "politics"
+  },
+  {
+   "text": "The Supreme Court let the Fort Hood shooter's execution proceed.",
+   "section": "politics"
+  },
+  {
+   "text": "Militants took hostages at a Canadian-run mine in Pakistan.",
+   "section": "world"
   }
  ],
  "calendar": [
   {
    "when": "Today",
-   "what": "John Bolton sentenced over sharing classified material",
+   "what": "Army scheduled to execute Nidal Hasan by firing squad at Fort Hood",
    "sources": [
     {
-     "name": "CityNews",
-     "url": "https://toronto.citynews.ca/2026/12/04/ex-trump-adviser-john-bolton-to-be-sentenced-for-sending-classified-material-to-relatives/"
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e"
     },
     {
-     "name": "New York Post",
-     "url": "https://nypost.com/2026/12/04/us-news/john-bolton-carries-white-house-tagged-bag-to-court-for-sentencing-in-classified-documents-case/"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "The Gambia holds its presidential election",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
     }
    ]
   }
@@ -46,47 +60,47 @@
    "title": "Tech",
    "items": [
     {
-     "headline": "Nvidia CEO Huang questioned by Senate on chip smuggling",
+     "headline": "Nvidia CEO Huang says chips were smuggled into China",
      "bullets": [
-      "Nvidia CEO Jensen Huang testified before the Senate Banking Committee on Thursday.",
-      "He said Nvidia chips are being smuggled into China.",
-      "Senators also asked about his affair with a woman alleged to be a Chinese spy."
+      "Nvidia CEO Jensen Huang faced three hours of Senate Banking Committee questions on Thursday.",
+      "A House transcript shows he said \"I do not recall\" 138 times in closed-door testimony.",
+      "President Trump said Friday he saw \"nothing criminal\" and hopes Huang stays."
      ],
-     "why": "Lawmakers are weighing export rules for advanced AI chips.",
+     "why": "",
      "disputed": "",
-     "outlet_count": 12,
+     "outlet_count": 15,
      "sources": [
       {
        "name": "BBC",
        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
       },
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html"
       },
       {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31"
       },
       {
        "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/video-key-moments-from-nvidia-ceo-jensen-huangs-senate-hearing/"
+       "url": "https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video"
+       "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
       },
       {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/05/us-news/nvidia-ceo-jensen-huang-was-asked-if-he-had-a-memory-disorder-during-congressional-hearing-where-he-responded-i-dont-know-or-i-do-not-recall-260-times/"
       }
      ],
      "coverage": {
@@ -97,145 +111,107 @@
      }
     },
     {
-     "headline": "NSA and tech firms urge switch to new encryption",
+     "headline": "Nvidia delays quarterly report, cites weak internal controls",
      "bullets": [
-      "The NSA warned operators of national security systems about AI advances.",
-      "OpenAI, Anthropic, Microsoft and Google backed a joint statement.",
-      "They urged a move to post-quantum cryptography (encryption built to resist advanced computers)."
-     ],
-     "why": "Banks, apps and governments rely on encryption to protect data.",
-     "disputed": "",
-     "outlet_count": 11,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/technology/article-tech-companies-nsa-issue-call-to-upgrade-cybersecurity-over-ai-fears/"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
-      },
-      {
-       "name": "Wired",
-       "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
-      },
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04"
-      },
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 4,
-      "right": 0,
-      "unrated": 2
-     }
-    },
-    {
-     "headline": "DoorDash says hackers using AI tools got user data",
-     "bullets": [
-      "DoorDash said a November cyberattack exposed customer contact information.",
-      "The company said unauthorized actors used AI tools.",
-      "It said no bank details, card numbers or passwords were taken."
+      "Nvidia said it cannot file its quarterly report on time.",
+      "The company cited \"material weaknesses\" in controls over financial reporting.",
+      "Its board is investigating CEO Jensen Huang, and shares fell 8% Friday."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 5,
      "sources": [
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/03/doordash-says-some-customer-information-breached-in-cybersecurity-incident/"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
       },
       {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/"
-      },
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "EU says Meta fails to stop scam ads",
-     "bullets": [
-      "The European Commission said Facebook and Instagram expose users to scam ads.",
-      "It said users face a risk of severe financial losses.",
-      "Meta has been told to change how it handles such ads."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803"
       },
       {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+       "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
       },
       {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/eu-regulator-calls-on-meta-to-overhaul-how-it-handles-scam-ads-on-facebook-and-instagram/"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/"
       }
      ],
      "coverage": {
       "left": 2,
-      "center": 1,
-      "right": 0,
+      "center": 2,
+      "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "King Charles and tech leaders set 10 AI principles",
+     "headline": "TSMC adds $100 billion to Arizona chip investment",
      "bullets": [
-      "King Charles III met tech leaders and unveiled the Dumfries House Principles.",
-      "The principles focus on responsible, human-centred AI development."
+      "Taiwan chipmaker TSMC announced the extra US$100 billion at an Arizona groundbreaking Friday.",
+      "President Trump visited the site near Phoenix.",
+      "Fox Business said it lifts potential Phoenix investment to $365 billion."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 5,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/canada/royal-family/article/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/"
-      },
-      {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/"
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Report: AI labs exposed to Chinese state hackers",
+     "bullets": [
+      "A report found Anthropic and OpenAI lack enough protection against sophisticated cyber attacks.",
+      "The reviews warn attackers could steal model weights and sensitive research.",
+      "It follows a National Security Agency warning earlier this week."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/04/business/anthropic-and-openais-ai-models-are-highly-vulnerable-to-chinese-hackers-report/"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 3,
-      "right": 0,
+      "center": 1,
+      "right": 1,
       "unrated": 0
      }
     }
@@ -246,180 +222,168 @@
    "title": "Finance & Markets",
    "items": [
     {
-     "headline": "US economy lost 6,000 jobs in November",
+     "headline": "US employers cut 6,000 jobs in November",
      "bullets": [
-      "The Labor Department said payrolls fell by 6,000.",
-      "Economists had expected a gain of about 90,000 jobs.",
-      "The unemployment rate fell to 4.0%."
+      "The Labor Department reported the first job loss in months on Friday.",
+      "Economists had expected 90,000 jobs added.",
+      "Unemployment fell to 4%, and prior months were revised down by 78,000."
      ],
-     "why": "The report comes ahead of a Federal Reserve meeting next week.",
+     "why": "",
      "disputed": "",
-     "outlet_count": 8,
+     "outlet_count": 6,
      "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-slower-pace-of-us-job-growth-expected-in-november-after-octobers-surge/"
-      },
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba"
-      },
       {
        "name": "Fox Business",
        "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
-      },
-      {
-       "name": "Washington Examiner",
-       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/business/6257618-us-november-jobs-data/"
-      },
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/"
       },
       {
        "name": "The Guardian",
        "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/"
       }
      ],
      "coverage": {
       "left": 2,
-      "center": 4,
+      "center": 1,
       "right": 2,
       "unrated": 0
      }
     },
     {
-     "headline": "Bitcoin falls to two-year low after encryption warnings",
+     "headline": "Bitcoin falls below $50,000",
      "bullets": [
-      "Bitcoin fell about 12% on Thursday, the Wall Street Journal reported.",
-      "It dropped below $56,000 after the NSA encryption warning.",
-      "Crypto shares also fell."
+      "Bitcoin dropped under US$50,000 Friday, its lowest since August 2024.",
+      "Investors cited concern over encryption security after a National Security Agency advisory.",
+      "The agency told operators to move to post-quantum cryptography standards."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 4,
      "sources": [
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c"
-      },
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 3,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Apollo and CPP Investments to buy Capital Power",
-     "bullets": [
-      "The deal for the Alberta power producer is worth about $14 billion in Canadian dollars.",
-      "The Wall Street Journal put it at US$9.8 billion.",
-      "Shareholders still need to approve it."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-apollo-cppib-to-take-capital-power-private-in-14-billion-deal/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02"
-      },
-      {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/capital-power-to-be-taken-private-by-cppib-apollo-as-power-demand-booms/"
+       "url": "https://www.bnnbloomberg.ca/markets/crypto/2026/12/04/bitcoin-slides-towards-us50000-as-ai-threat-to-encryption-sends-investors-into-quantum-safe-assets/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/04/business/bitcoin-is-testing-50000-will-it-rebound-or-crash-out/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 3,
-      "right": 0,
+      "center": 2,
+      "right": 2,
       "unrated": 0
      }
     },
     {
-     "headline": "OECD raises global growth forecast despite energy shock",
+     "headline": "Tech shares and US stocks slide, led by Nvidia",
      "bullets": [
-      "The OECD said the global economy has defied expectations.",
-      "It raised its growth outlook despite the energy shock from the Iran war.",
-      "It warned of risks from an AI-driven market fall."
+      "Tech shares led US stocks lower on Friday.",
+      "The Wall Street Journal and BBC tied the drop to Nvidia's troubles and AI worries.",
+      "The Journal also reported OpenAI is lagging on revenue."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 2,
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505"
       },
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/04/oecd-hikes-global-growth-outlook-despite-energy-shock/"
+       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
       }
      ],
      "coverage": {
-      "left": 1,
+      "left": 0,
       "center": 2,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Big Canadian banks report profits and raise dividends",
+     "headline": "Christine Lagarde chosen to lead World Economic Forum",
      "bullets": [
-      "Royal Bank of Canada raised its dividend as profit rose.",
-      "TD raised its dividend but missed earnings estimates, the Globe and Mail reported.",
-      "National Bank said fourth-quarter profit rose 19%."
+      "The forum picked the European Central Bank president as its next chair.",
+      "She is expected to start in the second half of March.",
+      "The ECB must agree to her departure."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 5,
      "sources": [
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a"
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/"
       },
       {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/national-bank-reports-q4-profit-up-19-per-cent-from-year-ago-raises-dividend/"
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/04/world-economic-forum-offers-lagarde-its-top-job-after-she-leaves-european-central-bank-next-year/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "OECD raises global growth outlook despite energy shock",
+     "bullets": [
+      "The OECD said Friday the global economy \"defied expectations\" and kept growing.",
+      "It cited the energy shock from the US war with Iran.",
+      "It also raised its UK growth outlook but flagged inflation risks."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/04/oecd-hikes-global-growth-outlook-despite-energy-shock/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 3,
+      "center": 2,
       "right": 0,
       "unrated": 0
      }
@@ -431,160 +395,220 @@
    "title": "US Politics",
    "items": [
     {
-     "headline": "Democrats win 260th House seat after Minnesota recount",
+     "headline": "Trump names Mike Waltz White House press secretary",
      "bullets": [
-      "Democrat Jake Johnson beat Republican Rep. Brad Finstad in a recount.",
-      "Democrats now hold 260 House seats.",
-      "That is the most for the party since 1990."
+      "Trump named UN Ambassador Mike Waltz as the next press secretary.",
+      "He is expected to start January 1.",
+      "Waltz left his national security adviser job last year over a Signal chat that included a reporter."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 4,
+     "outlet_count": 12,
      "sources": [
       {
-       "name": "Politico",
-       "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary-after-teasing-major-shakeup/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/u-n-envoy-mike-waltz-named-new-white-house-press-secretary-d1fd1a6c"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
       },
       {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/04/democrats-midterms-house-seats-flipping-minnesota"
+       "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Supreme Court lets Fort Hood shooter's execution proceed",
+     "bullets": [
+      "The court declined Friday to halt the execution of former Army psychiatrist Nidal Hasan.",
+      "He was convicted of killing 13 people at Fort Hood in 2009.",
+      "BBC said it is the first military firing squad execution since 1945."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 10,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-set-to-be-executed-by-firing-squad-for-2009-texas-massacre/"
       },
       {
        "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/nation/2026/12/04/democrats-have-now-won-260-house-seats-most-since-1990/"
+       "url": "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
       }
      ],
      "coverage": {
       "left": 4,
-      "center": 0,
-      "right": 0,
+      "center": 3,
+      "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "Senate panel authorizes subpoena for Commerce Secretary Lutnick",
+     "headline": "John Bolton sentenced to six months in prison",
      "bullets": [
-      "The Senate Banking Committee voted on Thursday.",
-      "Commerce Secretary Howard Lutnick would be subpoenaed if he skips a Dec. 17 hearing.",
-      "The hearing is about what Commerce knew of chip smuggling to China."
+      "The former national security adviser was sentenced Friday for mishandling classified information.",
+      "He was also fined $2.25 million, Fox News reported.",
+      "The Justice Department had asked for a five-year term, the Financial Times reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 4,
+     "outlet_count": 8,
      "sources": [
       {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/03/us-news/senators-vote-to-subpoena-howard-lutnick-if-he-skips-upcoming-nvidia-hearing/"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641"
       },
       {
        "name": "Axios",
-       "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang"
+       "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/huangs-senate-hearing-was-bad-lutnicks-might-be-worse-c2d6d3e6"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Second federal judge blocks Trump's triumphal arch",
-     "bullets": [
-      "Judge Tanya Chutkan blocked construction of the 250-foot arch.",
-      "She found the project likely violates federal law, Fox News reported.",
-      "Another judge blocked it last month."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/04/second-federal-judge-blocks-trumps-proposed-arch"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/administration/6259007-second-federal-judge-blocks-trump-arch/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Fort Hood shooter asks Supreme Court to halt execution",
-     "bullets": [
-      "Nidal Hasan's lawyers asked the court to restore a stay.",
-      "His firing-squad execution is set for Saturday.",
-      "It would be the first US military execution since 1961."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/fort-hood-gunman-claims-trump-green-lit-execution-because-hes-muslim-case-heads-supreme-court"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/americas/20261204-fort-hood-shooter-nidal-hasan-files-last-ditch-appeal-as-us-army-prepares-for-firing-squad-execution"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Trump signs bill to speed energy project permits",
-     "bullets": [
-      "President Trump signed a bipartisan bill on federal permitting.",
-      "It aims to speed approval of energy and infrastructure projects.",
-      "Trump said it would bring $1.5 trillion in investment."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/trump-will-sign-a-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
       },
       {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html"
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/energy-oil/what-the-bipartisan-permitting-overhaul-means-for-the-energy-economy-721107b0"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump renames California forest and peak for John Wayne",
+     "bullets": [
+      "Trump signed an order renaming San Bernardino National Forest and Santiago Peak.",
+      "It follows an Orange County vote to drop Wayne's name from its airport.",
+      "Transportation Secretary Sean Duffy said the FAA will still use the name, the Washington Post reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/04/john-wayne-name-still-used-by-faa-after-orange-county-renamed-airport/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Judge allows Kennedy Center closure but not renaming",
+     "bullets": [
+      "A federal judge cleared a temporary closure of the Kennedy Center's main building.",
+      "The judge called its facilities and finances in \"a deeply regrettable state\".",
+      "The ruling did not allow the renaming."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 2,
+      "center": 1,
       "right": 0,
       "unrated": 0
      }
@@ -596,148 +620,113 @@
    "title": "Canada",
    "items": [
     {
-     "headline": "Carney says Canada won't meet 2030 climate target",
-     "bullets": [
-      "Prime Minister Mark Carney said Canada will miss its 2030 emissions target.",
-      "He said Canada is on track to cut emissions about 25% by 2030.",
-      "His plan favours clean-energy incentives over new regulations."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 9,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-canada-wont-meet-climate-targets-carney/"
-      },
-      {
-       "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/03/carney-says-canada-wont-meet-climate-targets-in-latest-video-address/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/americas/canadas-carney-reveals-climate-plan-focused-on-clean-energy-incentives-4853cfe3"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12177408/canada-climate-target/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/pm-carneys-climate-plan-released-via-video-address/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/pm-carneys-climate-plan-released-via-video-address/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 7,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "House of Commons passes major projects Bill C-39",
-     "bullets": [
-      "The bill creates zones where major projects could be pre-approved.",
-      "Liberal MPs voted for it and all opposition parties voted against.",
-      "It now goes to the Senate."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12176957/carney-bill-c-39-vote/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-house-of-commons-approves-major-projects-bill-c-39/"
-      },
-      {
-       "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/03/liberals-controversial-bill-c-39-passes-final-vote-in-the-house/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 5,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
      "headline": "Canada's unemployment rate falls to 6.4% in November",
      "bullets": [
-      "Statistics Canada said employment rose by 24,000 jobs.",
-      "Full-time work rose by 47,000 jobs.",
-      "Part-time work fell by 23,000 jobs."
+      "Statistics Canada said Friday the economy added 24,000 jobs.",
+      "The unemployment rate fell from 6.7% in October."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/04/statistics-canada-set-to-publish-november-jobs-data/"
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/04/unemployment-falls-to-6-4-amid-gain-of-24000-jobs-in-november-statcan/"
+      },
+      {
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796"
       },
       {
        "name": "Global News",
        "url": "https://globalnews.ca/news/12178868/jobs-unemployment-report-november-2026/"
       },
       {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/04/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november-statcan/"
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/business/article/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november/"
       }
      ],
      "coverage": {
       "left": 0,
       "center": 3,
       "right": 0,
-      "unrated": 0
+      "unrated": 1
      }
     },
     {
-     "headline": "Alberta opposes Quebecor's proposed Telus takeover",
+     "headline": "Inquiry finds governments failed Innu children",
      "bullets": [
-      "The Alberta government urged Ottawa to consider the effects of the deal.",
-      "It said the takeover risks removing an independent competitor.",
-      "It said Albertans could face higher prices."
+      "A final report said Newfoundland and Labrador and Ottawa failed Innu youth.",
+      "The failures contributed to the deaths of six Innu youth in child protection care."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12177462/alberta-government-quebecor-telus-takeover/"
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-newfoundland-ottawa-failed-innu-kids-inquiry-says/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/canada-nl-responsible-for-care-that-led-to-innu-kids-deaths-report/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Carney says Canada will miss its climate targets",
+     "bullets": [
+      "Prime Minister Mark Carney said Thursday Canada will not meet its UN climate targets.",
+      "Ottawa has dropped those targets as a measure of success."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/05/ottawa-tossed-out-targets-measuring-climate-success-heres-what-its-doing-instead/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/ottawa-tossed-out-targets-measuring-climate-success-heres-what-its-doing-instead/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Petronas to buy 30% of Bay du Nord oil project",
+     "bullets": [
+      "Malaysia's Petronas signed a deal with Norway's Equinor for the stake.",
+      "Equinor will hold 40% and remain operator.",
+      "The project is offshore Newfoundland and Labrador."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-malaysias-petronas-to-buy-30-stake-in-bay-du-nord-offshore-oil-project/"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/04/petronas-buying-30-per-cent-stake-in-equinors-bay-du-nord-offshore-oil-project/"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/alberta-government-comes-out-against-quebecors-proposed-takeover-of-telus/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-quebecor-takeover-of-telus-investing-quiz/"
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/petronas-buying-30-stake-in-equinors-bay-du-nord-offshore-oil-project/"
       }
      ],
      "coverage": {
@@ -748,22 +737,22 @@
      }
     },
     {
-     "headline": "Cyber centre reports one serious breach of federal networks",
+     "headline": "Porter Airlines pilots vote to authorize a strike",
      "bullets": [
-      "The breach involved export control data.",
-      "The Canadian Centre for Cyber Security found no other compromised information."
+      "Pilots gave their union a strike mandate if talks fail.",
+      "The union said they can take job action from Dec. 14."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/cybersecurity-centre-reports-no-new-breaches-from-apparent-attack-on-federal-networks/"
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-porter-airlines-pilots-strike-authorization-december-4/"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/cybersecurity-centre-reports-no-new-breaches-from-apparent-attack-on-federal-networks/"
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/porter-airlines-pilots-vote-to-authorize-strike-if-deal-cannot-be-reached/"
       }
      ],
      "coverage": {
@@ -780,140 +769,113 @@
    "title": "World",
    "items": [
     {
-     "headline": "Blast at Russian nuclear research centre kills five",
+     "headline": "Militants take hostages at Barrick mine in Pakistan",
      "bullets": [
-      "It happened in the city of Sarov, about 370 km southeast of Moscow.",
-      "Officials said radiation levels are normal.",
-      "The five dead worked at an experimental assembly site."
+      "Gunmen attacked a camp at Barrick Mining's Reko Diq project in Balochistan.",
+      "Authorities said five people were killed and many were taken hostage.",
+      "Baloch separatists claimed responsibility, the Wall Street Journal reported."
      ],
      "why": "",
-     "disputed": "Outlets describe the cause as a fire or an explosion. Officials called it an accident.",
-     "outlet_count": 9,
+     "disputed": "Hostage numbers differ: France 24 said about 30, the New York Times said officials reported more than 950 people were affected.",
+     "outlet_count": 12,
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/04/an-emergency-at-russias-main-nuclear-research-center-leaves-5-dead/"
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
       },
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476"
-      },
-      {
-       "name": "Toronto Sun",
-       "url": "https://torontosun.com/news/world/explosion-sarov-russia-nuclear-facility"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746"
-      },
-      {
-       "name": "Washington Examiner",
-       "url": "https://www.washingtonexaminer.com/news/world/4822930/five-killed-russian-nuclear-weapons-research-center/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+       "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 4,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Russia summons UK and France envoys over 'fake' call",
-     "bullets": [
-      "Russia published a transcript of a purported call between UK and French leaders.",
-      "The UK and France said the transcript is fake.",
-      "The Kremlin accused them of plotting against Moscow."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+       "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
       },
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-they-say-never-happened"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq"
       },
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 2,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Venezuelan opposition figure González returns from exile",
-     "bullets": [
-      "Edmundo González came home after about 27 months abroad.",
-      "Many see him as the winner of the disputed 2024 election.",
-      "Supporters chanted \"Elections now!\""
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
       },
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+       "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c"
       }
      ],
      "coverage": {
-      "left": 2,
-      "center": 3,
+      "left": 4,
+      "center": 4,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Riots in Indonesia's Papua region kill 62",
+     "headline": "US F-16 goes down near Strait of Hormuz",
      "bullets": [
-      "Police said thousands of people were driven from their homes.",
-      "The unrest followed protests marking Papua's 1961 independence declaration.",
-      "DW reported the death of a Papuan student in Kendari triggered riots."
+      "The US Air Force jet went down Friday and a drone boat rescued the pilot.",
+      "Trump said the pilot is \"in great shape\" and \"nobody knows exactly what happened\".",
+      "Iran's Mehr news agency later retracted its claim it downed the jet, France 24 reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 11,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/04/f-16-goes-down-over-strait-of-hormuz-drone-boat-helps-rescue-the-pilot/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Riots in Indonesia's Papua region kill at least 62",
+     "bullets": [
+      "Police said at least 62 people died in two days of riots.",
+      "More than 50 of the dead were civilians, BBC reported.",
+      "The unrest is linked to Papua's independence movement."
      ],
      "why": "",
      "disputed": "",
@@ -924,12 +886,12 @@
        "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
       },
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o"
       },
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia"
       }
      ],
      "coverage": {
@@ -940,33 +902,72 @@
      }
     },
     {
-     "headline": "US general says 500 troops could deploy to Gaza",
+     "headline": "Tunnel truck fire in southern China kills 26",
      "bullets": [
-      "Maj. Gen. Jasper Jeffers leads a multinational force backed by President Trump.",
-      "He said up to 500 troops could arrive within 60 days.",
-      "He called the mission \"incredibly risky\", Fox News reported."
+      "A truck caught fire inside a highway tunnel in Fujian province.",
+      "State media reported 26 deaths.",
+      "Most victims were on a bus blocked inside the tunnel, DW reported."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833"
+      },
+      {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/video/20261204-us-general-says-500-troops-could-deploy-to-gaza-within-60-days"
+       "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 1,
-      "right": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Five killed in blast at Russian nuclear research site",
+     "bullets": [
+      "Russian officials said five people died at the Sarov facility Thursday.",
+      "They said the fire was at a non-nuclear production site.",
+      "Radiation levels were reported normal."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/world/explosion-sarov-russia-nuclear-facility"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 2,
       "unrated": 0
      }
     }
@@ -977,91 +978,23 @@
    "title": "Science & Health",
    "items": [
     {
-     "headline": "Ex-NASA contractor admits stealing lunar rover wheel",
+     "headline": "New COVID variant PJ.2.1 spreads in Canada and US",
      "bullets": [
-      "He pleaded guilty to theft of government property.",
-      "He listed the wheel on Facebook Marketplace for $2,000.",
-      "The wheel was worth over $40,000 and came from the VIPER rover."
+      "COVID-19 activity is rising as the PJ.2.1 variant spreads.",
+      "The World Health Organization said the public health risk is low.",
+      "It said there is no evidence the variant causes more severe disease."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 6,
+     "outlet_count": 2,
      "sources": [
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/nation/2026/12/03/ex-nasa-contractor-posts-lunar-rover-wheel-facebook-marketplace-admits-theft/"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html"
-      },
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/article-nasa-contractor-lunar-rover-wheel-facebook-marketplace/"
+       "url": "https://www.theglobeandmail.com/canada/article-covid-19-new-variant-pj21-canada-us/"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/space/6258244-nasa-contractor-lunar-rover-part-facebook-marketplace-sale/"
-      }
-     ],
-     "coverage": {
-      "left": 3,
-      "center": 3,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Two intact Maya royal tombs found in Guatemala",
-     "bullets": [
-      "The tombs lay beneath an ancient palace.",
-      "They give a rare look at the lives of the city's rulers."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Ars Technica",
-       "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 1,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "EU summer weather losses top $120 billion, study says",
-     "bullets": [
-      "The study covers heatwaves, droughts and floods in 2026.",
-      "The Wall Street Journal reported the losses at over $120 billion."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/europe/eu-losses-from-2026s-extreme-summer-weather-top-120-billion-study-says-d7b76ce1"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o"
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12179431/canadian-covid-variant-pj-2-1-perijove-strain/"
       }
      ],
      "coverage": {
@@ -1072,48 +1005,23 @@
      }
     },
     {
-     "headline": "World's largest wildlife crossing opens near Los Angeles",
+     "headline": "Swedish study links heavy drinking to higher death risk",
      "bullets": [
-      "The Wallis Annenberg Wildlife Crossing cost $114 million.",
-      "Construction took more than four years."
+      "A 28-year study followed 81,500 Swedish adults.",
+      "Heavy drinking was linked to nearly triple the risk of death from liver disease.",
+      "Moderate drinkers had a lower risk of death overall."
      ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/video/2026/dec/03/worlds-largest-wildlife-bridge-opens-in-los-angeles-video"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Nepal declares 3,915 missing flood victims dead",
-     "bullets": [
-      "The Aug. 26 flash flood pushed the probable death toll above 5,000, Fox News reported.",
-      "Survivors now face a harsh Himalayan winter."
-     ],
-     "why": "",
+     "why": "MarketWatch said the moderate-drinker result may relate more to wealth than to alcohol.",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
        "name": "Fox News",
-       "url": "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter"
+       "url": "https://www.foxnews.com/health/weekly-alcohol-drink-count-could-impact-lifespan-unexpected-way-data-shows"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58"
       }
      ],
      "coverage": {
