@@ -1,69 +1,83 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T09:20:00-05:00",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T09:20:00-05:00",
  "sources_consulted": 41,
  "top": [
   {
-   "text": "Sen. Chuck Schumer said he will not seek re-election in 2028.",
-   "section": "politics"
-  },
-  {
-   "text": "Israel's Gadi Eisenkot says he has formed a government to replace Netanyahu.",
-   "section": "world"
-  },
-  {
    "text": "Tesla and SpaceX ended merger talks after failing to agree on terms.",
-   "section": "finance"
-  },
-  {
-   "text": "Nvidia delayed its quarterly report during a board probe of CEO Jensen Huang.",
    "section": "tech"
   },
   {
-   "text": "The Pentagon says another US plane mistakenly downed an F-16 near Iran.",
+   "text": "Ocasio-Cortez said she will run for Chuck Schumer's Senate seat in 2028.",
    "section": "politics"
+  },
+  {
+   "text": "Trump threatened troop and Ukraine aid cuts if government funding lapses.",
+   "section": "politics"
+  },
+  {
+   "text": "AfD's Ulrich Siegmund became premier of a German state.",
+   "section": "world"
+  },
+  {
+   "text": "NASA released the first images from its Roman Space Telescope.",
+   "section": "science"
   }
  ],
  "calendar": [
   {
    "when": "Today",
-   "what": "Six federal byelections in Saskatchewan, Ontario and Quebec",
+   "what": "US Supreme Court hears Arizona voter registration case",
    "sources": [
     {
-     "name": "Globe and Mail",
-     "url": "https://www.theglobeandmail.com/politics/article-six-federal-by-elections-ontario-quebec-saskatchewan-monday/"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
     },
     {
-     "name": "CTV News",
-     "url": "https://www.ctvnews.ca/politics/article/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/"
     }
    ]
   },
   {
    "when": "Today",
-   "what": "PM Carney meets premiers and Inuit leaders in Mississauga, Ont.",
+   "what": "Canada's premiers meet in Toronto",
    "sources": [
     {
      "name": "CityNews",
-     "url": "https://toronto.citynews.ca/2026/12/07/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders/"
+     "url": "https://toronto.citynews.ca/2026/12/08/canadas-premiers-expected-to-discuss-internal-trade-development-at-toronto-meeting/"
     },
     {
-     "name": "iPolitics",
-     "url": "https://ipolitics.ca/2026/12/07/pm-carney-hosts-first-ever-meeting-with-premiers-inuit-leaders/"
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12183485/premiers-meeting-dec-2026/"
     }
    ]
   },
   {
    "when": "Today",
-   "what": "Thai parliament debates no-confidence motion against PM Anutin",
+   "what": "Supreme Court of Canada hears Churchill portrait thief's appeal",
    "sources": [
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603"
+     "name": "Toronto Star",
+     "url": "https://www.thestar.com/news/canada/churchill-portrait-thief-seeks-community-sentence-not-jail-in-supreme-court-hearing/article_e7e5b4fa-7b57-502c-a3e4-977e6a8aef6f.html"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament"
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/canada/article/churchill-portrait-thief-seeks-community-sentence-not-jail-in-supreme-court-hearing/"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Protest on Parliament Hill against Bill C-39; AFN chiefs gather in Ottawa",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/canada/article/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
+    },
+    {
+     "name": "iPolitics",
+     "url": "https://ipolitics.ca/2026/12/07/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
     }
    ]
   }
@@ -74,152 +88,184 @@
    "title": "Tech",
    "items": [
     {
-     "headline": "Nvidia delays quarterly report; shares fall",
+     "headline": "Tesla and SpaceX end merger talks",
      "bullets": [
-      "Nvidia missed its filing deadline, tied to a board probe of CEO Jensen Huang.",
-      "Shares fell about 5% in premarket trading, the Financial Times reported.",
-      "Attorney General Todd Blanche said he does not think Nvidia committed crimes."
+      "Tesla said in a filing the two sides could not agree on terms.",
+      "Valuation was a main sticking point, Tesla and several outlets reported.",
+      "Tesla is dissolving the special committee formed to handle the deal."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 13,
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/07/business/tesla-and-spacex-scrap-merger-talks/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-tesla-spacex-call-off-merger-talks-in-blow-to-musks-ai-ambitions/"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Nvidia reports weak financial controls after Huang affair",
+     "bullets": [
+      "Nvidia missed a filing deadline and cited \"material weaknesses\" in its financial controls.",
+      "Chief legal officer Tim Teter gave Congress a more cautious account than CEO Jensen Huang.",
+      "An investor sued Nvidia's board over Huang's return as CEO."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 6,
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/07/business/nvidia-shares-plunge-6-after-disclosing-material-weaknesses-in-wake-of-jensen-huang-affairs/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-nvidia-investor-sues-board-jensen-huang-testimony/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6"
-      },
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab"
+       "url": "https://www.wsj.com/politics/policy/what-nvidias-legal-chief-told-congress-about-the-jensen-huang-saga-18090c58"
       },
       {
        "name": "Wired",
-       "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/"
-      },
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+       "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"
       },
       {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
+       "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
       }
      ],
      "coverage": {
       "left": 1,
       "center": 3,
-      "right": 0,
-      "unrated": 2
-     }
-    },
-    {
-     "headline": "OpenAI and Anthropic speed up encryption overhaul",
-     "bullets": [
-      "OpenAI and Anthropic said their AI models found flaws in security systems.",
-      "Fox Business reported both firms moved their encryption upgrade to early 2027.",
-      "OpenAI's chief executive said the US government wants closer ties with AI firms."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 1,
       "right": 1,
-      "unrated": 0
+      "unrated": 1
      }
     },
     {
-     "headline": "Cyberattacks hit companies worldwide, including LG",
+     "headline": "New York Times sues SpaceX's AI unit over copyright",
      "bullets": [
-      "A cyberattack hit LG's battery plants in South Korea.",
-      "Attacks disrupted manufacturing and financial services, the Globe and Mail reported.",
-      "The Globe said concern is growing that AI makes attacks faster and cheaper."
+      "The Times said Grok recites its articles word for word.",
+      "The lawsuit seeks billions of dollars in damages, The Guardian reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 3,
      "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/article-cyberattacks-hit-global-companies/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "New York Times to buy Letterboxd for $330 million",
-     "bullets": [
-      "The New York Times Co. agreed to buy the film-tracking site Letterboxd.",
-      "The Times said the site will stay free for users."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
-      },
       {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"
+       "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
       }
      ],
      "coverage": {
-      "left": 1,
+      "left": 2,
       "center": 0,
       "right": 0,
       "unrated": 1
      }
     },
     {
-     "headline": "DoorDash and Wing to expand drone delivery",
+     "headline": "UK to ban social media for under-16s from May",
      "bullets": [
-      "Wing, owned by Alphabet, and DoorDash will add drone delivery in seven new cities in 2027.",
-      "The Verge reported the plan covers 50 communities across 10 major cities."
+      "The UK government said the ban starts in May 2027.",
+      "It may cover up to 150 online services, The Guardian reported.",
+      "The rules target platforms with endless feeds or recommendation algorithms."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Nestlé investigates possible cyberattack",
+     "bullets": [
+      "Hackers reportedly demanded $80 million from Nestlé.",
+      "Nestlé told AFP it is investigating."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3"
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/"
       },
       {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m"
       }
      ],
      "coverage": {
-      "left": 0,
+      "left": 1,
       "center": 1,
       "right": 0,
-      "unrated": 1
+      "unrated": 0
      }
     }
    ]
@@ -229,162 +275,27 @@
    "title": "Finance & Markets",
    "items": [
     {
-     "headline": "Tesla and SpaceX end merger talks",
+     "headline": "Tech stocks fall, then futures point to rebound",
      "bullets": [
-      "Tesla said in a securities filing that the talks are over.",
-      "The companies could not agree on valuation and other terms.",
-      "Tesla shares fell in early trading, MarketWatch reported."
+      "The S&P 500 fell about 1% Monday as Nvidia and Tesla dropped.",
+      "Tesla fell about 10% after merger talks ended, BNN Bloomberg reported.",
+      "Asian stocks gained and US futures pointed higher Tuesday."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 16,
+     "outlet_count": 5,
      "sources": [
       {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger"
-      },
-      {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/"
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+       "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d"
       },
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
-      },
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 6,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "US stock exchanges start 23-hour trading",
-     "bullets": [
-      "Five US exchanges, including Nasdaq, began 23-hour trading Sunday night.",
-      "Trading now runs 23 hours a day, five days a week.",
-      "Investors in Asia can now trade US shares during their working day, the BBC reported."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 8,
-     "sources": [
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/06/us-stock-markets-to-launch-overnight-trading-late-sunday/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
-      },
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/video-almost-round-the-clock-us-stocks-start-23-hour-trading/"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/markets/2026/12/07/wall-street-was-up-all-night-as-1st-day-of-23-hour-trading-kicks-off/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 7,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Bank of Canada widely expected to raise rate Wednesday",
-     "bullets": [
-      "Economists expect a second straight quarter-point rate hike.",
-      "That would lift the benchmark rate to 2.75 per cent, the Globe and Mail reported."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-set-for-second-consecutive-interest-rate-hike/"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12179331/bank-of-canada-rate-hike-prediction/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 4,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Accenture fires its Americas chief",
-     "bullets": [
-      "Accenture fired John Walsh, its Americas CEO, on Monday.",
-      "It said an outside review found an undisclosed relationship with an employee."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/accenture-fires-americas-ceo-over-undisclosed-employee-relationship/"
+       "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be"
       }
      ],
      "coverage": {
@@ -395,27 +306,146 @@
      }
     },
     {
-     "headline": "China says it will keep policy support in 2027",
+     "headline": "US trade deficit widens as imports hit record",
      "bullets": [
-      "China's top policy body, the Politburo, vowed to maintain policy support.",
-      "It called for boosting weak domestic demand, the Financial Times reported."
+      "Imports rose to a record high in October.",
+      "The New York Times linked the rise to imported AI chips."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/08/us-trade-deficit-widens-in-october-as-imports-surge-to-record-high/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "New York Times to buy Letterboxd for $330 million",
+     "bullets": [
+      "The Times agreed to buy the film review site for cash.",
+      "Letterboxd will stay free and operate as a standalone company."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/media/new-york-times-signs-330-million-deal-to-buy-letterboxd-8cf5fce7"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-the-new-york-times-to-buy-film-review-site-letterboxd/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/07/media/ny-times-to-buy-letterboxd-movie-review-site-for-330-million/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/the-new-york-times-plans-to-buy-film-review-site-letterboxd-for-us330-million/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 1,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Accenture fires Americas CEO John Walsh",
+     "bullets": [
+      "Accenture said an outside review found an undisclosed relationship with an employee.",
+      "Walsh was fired for cause, the company said.",
+      "Manish Sharma will take over the role."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
      "sources": [
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/economy/china-vows-to-maintain-policy-support-in-2027-0d8ddb79"
+       "url": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9"
       },
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4"
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-accenture-fires-americas-ceo-over-undisclosed-employee-relationship/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/07/business/accenture-fires-top-us-executive-over-secret-employee-fling/"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/markets/accenture-fires-top-exec-over-undisclosed-relationship-employee"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/accenture-fires-americas-ceo-over-undisclosed-employee-relationship/"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 2,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US in talks to build copper smelter",
+     "bullets": [
+      "The US is reportedly talking with Glencore and First Quantum.",
+      "The Commerce Department could fund what would be the US's third copper smelter."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-talks-with-glencore-first-quantum-to-build-copper-smelter/"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
       "right": 0,
       "unrated": 0
      }
@@ -427,47 +457,98 @@
    "title": "US Politics",
    "items": [
     {
-     "headline": "Schumer will not seek re-election in 2028",
+     "headline": "Ocasio-Cortez to run for Schumer's Senate seat in 2028",
      "bullets": [
-      "Senate Democratic leader Chuck Schumer announced he will retire in 2028.",
-      "He said \"this is where I pass the baton,\" the BBC reported.",
-      "Senate Democrats last week chose him as leader again over a challenge from Sen. Chris Van Hollen."
+      "Rep. Alexandria Ocasio-Cortez, a New York Democrat, announced her Senate run.",
+      "Senate Minority Leader Chuck Schumer said days ago he will not seek re-election.",
+      "Her run ends talk that she might seek the presidency, outlets reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 10,
+     "outlet_count": 12,
      "sources": [
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/08/us-news/rep-alexandria-ocasio-cortez-announces-run-for-schumers-senate-seat/"
       },
       {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12181086/chuck-schumer-no-reelection-2028/"
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o"
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/campaign/6265230-alexandria-ocasio-cortez-announces-ny-senate-run/"
       },
       {
        "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race"
+       "url": "https://www.foxnews.com/politics/alexandria-ocasio-cortez-announces-senate-campaign"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4826140/aoc-announce-run-senate-2028/"
       },
       {
        "name": "Axios",
-       "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
+       "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president"
       },
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b"
+       "url": "https://www.wsj.com/politics/aoc-says-she-is-running-for-senate-ending-presidential-run-speculation-eb65b103"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 3,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump threatens troop, Ukraine aid cuts in shutdown",
+     "bullets": [
+      "Funding runs out on December 11 without a deal in Congress.",
+      "Trump said a shutdown would force troop withdrawals and end foreign aid.",
+      "A draft Hegseth memo would halt Ukraine support, the Wall Street Journal reported."
+     ],
+     "why": "",
+     "disputed": "Axios reports Pentagon guidance says a shutdown would not force troops home. Trump said it would.",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
       }
      ],
      "coverage": {
@@ -478,125 +559,130 @@
      }
     },
     {
-     "headline": "Pentagon says US plane mistakenly downed F-16",
+     "headline": "White House to use TikTok settlement for DC projects",
      "bullets": [
-      "The Pentagon said \"incorrect targeting\" by another US aircraft downed an F-16 near the Strait of Hormuz.",
-      "The pilot ejected and was rescued by a drone boat, the BBC reported.",
-      "The Pentagon said it will stop calling such incidents \"friendly fire.\""
+      "The money comes from a Justice Department settlement over children's privacy.",
+      "It would help pay for a 250-foot arch, outlets reported.",
+      "Democrats call it illegal. Sen. Lisa Murkowski, a Republican, called it wrong."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/07/business/trump-spent-300-million-of-tiktok-kids-privacy-settlement-on-his-ballroom-and-other-dc-projects/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 2,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Supreme Court hears Arizona voter registration case",
+     "bullets": [
+      "Arguments cover Arizona's proof-of-citizenship rules for voting.",
+      "The court also weighs purging suspected noncitizens from rolls before an election."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 5,
      "sources": [
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+       "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
       },
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 3,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Lawmakers press Commerce Secretary Lutnick on Nvidia chips",
-     "bullets": [
-      "Sen. Thom Tillis said Commerce Secretary Howard Lutnick \"needs to go.\"",
-      "Lawmakers want answers on how Nvidia chips reached China despite export rules, the Washington Post reported.",
-      "Attorney General Todd Blanche denied the Justice Department is investigating Lutnick."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html"
-      },
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/nation/2026/12/06/howard-lutnick-draws-growing-scrutiny-nvidia-probe/"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/supreme-court-showdown-upend-states-ability-prevent-noncitizen-voting-expert-warns"
       },
       {
        "name": "The Hill",
-       "url": "https://thehill.com/homenews/administration/6262930-todd-blanche-howard-lutnick-nvidia-megaspeed-probe-doj/"
+       "url": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/"
       }
      ],
      "coverage": {
-      "left": 2,
+      "left": 3,
       "center": 1,
-      "right": 0,
+      "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "US strike on alleged drug boat kills two",
+     "headline": "Teens charged with murder in NYC subway death of chef",
      "bullets": [
-      "The US military said it blew up an alleged drug boat in the Caribbean.",
-      "DW reported no evidence was given that the boat was smuggling drugs.",
-      "The Guardian counts at least 248 deaths in such strikes since September 2025."
+      "Jie Cai \"Jacky\" Liang, a chef from China, died Friday after a beating.",
+      "A 17-year-old was indicted on a murder charge, the Washington Post reported.",
+      "China's government condemned the killing."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 6,
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+       "name": "DW",
+       "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349"
       },
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/nyc-chefs-brutal-killing-reignites-debate-braggs-pursuit-daniel-penny-severe-error-judgment"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/08/us-news/jacky-liangs-elderly-mom-hasnt-been-told-hes-been-beaten-to-death-on-nyc-subway-lawyer-says/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/state-watch/6265132-alexandria-ocasio-cortez-jacky-liang-chef-murder-brooklyn/"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 1,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "New York governor proposes $3 billion in tax hikes",
-     "bullets": [
-      "Gov. Kathy Hochul proposed higher taxes on large corporations and wealthy residents.",
-      "The plan would raise more than $3 billion for universal child care."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/07/us-news/hochul-pitches-3b-in-ny-tax-hikes-for-wealthy-corporations-after-pressure-from-the-left/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/new-york-gov-hochul-calls-for-higher-taxes-to-pay-for-universal-child-care-de2227d3"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 1,
-      "right": 1,
+      "center": 3,
+      "right": 2,
       "unrated": 0
      }
     }
@@ -607,43 +693,43 @@
    "title": "Canada",
    "items": [
     {
-     "headline": "Six federal byelections held today",
+     "headline": "Liberals flip two seats in federal byelections",
      "bullets": [
-      "Voters in Saskatchewan, Ontario and Quebec choose new MPs Monday.",
-      "The Toronto Star called the races key tests for the Conservative and NDP leaders.",
-      "Prime Minister Mark Carney's party is also watching the results."
+      "Liberals won Brantford–Brant South from the Conservatives, held since 2008.",
+      "The NDP won Laurier–Sainte-Marie in Montreal, upsetting the Liberals.",
+      "Conservatives held Yorkton–Melville in Saskatchewan."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 7,
      "sources": [
       {
-       "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/07/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-six-federal-by-elections-ontario-quebec-saskatchewan-monday/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/"
-      },
-      {
        "name": "Toronto Star",
        "url": "https://www.thestar.com/politics/federal/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/article_fb3499df-f43c-51a2-b6aa-a7fc38e9c9ae.html"
       },
       {
        "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/07/federal-byelections-ontario-quebec-saskatchewan/"
+       "url": "https://toronto.citynews.ca/2026/12/07/polls-close-for-federal-byelections-in-ontario/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-polls-close-in-six-federal-by-elections-seen-as-key-tests-for-party/"
       },
       {
        "name": "Global News",
-       "url": "https://globalnews.ca/news/12181094/six-by-elections-test-carneys-popularity/"
+       "url": "https://globalnews.ca/news/12183250/byelections-2026-results/"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/08/liberals-take-seats-from-tories-bloc-but-lose-one-to-ndp-in-byelections/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/liberals-projected-to-flip-seats-from-conservatives-bloc-ndp-retain-lone-seat-in-quebec-live-updates-here/"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/07/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/"
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/liberals-projected-to-flip-seats-from-conservatives-bloc-ndp-retain-lone-seat-in-quebec-live-updates-here/"
       }
      ],
      "coverage": {
@@ -654,11 +740,10 @@
      }
     },
     {
-     "headline": "Carney meets premiers and Inuit leaders",
+     "headline": "Premiers meet in Toronto, with internal trade in focus",
      "bullets": [
-      "The meeting takes place today in Mississauga, Ont.",
-      "Internal trade and the federal major-projects law are top topics.",
-      "It is the first meeting since new governments took office in Quebec and B.C."
+      "The premiers also plan to discuss immigration, affordability and public safety.",
+      "Prime Minister Mark Carney met premiers and Inuit leaders Monday."
      ],
      "why": "",
      "disputed": "",
@@ -666,23 +751,23 @@
      "sources": [
       {
        "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/07/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders/"
+       "url": "https://toronto.citynews.ca/2026/12/08/canadas-premiers-expected-to-discuss-internal-trade-development-at-toronto-meeting/"
       },
       {
-       "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/07/pm-carney-hosts-first-ever-meeting-with-premiers-inuit-leaders/"
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/toronto/article-premiers-meet-to-discuss-dismantling-interprovincial-trade-barriers/"
       },
       {
        "name": "Global News",
-       "url": "https://globalnews.ca/news/12181681/carney-premiers-meeting-dec-2026/"
+       "url": "https://globalnews.ca/news/12183485/premiers-meeting-dec-2026/"
       },
       {
        "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders/"
+       "url": "https://www.ctvnews.ca/politics/article/canadas-premiers-expected-to-discuss-internal-trade-development-at-toronto-meeting/"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/07/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders/"
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/canadas-premiers-expected-to-discuss-internal-trade-development-at-toronto-meeting/"
       }
      ],
      "coverage": {
@@ -693,62 +778,79 @@
      }
     },
     {
-     "headline": "B.C. premier wants US tariffs gone in any new deal",
+     "headline": "First Nations youth protest major projects Bill C-39",
      "bullets": [
-      "B.C.'s new premier said he wants Section 338 tariffs removed from any new US trade deal.",
-      "He said \"we're frustrated,\" CTV News reported."
+      "Youth are leading a protest on Parliament Hill Tuesday.",
+      "Hundreds of chiefs are gathering in Ottawa for an Assembly of First Nations meeting.",
+      "The bill would shorten review times for major projects."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 5,
      "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/article_fb338367-7b7a-51af-a184-8e4961302bf7.html"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/07/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
+      },
       {
        "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/were-frustrated-bcs-new-premier-wants-section-338-tariffs-gone-in-any-new-us-deal/"
+       "url": "https://www.ctvnews.ca/canada/article/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
       },
       {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/06/were-frustrated-bcs-new-premier-wants-section-338-tariffs-gone-in-any-new-us-deal/"
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/08/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-afn-chiefs-meeting-youth-protest-bill-c-39/"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 2,
+      "left": 1,
+      "center": 4,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Google and others face Hydro-Québec at rate hearing",
+     "headline": "US reportedly plans to remove Canada from military exercises",
      "bullets": [
-      "A Quebec energy regulator is hearing critics of Hydro-Québec's data centre rate plan.",
-      "Hydro-Québec wants to raise power rates for data centres."
+      "The New York Times reviewed internal communications describing the plan.",
+      "The Pentagon would exclude Canadian troops from some US-hosted exercises, reports said."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 3,
      "sources": [
       {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html"
       },
       {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/07/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/"
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/national/u-s-remove-canada-key-military-exercises-report"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4826130/pentagon-plans-remove-canada-military-joint-exercises/"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 0,
+      "left": 1,
+      "center": 0,
+      "right": 2,
       "unrated": 0
      }
     },
     {
-     "headline": "Quebec advocates warn of rising femicides",
+     "headline": "Canada's trade surplus narrows to $4.55 billion",
      "bullets": [
-      "Advocates say Quebec is recording more femicides, killings of women.",
-      "Women's shelters are at capacity, the Globe and Mail reported."
+      "It was the eighth straight monthly surplus.",
+      "Exports fell faster than imports in October."
      ],
      "why": "",
      "disputed": "",
@@ -756,11 +858,11 @@
      "sources": [
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-quebec-advocates-sound-alarm-over-rising-femicides-and-growing/"
+       "url": "https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/"
       },
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/06/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides/"
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/08/canadas-trade-surplus-narrows-in-october-but-stays-strong-on-energy-prices/"
       }
      ],
      "coverage": {
@@ -777,117 +879,151 @@
    "title": "World",
    "items": [
     {
-     "headline": "Eisenkot says he has formed Israel's next government",
+     "headline": "AfD politician becomes German state premier",
      "bullets": [
-      "Opposition leader Gadi Eisenkot said Sunday he has formed a government.",
-      "The New York Times reported a Knesset confidence vote must happen within a week.",
-      "The Wall Street Journal reported his coalition lacks a majority but he expects enough support."
+      "Ulrich Siegmund won a second vote in Saxony-Anhalt's parliament with 44 votes.",
+      "It is the first AfD-led state government since World War II.",
+      "Outlets said no AfD politician had led a state government before."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 10,
+     "outlet_count": 11,
      "sources": [
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+       "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
       },
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html"
+       "name": "DW",
+       "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12183494/germany-far-right-afd-election/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
       }
      ],
      "coverage": {
       "left": 3,
-      "center": 4,
-      "right": 1,
+      "center": 5,
+      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Search for missing flight MH370 resumes",
+     "headline": "Israel's Eisenkot nears new government",
      "bullets": [
-      "Malaysia confirmed the search for MH370 has restarted.",
-      "The search will last 60 days, DW reported.",
-      "Fox News reported the private firm Ocean Infinity works under a $70 million no-find, no-fee deal."
+      "Gadi Eisenkot told the Knesset he can form a coalition to replace Benjamin Netanyahu.",
+      "The New York Times reported a deal with an ultra-Orthodox party.",
+      "Parliament must vote on the government within days."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 5,
      "sources": [
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government"
       },
       {
        "name": "France 24",
-       "url": "https://www.france24.com/en/video/20261207-search-for-missing-flight-mh370-resumes"
+       "url": "https://www.france24.com/en/video/20261208-military-exemption-remains-divise-issue-as-israel-s-eisenkot-strives-to-keep-coalition-together"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/search-malaysia-airlines-jet-restarts-12-years-after-airliner-disappeared-239-board"
-      },
-      {
-       "name": "Toronto Sun",
-       "url": "https://torontosun.com/news/world/malaysia-search-resumed-missing-flight-mh370"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 3,
-      "right": 2,
+      "left": 4,
+      "center": 1,
+      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Militants attack Barrick's Reko Diq mine in Pakistan",
+     "headline": "Pakistan strikes Afghanistan after attack on Barrick mine",
      "bullets": [
-      "Militants attacked Barrick Mining's Reko Diq project in Balochistan province.",
-      "The Globe and Mail reported bodies of foreigners killed will be sent home after autopsy.",
-      "Pakistan accused India's spy agency of planning the attack."
+      "Pakistan said it killed more than three dozen militants in Nimroz province.",
+      "Afghanistan said at least three of its soldiers died.",
+      "Eight people died in the attack on the Reko Diq mine."
+     ],
+     "why": "",
+     "disputed": "Pakistan says it killed militants. Afghanistan says soldiers were killed.",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-pakistan-says-more-than-three-dozen-terrorists-killed-after-barrick/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Zelenskyy urges US pressure on Russia",
+     "bullets": [
+      "He spoke in London, then Helsinki, after Trump's aid threat.",
+      "Zelenskyy said Russia is the weakest on the battlefield in years."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/business/article/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+       "name": "DW",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143"
       },
       {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/article-barrick-mine-attack-pakistan-bodies-of-foreigners-killed/"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261208-war-in-ukraine-zelensky-urges-us-pressure-on-russia-as-trump-threatens-to-cut-aid"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o"
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/08/zelenskyy-questions-commitment-of-some-ukraine-allies-during-helsinki-summit/"
       }
      ],
      "coverage": {
@@ -898,57 +1034,35 @@
      }
     },
     {
-     "headline": "Zelenskyy visits London, meets Andy Burnham",
+     "headline": "Belgian murderer escapes prison in daughter's clothes",
      "bullets": [
-      "Ukraine's president Volodymyr Zelenskyy is in London to strengthen ties.",
-      "He is attending an International Crimea Platform parliamentary summit, the Guardian reported."
+      "Jessica Lancini swapped clothes with her 15-year-old daughter during a visit.",
+      "She was serving 30 years for killing her ex-husband."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
-      },
-      {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
+       "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter"
       }
      ],
      "coverage": {
       "left": 1,
       "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "US forces disable Iran-linked tanker in Gulf of Oman",
-     "bullets": [
-      "US Central Command said forces disabled the tanker M/T Fogas.",
-      "It said the crew ignored repeated warnings about a blockade."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 0,
       "right": 1,
       "unrated": 0
      }
@@ -960,110 +1074,109 @@
    "title": "Science & Health",
    "items": [
     {
-     "headline": "Nigeria declared free of Ebola",
+     "headline": "NASA releases first images from Roman telescope",
      "bullets": [
-      "Nigeria passed 42 days without a new Ebola case.",
-      "The only confirmed case was a Ugandan woman who travelled there, the BBC reported."
+      "The Nancy Grace Roman Space Telescope launched in August.",
+      "NASA showed seven images, one with about 300 million stars.",
+      "It will study exoplanets, dark matter and dark energy."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 12,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
+       "name": "NASA",
+       "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
       },
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/science/nasa-releases-first-deep-space-photos-from-extraordinary-new-roman-telescope"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
+      "left": 4,
+      "center": 1,
+      "right": 1,
+      "unrated": 2
      }
     },
     {
-     "headline": "WHO says fighting is hurting Ebola response in Congo",
+     "headline": "Lilly obesity drug beats Zepbound in head-to-head trial",
      "bullets": [
-      "WHO chief said armed conflict is \"derailing\" the Ebola response in DR Congo.",
-      "Two men carrying Ebola supplies were killed in an armed attack, he said."
+      "Eli Lilly said retatrutide users lost up to 29% of body weight.",
+      "Zepbound (tirzepatide) users lost up to 23.5%, Ars Technica reported.",
+      "Lilly will advance a monthly obesity drug to late-stage trials."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o"
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/health/2026/12/07/experimental-glp-1-drug-is-more-powerful-than-zepbound-eli-lilly-says/"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
       },
       {
        "name": "STAT",
-       "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 1,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "Lilly's new obesity drug beats Zepbound in weight loss",
-     "bullets": [
-      "Patients on Eli Lilly's retatrutide lost more weight than those on Zepbound.",
-      "Lilly plans to ask the FDA for approval in early 2027, Wired reported."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Wired",
-       "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/"
-      },
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 1,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "Tornadoes hit Arkansas and southern US",
-     "bullets": [
-      "Tornadoes were reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "A tornado devastated much of Siloam Springs, Arkansas, the Guardian reported.",
-      "Nearly 5 million people were under a tornado watch, the Guardian reported."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/video/20261207-twister-tears-through-arkansas-as-us-south-hit-by-multiple-tornadoes"
+       "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "States ask CDC to revisit measles death count",
+     "bullets": [
+      "State epidemiologists want conflicting death counts reconciled by year's end.",
+      "They want state officials to decide what counts as a measles death."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/health/2026/12/07/states-urge-cdc-raise-measles-death-toll-adopt-new-definition/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
       "right": 0,
       "unrated": 0
      }
