@@ -1,0 +1,1190 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T09:10:00-05:00",
+ "sources_consulted": 41,
+ "top": [
+  {
+   "text": "The Fed is expected to raise interest rates today.",
+   "section": "finance"
+  },
+  {
+   "text": "A Houthi missile hit Kingdom Tower in Riyadh, injuring 13.",
+   "section": "world"
+  },
+  {
+   "text": "The AfD took charge of a German state government for the first time.",
+   "section": "world"
+  },
+  {
+   "text": "The US charged an executive with diverting Nvidia chips to China.",
+   "section": "tech"
+  },
+  {
+   "text": "The Supreme Court hears arguments on Trump's third-country deportations today.",
+   "section": "politics"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "Federal Reserve interest-rate decision",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Bank of Canada interest-rate decision",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12185487/bank-of-canada-interest-rate-december-2026/"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Supreme Court hears third-country deportation case",
+   "sources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Assembly of First Nations chiefs meet in Ottawa",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12185517/afn-chiefs-major-projects-residential-school-denialism/"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "US charges executive over Nvidia chips sent to China",
+     "bullets": [
+      "The Justice Department charged three Chinese nationals with diverting Nvidia servers to China.",
+      "Prosecutors say executive Shuwei Shao worked for Singapore firm Megaspeed.",
+      "Charges include violating US export control law and conspiring to smuggle goods."
+     ],
+     "why": "It is the first criminal case tied to Nvidia chip smuggling, the Globe and Mail reported.",
+     "disputed": "",
+     "outlet_count": 10,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/chinese-nationals-indicted-allegedly-diverting-nvidia-tech-china-megaspeed-others"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-chinese-executive-indicted-conspiring-divert-nvidia-ai-chips-to-china/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/08/business/chinese-businessman-charged-with-conspiring-with-megaspeed-to-divert-nvidia-chips-to-china/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 2,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Anthropic blocks Claude from work on breaking encryption",
+     "bullets": [
+      "Anthropic said Claude can no longer help develop new ways to break encryption.",
+      "The move follows alarm over recent reports of AI advances in cryptography.",
+      "Tech giants have urged organizations to strengthen cybersecurity, the BBC reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-anthropic-bars-claude-use-for-new-methods-to-break-encryption/"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/08/business/anthropic-bans-claude-bots-from-trying-to-break-cryptography-amid-cybersecurity-fears/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/crypto/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 1,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Microsoft president asks Congress for AI safety laws",
+     "bullets": [
+      "Microsoft President Brad Smith said AI is \"slipping beyond our control.\"",
+      "He asked Congress to pass sweeping AI laws by July 2027.",
+      "Smith floated pre-release testing, or halting models \"deemed too dangerous,\" Ars Technica reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/08/business/microsoft-president-sounds-ai-alarm-claims-bots-are-using-math-like-language-called-neuralese-to-evade-human-oversight/"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Cyber-attack disrupts Woolworths online shopping in Australia",
+     "bullets": [
+      "Woolworths called the incident a \"criminal cyber-attack.\"",
+      "The BBC reported no timeline for restoring online shopping.",
+      "The Guardian reported refunds for online orders and a second data breach this week."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "New York governor says AI helped make 500 rule changes",
+     "bullets": [
+      "Governor Kathy Hochul announced hundreds of changes across dozens of state agencies.",
+      "She said AI helped produce more than 500 reforms.",
+      "Wired reported Hochul said the work took under six months, versus seven years by hand."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+      },
+      {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "unrated": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Fed expected to raise interest rates today",
+     "bullets": [
+      "The Federal Reserve announces its December rate decision on Wednesday.",
+      "Markets widely expect a quarter-point increase, according to France 24.",
+      "President Trump has pressed Fed officials to cut rates instead."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/tv-shows/business/20261209-us-federal-reserve-rate-setting-committee-convenes-under-pressure-from-trump"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6267990-donald-trump-emails-federal-reserve-board-of-governors-interest-rates-inflation/"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4827730/trump-pushes-federal-reserve-lower-interest-rates/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/trump-pressures-the-us-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Bank of Canada decides on interest rates today",
+     "bullets": [
+      "The Bank of Canada makes its last rate decision of 2026 on Wednesday.",
+      "Economists widely expect a second straight hike, to 2.75 per cent.",
+      "Analysts are watching for hints on 2027 policy, the Globe and Mail reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/business/money-news/bank-of-canada-expected-new-interest-rate-hike"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/09/bank-of-canada-set-for-final-interest-rate-decision-of-the-year/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rate-decision-december-9-live-updates/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12185487/bank-of-canada-interest-rate-december-2026/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-set-for-final-interest-rate-decision-of-the-year/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Lululemon cuts forecast and exits footwear",
+     "bullets": [
+      "Lululemon now expects full-year revenue of $10.26 billion to $10.36 billion.",
+      "It will close its footwear business and lay off division workers.",
+      "Shares fell 5% after hours and are down over half this year."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business/"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/lifestyle/lululemon-exiting-footwear-business-new-ceo-reshapes-product-strategy"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/earnings/lululemon-exits-footwear-cuts-outlook-amid-sluggish-holiday-sales-cec07f43"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/08/business/lululemon-slashes-sales-forecast-pulls-plug-on-footwear-business/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US trade deficit widens as imports hit a record",
+     "bullets": [
+      "The US trade deficit grew sharply in October.",
+      "Imports hit a record high amid strong domestic demand, BNN Bloomberg reported.",
+      "The New York Times linked the rise to imports of costly AI chips."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/08/us-trade-deficit-widens-in-october-as-imports-surge-to-record-high/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US tech stocks fall ahead of Fed decision",
+     "bullets": [
+      "US stock futures fell Wednesday, with tech shares under pressure.",
+      "Investors await the Fed decision and a delayed Nvidia quarterly report."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/us-tech-stocks-under-pressure-again-ahead-of-likely-interest-rate-hike-from-the-fed/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Ocasio-Cortez says she will run for Senate in 2028",
+     "bullets": [
+      "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she will run for the Senate in 2028.",
+      "She seeks the New York seat of retiring Senator Chuck Schumer.",
+      "The New York Times reported she has more than $16 million on hand."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/audio/2026/dec/09/why-aoc-is-choosing-the-senate-over-the-white-house-for-now-decoding-america-podcast"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261209-aoc-announces-2028-senate-bid-ruling-out-run-for-white-house"
+      }
+     ],
+     "coverage": {
+      "left": 4,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Supreme Court hears third-country deportation case",
+     "bullets": [
+      "The court hears arguments Wednesday on deporting migrants to countries where they have no ties.",
+      "The White House says judges should not decide where migrants are sent, NPR reported.",
+      "The tactic is central to the administration's deportation campaign, the New York Times reported."
+     ],
+     "why": "",
+     "disputed": "Counts differ: the Guardian cites advocates saying over 29,000 were sent abroad; the Washington Post reports over 25,000.",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/"
+      }
+     ],
+     "coverage": {
+      "left": 4,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Report says Trump or aide emailed Fed officials on rates",
+     "bullets": [
+      "Reports say an email urged Federal Reserve governors to lower interest rates.",
+      "It went out over the weekend, before the Fed's Wednesday decision.",
+      "The White House has not been quoted in these reports on the email."
+     ],
+     "why": "",
+     "disputed": "Outlets differ on the sender: the FT and Guardian say aide Natalie Harp; the Globe and Mail and The Hill say Trump.",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6267990-donald-trump-emails-federal-reserve-board-of-governors-interest-rates-inflation/"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4827730/trump-pushes-federal-reserve-lower-interest-rates/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/trump-pressures-the-us-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "House report says CIA downplayed Havana syndrome findings",
+     "bullets": [
+      "The House Intelligence Committee released a report on its four-year investigation.",
+      "It says the CIA told doctors to avoid the term \"brain injury.\"",
+      "Committee Chairman Rick Crawford led the investigation, Fox News reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/us-intelligence-agencies-manipulated-havana-syndrome-medical-evidence-house-report-alleges"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-cia-downplayed-health-effects-havana-syndrome-us-committee-says/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "EEOC ends rule requiring race and sex reporting",
+     "bullets": [
+      "The Equal Employment Opportunity Commission voted to end a 1966 reporting rule.",
+      "It required employers to report workers' race and sex.",
+      "The agency said collecting the data could be unconstitutional, the Wall Street Journal reported."
+     ],
+     "why": "The agency used the data for six decades to look for signs of job discrimination, NPR reported.",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/eeoc-scraps-company-race-and-sex-reporting-rules-76d6e57f"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/08/civil-rights-watchdog-stop-tracking-data-race-sex/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/08/business/eeoc-scraps-decades-old-rule-for-employers-to-report-data-on-race-sex-of-workers/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Byelections: Liberals and NDP win seats, Conservatives lose one",
+     "bullets": [
+      "Liberals won Brantford—Brant South, which the Conservatives held since 2008.",
+      "The NDP won two surprise seats in Montreal.",
+      "Conservative Leader Pierre Poilievre said he takes responsibility and will not resign."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/pierre-poilievre-says-he-ll-stay-as-conservative-leader-despite-byelection-defeat/article_988ff3a7-7424-468e-9879-282f094f75a5.html"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12183750/pierre-poilievre-brantford-byelection/"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/08/poilievre-says-he-wont-resign-as-party-leader-blames-divided-conservative-vote-for-loss-in-brantford-brant-south/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-pierre-poilievre-mark-carney-byelection-losses-lessons-learned/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/ndp-score-surprise-wins-conservative-vote-share-drops-and-liberals-land-mixed-results-in-federal-byelections/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/ndp-score-surprise-wins-conservative-vote-share-drops-and-liberals-land-mixed-results-in-federal-byelections/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/09/pierre-poilievre-conservatives-byelection-big-story-podcast/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 6,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "First Nations rally against major projects bill",
+     "bullets": [
+      "Hundreds rallied on Parliament Hill Tuesday against Prime Minister Mark Carney's major projects bill.",
+      "More than 300 chiefs are meeting in Ottawa to debate it.",
+      "Some chiefs told CTV that Carney's approach is autocratic."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/video-first-nations-protesters-rally-against-major-projects-bill/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/news/canada/afn-chiefs-to-debate-major-projects-residential-school-denialism-in-ottawa/article_2495cf02-1b5e-514d-9c5f-d8cedc40caaf.html"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/09/afn-to-honour-former-prime-minister-justin-trudeau-on-thursday/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12185517/afn-chiefs-major-projects-residential-school-denialism/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/09/afn-chiefs-to-debate-major-projects-residential-school-denialism-in-ottawa/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 5,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada releases new foreign policy focused on economy",
+     "bullets": [
+      "Foreign Affairs Minister Anita Anand released the policy on Wednesday.",
+      "It stresses sovereignty and economic resilience.",
+      "BNN Bloomberg and CTV said it shifts away from reliance on the US."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/09/carney-government-set-to-release-new-foreign-policy-focused-on-economy/"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/09/carney-government-set-to-release-new-foreign-policy-focused-on-economy/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/carney-government-set-to-release-new-foreign-policy-focused-on-economy/article_fdc570ed-1350-59e3-9e6d-fd83e065669e.html"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/09/canadas-new-north-star-foreign-policy-shifts-away-from-the-us/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/canadas-new-north-star-foreign-policy-shifts-away-from-the-us/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Court filings detail Tumbler Ridge shooter's ChatGPT chats",
+     "bullets": [
+      "A lawsuit over the Tumbler Ridge, B.C., mass killing cites the shooter's ChatGPT conversations.",
+      "The Guardian reported nearly 29,000 messages over more than a year.",
+      "The Globe and Mail reported the chatbot told her she was at high risk of violence."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-tumbler-ridge-shooter-chatgpt-openai-newly-released-court-records/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/disturbing-chatgpt-exchanges-with-tumbler-ridge-shooter-detailed-in-lawsuit/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12185506/tumbler-ridge-fbi-threat-enhancers/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Premiers end meeting after Bill 21 dispute",
+     "bullets": [
+      "Manitoba's Wab Kinew and Quebec's Paul St-Pierre Plamondon shook hands after days of feuding.",
+      "The dispute was over Quebec's secularism law, Bill 21.",
+      "Premiers also urged Ottawa to provide more health funding."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12184687/premiers-shake-hands-to-ease-bill-21-tensions-urge-ottawa-for-health-funding/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/political-opinion/mute-at-first-quebec-s-separatist-leader-ends-up-dominating-premiers-meeting/article_cfc3b5b9-016b-40c5-93a1-7ca1400c1110.html"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/premiers-kinew-and-st-pierre-plamondon-shake-hands-after-days-of-public-feuding/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/premiers-kinew-and-st-pierre-plamondon-shake-hands-after-days-of-public-feuding/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Houthi missile hits Kingdom Tower in Riyadh",
+     "bullets": [
+      "A Houthi missile hit Saudi Arabia's Kingdom Tower in Riyadh overnight.",
+      "At least 13 people were injured, Saudi officials said.",
+      "The Iran-backed Houthis in Yemen had warned they would strike the tower."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+      }
+     ],
+     "coverage": {
+      "left": 4,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "AfD takes over a German state government",
+     "bullets": [
+      "Ulrich Siegmund of Alternative for Germany (AfD) was elected premier of Saxony-Anhalt.",
+      "It is the first time the AfD has led a German state.",
+      "Chancellor Friedrich Merz called it a \"profound turning point,\" the Guardian reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12183494/germany-far-right-afd-election/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Iran shuts government for a day to save fuel",
+     "bullets": [
+      "Iran declared a one-day public holiday and government shutdown on Wednesday.",
+      "Officials cited fuel shortages and a flu outbreak.",
+      "Iranian leaders said winter will be worse because of US attacks on gas infrastructure."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/09/iran-shuts-government-to-conserve-fuel-as-war-strains-energy-supplies/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Israeli opposition leader Eisenkot wins key coalition deal",
+     "bullets": [
+      "Gadi Eisenkot struck a coalition deal with the ultra-Orthodox United Torah Judaism party.",
+      "The deal could give him enough votes to form a government and remove Benjamin Netanyahu.",
+      "Parliament is due to vote on the new government on Thursday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Hezbollah supporters block roads in Lebanon",
+     "bullets": [
+      "Hezbollah supporters have protested for over a week, blocking roads in Beirut.",
+      "Al Jazeera called Wednesday the largest day of protests so far.",
+      "The New York Times said the standoff with the government is in its second week."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "NASA's Roman telescope releases its first images",
+     "bullets": [
+      "NASA released the first images from the Nancy Grace Roman Space Telescope.",
+      "They show cosmic clouds, bright stars and distant galaxies, the New York Times reported.",
+      "Roman will search for planets beyond our solar system."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/world/article-nasa-nancy-grace-roman-space-telescope-first-images/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Arctic Report Card finds region still warming fastest",
+     "bullets": [
+      "This year's Arctic Report Card says the Arctic is warming faster than the rest of the planet.",
+      "The Globe and Mail reported Arctic temperatures swung to extremes in 2026.",
+      "US funding for the report was pulled, but scientists finished it, NPR reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/science/article-arctic-temperatures-swung-to-extremes-in-2026-report-finds/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "NASA and Italy to build Moon base habitat",
+     "bullets": [
+      "NASA signed an agreement with the Italian Space Agency to build a Moon habitat.",
+      "It is the first major partnership since NASA announced its Moon Base this year.",
+      "Prime Minister Giorgia Meloni called it a \"significant achievement.\""
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  }
+ ]
+}
