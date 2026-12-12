@@ -1,77 +1,55 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T09:30:00-05:00",
- "sources_consulted": 40,
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T09:15:00-05:00",
+ "sources_consulted": 39,
  "top": [
   {
-   "text": "Gadi Eisenkot was sworn in as Israel's prime minister, replacing Benjamin Netanyahu.",
-   "section": "world"
-  },
-  {
-   "text": "US stocks fell about 3% as inflation stayed at 3.7% and Fed rate-hike fears grew.",
-   "section": "finance"
-  },
-  {
-   "text": "Nvidia CEO Jensen Huang told Congress chips were diverted to China and promised changes.",
-   "section": "tech"
-  },
-  {
-   "text": "The Senate votes Friday on a bill to fund the government through March.",
+   "text": "Senate passes stopgap bill funding government through March 19, avoiding a shutdown.",
    "section": "politics"
   },
   {
-   "text": "A car bomb in central Kyiv killed four, including a Ukrainian brigadier general.",
+   "text": "Explosions at a Serbian explosives factory kill at least 11 and injure over 1,600.",
    "section": "world"
+  },
+  {
+   "text": "Russia and Ukraine agree to Christmas and New Year ceasefires and a prisoner swap.",
+   "section": "world"
+  },
+  {
+   "text": "A gunman killed one person in a targeted attack on a Milwaukee mosque.",
+   "section": "politics"
+  },
+  {
+   "text": "India's Prime Minister Modi visits Canada, meeting Prime Minister Carney in Ottawa today.",
+   "section": "canada"
   }
  ],
  "calendar": [
   {
    "when": "Today",
-   "what": "Senate vote on House bill funding the US government through March",
+   "what": "Louisiana House runoff elections in two districts",
    "sources": [
     {
      "name": "The Hill",
-     "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/"
+     "url": "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html"
     }
    ]
   },
   {
    "when": "Today",
-   "what": "Frank Stronach sentenced in Toronto indecent assault case",
+   "what": "Modi visits Parliament Hill and Rideau Hall, meets Prime Minister Carney",
    "sources": [
+    {
+     "name": "CityNews",
+     "url": "https://toronto.citynews.ca/2026/12/12/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/"
+    },
     {
      "name": "CTV News",
-     "url": "https://www.ctvnews.ca/toronto/article/auto-parts-magnate-frank-stronach-set-to-be-sentenced-in-toronto-sex-assault-trial/"
-    }
-   ]
-  },
-  {
-   "when": "Today",
-   "what": "Rally for Indian PM Narendra Modi at Toronto's Rogers Centre",
-   "sources": [
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/12188858/modi-rally-toronto/"
-    }
-   ]
-  },
-  {
-   "when": "Today",
-   "what": "Ottawa details board of inquiry into CFB Wainwright fire",
-   "sources": [
-    {
-     "name": "Globe and Mail",
-     "url": "https://www.theglobeandmail.com/politics/article-ottawa-to-unveil-board-of-inquiry-friday-into-wainwright-fire/"
-    }
-   ]
-  },
-  {
-   "when": "Today",
-   "what": "Court hearing on First Nations child welfare authority's bid to block Manitoba takeover",
-   "sources": [
-    {
-     "name": "CTV News",
-     "url": "https://www.ctvnews.ca/winnipeg/article/first-nations-child-welfare-authority-in-court-to-block-manitoba-takeover/"
+     "url": "https://www.ctvnews.ca/politics/article/modi-set-to-visit-parliament-hill-rideau-hall-today/"
     }
    ]
   }
@@ -82,149 +60,96 @@
    "title": "Tech",
    "items": [
     {
-     "headline": "Nvidia CEO tells Congress chips were diverted to China",
+     "headline": "Ryanair, Jet2 and Wizz Air report customer data breaches",
      "bullets": [
-      "Jensen Huang testified to the House Intelligence Committee on Thursday.",
-      "He said chips were diverted to China and apologized for an affair.",
-      "He proposed that Nvidia keep ownership of and track its newest systems sent abroad."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 15,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/10/us-news/jensen-huang-to-admit-nvidia-chips-have-been-diverted-to-china-before-house-intelligence-committee/"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion"
-      },
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
-      },
-      {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 4,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Hacker exposes passport data of world leaders and celebrities",
-     "bullets": [
-      "A security researcher says he got into immigration systems in six countries.",
-      "He says he reached passport data of millions of travelers.",
-      "The UK government is investigating claims that royals and ex-prime ministers were affected."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Ars Technica",
-       "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "Time names Anthropic CEO Dario Amodei Person of the Year",
-     "bullets": [
-      "Time magazine announced the choice on Thursday.",
-      "Time cited his role in major decisions about how AI will change the world."
+      "Ryanair said about 500,000 passengers had personal details exposed.",
+      "Jet2 said 75,000 customers had limited personal data affected.",
+      "Ryanair's breach came through a third-party payment provider, DW reported."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 4,
      "sources": [
       {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/10/business/anthropic-ceo-dario-amodei-is-times-person-of-the-year/"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o"
+       "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 2,
-      "right": 1,
+      "center": 3,
+      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "GTA VI wins game of the year at Game Awards",
+     "headline": "Researcher publishes passports of world leaders and celebrities",
      "bullets": [
-      "Rockstar's game won eight awards at the ceremony in Los Angeles.",
-      "Lady Gaga made a surprise appearance."
+      "Security researcher Eaton Zveare said he breached border systems in six countries.",
+      "The leaked documents include those of Prince Harry and Bill Gates, the outlets reported.",
+      "The six countries are Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
-       "name": "Wired",
-       "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o"
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/sci-tech/article/prince-harry-bill-gates-angelina-jolie-celebrities-politicians-and-tech-leaders-caught-up-in-massive-passport-hack/"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems"
       }
      ],
      "coverage": {
       "left": 1,
       "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Maryland declares emergency over cyberattack on unemployment system",
+     "bullets": [
+      "Governor Wes Moore declared a state of emergency on Friday.",
+      "The state shut down its unemployment insurance portal.",
+      "The New York Times reported at least 25 states were affected."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
       "right": 0,
-      "unrated": 1
+      "unrated": 0
      }
     }
    ]
@@ -234,116 +159,62 @@
    "title": "Finance & Markets",
    "items": [
     {
-     "headline": "US stocks fall about 3% on inflation and AI worries",
+     "headline": "Oil falls to lowest price since August",
      "bullets": [
-      "The Dow, S&P 500 and Nasdaq each lost about 3% on Thursday.",
-      "Investors expect more Fed rate hikes after inflation stayed high.",
-      "Taiwan and South Korea stocks fell about 5.3% on Friday."
+      "Oil prices have dropped about 25% since the end of October, the New York Times reported.",
+      "Hopes of easing tensions in the Middle East drove the fall, BBC reported.",
+      "US stocks held firmer Friday after Thursday's sell-off, BNN Bloomberg reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 6,
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/10/business/dow-plummets-1100-points-after-inflation-report-as-interest-rate-ai-fears-mount/"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+       "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink/"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+       "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
       }
      ],
      "coverage": {
-      "left": 3,
-      "center": 2,
-      "right": 1,
+      "left": 1,
+      "center": 3,
+      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "US inflation held at 3.7% in November",
+     "headline": "Netflix reported to win US World Cup rights",
      "bullets": [
-      "Lower gasoline prices helped inflation ease slightly from October.",
-      "The rate is still well above the Fed's 2% target."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 7,
-     "sources": [
-      {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/economy/cpi-inflation-november-2026"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
-      },
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/10/business/inflation-cools-slightly-in-november-but-remains-stubbornly-high-over-the-year/"
-      }
-     ],
-     "coverage": {
-      "left": 3,
-      "center": 2,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Trump criticizes Fed after it raises interest rates",
-     "bullets": [
-      "The Fed raised its rate by a quarter point this week.",
-      "President Trump said Fed Chair Kevin Warsh lacks courage to push for cuts.",
-      "The Fed signaled more hikes are expected."
+      "Netflix will pay at least $3.5 billion for 2030 and 2034 US rights, reports said.",
+      "It beat Fox Sports for the rights, the New York Times reported.",
+      "Some US politicians and broadcasters criticized the deal, the New York Post reported."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-trump-us-fed-interest-rate-policy-december-10/"
-      },
-      {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html"
+       "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76"
       }
      ],
      "coverage": {
@@ -354,63 +225,41 @@
      }
     },
     {
-     "headline": "Oil falls to lowest price since August",
+     "headline": "Stellantis agrees to keep idled Brampton plant",
      "bullets": [
-      "Brent crude fell as much as 6% on Friday.",
-      "The BBC and FT linked the drop to hopes of easing in the US-Iran war."
+      "Stellantis dropped plans to sell the Ontario plant to Roshel.",
+      "Ottawa and Ontario will give up to $477 million over three years.",
+      "Unifor represents about 2,200 workers at the plant."
      ],
      "why": "",
-     "disputed": "",
-     "outlet_count": 3,
+     "disputed": "Job guarantees for the plant's workers remain unclear, Global News reported.",
+     "outlet_count": 5,
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12188892/stellantis-brampton-assembly-plant-sale/"
       },
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/11/stellantis-agrees-to-stop-plant-sale-after-feds-province-pledge-nearly-500-million/"
       },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Fed finalizes looser capital rules for big banks",
-     "bullets": [
-      "The rules let banks hold billions of dollars less in reserve funds.",
-      "Three Democratic-appointed Fed governors dissented.",
-      "Banks say it will spur lending."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-wall-street-us-banks-capital-relief-as-fed-regulations-overhaul/"
+       "url": "https://www.theglobeandmail.com/business/article-stellantis-idled-brampton-plant-sale-reversal/"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108"
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/local-news/stellantis-wont-sell-brampton-plant-new-deal-with-governments"
       },
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html"
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/a-timeline-of-the-stellantis-assembly-plant-in-brampton-ont/"
       }
      ],
      "coverage": {
-      "left": 1,
-      "center": 2,
-      "right": 0,
+      "left": 0,
+      "center": 4,
+      "right": 1,
       "unrated": 0
      }
     }
@@ -421,11 +270,105 @@
    "title": "US Politics",
    "items": [
     {
-     "headline": "Senate votes Friday on bill to avoid shutdown",
+     "headline": "Senate passes stopgap bill and avoids shutdown",
      "bullets": [
-      "The House-passed bill would fund the government into March.",
-      "Majority Leader John Thune dropped plans for a larger spending package.",
-      "The current funding runs out Friday night."
+      "The Senate passed the bill late Friday, hours before the midnight deadline.",
+      "It funds the government through March 19.",
+      "The bill now goes to President Trump to sign."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 11,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/"
+      },
+      {
+       "name": "STAT",
+       "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/senate-hits-speed-bump-in-passing-funding-bill-to-avert-shutdown-4b3a01c5"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Appeals court blocks Pentagon from punishing Sen. Mark Kelly",
+     "bullets": [
+      "A federal appeals court ruled 2-to-1 against the Pentagon on Friday.",
+      "Defense Secretary Pete Hegseth had sought to censure and demote the Arizona Democrat.",
+      "Kelly had told troops to refuse illegal orders in a video."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/11/mark-kelly-pete-hegseth-punishment"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/national-security/appeals-court-wont-allow-pentagon-censure-of-sen-mark-kelly-6ca34ddc"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Gunman attacks Milwaukee mosque",
+     "bullets": [
+      "Police called the shooting a targeted attack on the Muslim community.",
+      "One person was killed. The 19-year-old suspect also died.",
+      "Police found rifles and body armor with a swastika, Chief Jeffrey Norman said."
      ],
      "why": "",
      "disputed": "",
@@ -433,162 +376,97 @@
      "sources": [
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/lawmakers-downplay-shutdown-fears-funding-fight-exposes-cracks-capitol-hill"
-      },
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/deflated-thune-drops-megabill-plan-easing-path-to-avoiding-shutdown-d3da7377"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+       "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
       },
       {
        "name": "The Hill",
-       "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/"
+       "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/"
       },
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963"
+       "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero"
       }
      ],
      "coverage": {
       "left": 4,
-      "center": 3,
-      "right": 1,
+      "center": 4,
+      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "House passes Iran war powers resolution 213-208",
+     "headline": "Supreme Court to hear Trump US attorney appointments case",
      "bullets": [
-      "The measure directs President Trump to end military action unless Congress approves.",
-      "All Democrats and four Republicans voted yes.",
-      "It is the fourth such resolution the House has passed."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 0,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Trump says it was time for Netanyahu to go",
-     "bullets": [
-      "Trump spoke with new Israeli PM Gadi Eisenkot.",
-      "He invited Eisenkot to the White House."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/11/us-news/trump-reacts-to-benjamin-netanyahus-ouster-as-israeli-prime-minister-it-was-time/"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/administration/6274013-donald-trump-benjamin-netanyahu-gadi-eisenkot-israel-election-reactio/"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 3,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Teen charged in fatal Florida crash after ICE stop",
-     "bullets": [
-      "A US citizen died when a vehicle fled an attempted ICE traffic stop.",
-      "Officials said the 18-year-old driver is a Honduran who was ordered deported in 2024."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/nation/2026/12/10/teen-charged-fatal-florida-crash-after-attempted-ice-stop/"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/us-citizen-killed-florida-crash-illegal-immigrants-flee-ice-traffic-stop-dhs"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/11/us-news/honduran-illegal-migrant-allegedly-kills-florida-driver-while-trying-to-evade-ice-capture-feds/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 0,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Judge lets New York murder case against Mangione proceed",
-     "bullets": [
-      "The ruling allows a state trial alongside the federal case.",
-      "His lawyers had argued the state case should be dismissed as double jeopardy."
+      "The justices will decide if the appointments break a federal law on filling vacancies.",
+      "The administration used temporary appointments to fill top prosecutor jobs."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/10/luigi-mangione-judge-decides-state-murder-case"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
       },
       {
        "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/nation/2026/12/10/ny-judge-denies-mangiones-request-halt-state-murder-trial/"
+       "url": "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Louisiana holds final two House runoffs",
+     "bullets": [
+      "Voting is Saturday in two districts Trump won by over 30 points in 2024.",
+      "Democratic wins would give the party 261 and 262 House seats, the New York Times reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/anti-white-racism-rape-allegation-residency-questions-cloud-final-two-midterm-races-decide-house-split"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html"
       }
      ],
      "coverage": {
       "left": 1,
       "center": 1,
-      "right": 0,
+      "right": 1,
       "unrated": 0
      }
     }
@@ -599,222 +477,171 @@
    "title": "Canada",
    "items": [
     {
-     "headline": "Stellantis cancels sale of idled Brampton plant",
+     "headline": "Modi visits Canada, meets Carney in Ottawa today",
      "bullets": [
-      "Ottawa and Ontario will give Stellantis up to $159 million a year for three years.",
-      "The deal includes the union Unifor, which represents about 2,200 workers."
+      "Indian Prime Minister Narendra Modi began his first official Canada visit in over a decade.",
+      "Thousands attended his Toronto rally on Friday. Sikh protesters also gathered.",
+      "He is due on Parliament Hill and at Rideau Hall Saturday."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 8,
+     "outlet_count": 10,
      "sources": [
       {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-stellantis-idled-brampton-plant-sale-reversal/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/stellantis-agrees-to-reverse-sale-of-idled-ontario-assembly-plant-says-union/"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/11/stellantis-agrees-to-reverse-sale-of-idled-ontario-assembly-plant-says-union/"
-      },
-      {
        "name": "Global News",
-       "url": "https://globalnews.ca/news/12188892/stellantis-brampton-assembly-plant-sale/"
+       "url": "https://globalnews.ca/news/12188858/modi-rally-toronto/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-indian-prime-minister-narendra-modi-canada-visit-rally-mark-carney/"
       },
       {
        "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/11/stellantis-agrees-to-stop-plant-sale-after-feds-province-pledge-nearly-500-million/"
+       "url": "https://ipolitics.ca/2026/12/11/indian-pm-modi-lands-in-toronto-ahead-of-rally-at-rogers-centre-thousands-expected/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/protestors-truck-sign-calling-modi-a-terrorist-as-indian-pm-visits-canada/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba"
+       "url": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5"
       },
       {
-       "name": "Toronto Sun",
-       "url": "https://torontosun.com/news/local-news/stellantis-wont-sell-brampton-plant-new-deal-with-governments"
+       "name": "DW",
+       "url": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 7,
+      "center": 8,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada confirms new foreign spy service, no 'licence to kill'",
+     "bullets": [
+      "Canadians learned this week the government had quietly set up a foreign intelligence service.",
+      "It operates under the Canadian Security Intelligence Service.",
+      "Prime Minister Mark Carney ruled out a \"licence to kill\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/no-licence-to-kill-for-canadians-spying-under-new-foreign-intel-service-carney-confirms/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/11/no-licence-to-kill-for-canadians-spying-under-new-foreign-intel-service-carney-confirms/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "B.C. introduces new oil and gas royalty system",
+     "bullets": [
+      "Royalties will rise and fall with prices.",
+      "Companies will initially pay 5%, similar to Alberta's system, the Globe and Mail reported."
+     ],
+     "why": "",
+     "disputed": "Outlets reported mixed reviews, from a \"step-forward\" to a \"bargain-basement\" price.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-bc-oil-gas-royalties-december-11/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/oil-and-gas-royalties-in-bc-to-go-up-as-prices-rise-under-new-system/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/11/oil-and-gas-royalties-in-bc-to-go-up-as-prices-rise-under-new-system/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Former judge Sheilah Martin to lead Wainwright fire inquiry",
+     "bullets": [
+      "The fire at CFB Wainwright in Alberta killed five soldiers.",
+      "Martin is a former Supreme Court of Canada justice.",
+      "Military police said over four hours passed before injuries were first reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/edmonton/article/ex-supreme-court-justice-sheilah-martin-to-lead-board-probing-wainwright-fire/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/alberta/article-cfb-wainwright-fire-board-inquiry/"
+      },
+      {
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/national/investigators-four-hour-gap-deadly-cfb-wainwright-fire"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
       "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "Carney reveals Canada's new foreign spy service",
+     "headline": "Conservative MP Michael Kram to resign, run provincially",
      "bullets": [
-      "Prime Minister Mark Carney said the service has quietly been set up.",
-      "It cannot start work abroad until Parliament approves new powers.",
-      "Canada is the only G7 country without a dedicated foreign spy agency."
+      "Kram is a three-term Regina MP.",
+      "He plans to run for the Saskatchewan Party in provincial politics.",
+      "He is the sixth Conservative MP to leave early since the 2025 election."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 8,
+     "outlet_count": 3,
      "sources": [
       {
        "name": "Global News",
-       "url": "https://globalnews.ca/news/12187163/liberals-new-spy-strategy-melds-national-interest-with-national-security/"
-      },
-      {
-       "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/federal/cp-newsalert-canada-is-creating-a-full-fledged-foreign-spy-service/article_cf3bd5eb-62ac-59de-9dd8-f25a16361553.html"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-canada-csis-spies-broader-mandate-abroad/"
+       "url": "https://globalnews.ca/news/12189031/regina-conservative-mp-michael-kram-is-resigning-from-federal-politics/"
       },
       {
        "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/10/carney-announces-foreign-spy-services-says-its-ready-to-go-once-parliament-approves/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/carney-reveals-plan-for-foreign-spy-service/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/10/carney-reveals-plan-for-foreign-spy-service/"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 6,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Indian PM Modi visits Toronto; Carney skips rally",
-     "bullets": [
-      "A rally for Narendra Modi is set for the Rogers Centre on Friday.",
-      "Carney said skipping it \"made sense\" given his meeting schedule.",
-      "Canadian Sikh groups oppose the event."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 7,
-     "sources": [
-      {
-       "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/federal/carney-says-it-made-sense-to-skip-modi-rally-during-visit-due-to-meeting-schedule/article_ce06d087-a850-59c7-a033-498ff7c9ec8f.html"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/pm-carney-says-it-made-sense-to-skip-modi-rally-during-visit-due-to-meeting-schedule/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/10/pm-carney-says-it-made-sense-to-skip-modi-rally-during-visit-due-to-meeting-schedule/"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/11/thousands-expected-to-attend-rally-for-indian-pm-modi-at-torontos-rogers-centre/"
+       "url": "https://ipolitics.ca/2026/12/11/michael-kram-to-resign-as-an-mp-run-for-saskatchewan-legislature/"
       },
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-india-modi-rally-toronto-rogers-centre/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12187657/modi-visit-carney-economy/"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 5,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Military to hold public inquiry into CFB Wainwright fire",
-     "bullets": [
-      "The fire at the Alberta base killed five soldiers.",
-      "Military police released some details on Thursday evening."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-ottawa-to-unveil-board-of-inquiry-friday-into-wainwright-fire/"
-      },
-      {
-       "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/federal/deadly-fire-at-cfb-wainwright-to-be-investigated-by-public-board-of-inquiry/article_a322fa7a-6f14-54b6-8831-137570e793ba.html"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/10/military-police-release-details-of-deadly-fire-at-cfb-wainwright/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12188885/cfb-wainwright-public-board-of-inquiry/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/edmonton/article/military-to-provide-update-on-cfb-wainwright-fire/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 4,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Senators say they will vote against Bill C-39 unamended",
-     "bullets": [
-      "Members of the Senate Indigenous Peoples committee made the warning Thursday.",
-      "C-39 is Carney's major projects bill.",
-      "They say it clashes with existing Indigenous rights law."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-bill-c-39-appears-to-clash-with-indigenous-rights-law-senate-committee/"
-      },
-      {
-       "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/10/some-senators-say-theyll-vote-against-major-projects-bill-c-39-if-its-not-amended/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/some-senators-say-theyll-vote-against-pm-carneys-bill-c-39-if-left-unamended/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/10/some-senators-say-theyll-vote-against-pm-carneys-bill-c-39-if-left-unamended/"
+       "url": "https://www.theglobeandmail.com/politics/article-saskatchewan-conservative-mp-michael-kram-re-election/"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 4,
+      "center": 3,
       "right": 0,
       "unrated": 0
      }
@@ -826,105 +653,143 @@
    "title": "World",
    "items": [
     {
-     "headline": "Eisenkot sworn in as Israel's prime minister",
+     "headline": "Explosions at Serbian explosives factory kill at least 11",
      "bullets": [
-      "Former military chief Gadi Eisenkot replaced Benjamin Netanyahu after a narrow Knesset vote.",
-      "He vowed to \"change the course\" of Israel.",
-      "Netanyahu said he will keep fighting, the BBC reported."
+      "More than 1,600 people were injured, DW reported.",
+      "Residents of the town near Belgrade were evacuated.",
+      "The Financial Times said authorities are not ruling out sabotage."
      ],
      "why": "",
-     "disputed": "",
-     "outlet_count": 15,
+     "disputed": "Early reports gave lower death tolls of 7 and injuries of 1,300. Later reports gave 11 and 1,600.",
+     "outlet_count": 9,
      "sources": [
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700"
       },
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o"
       },
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israeli-pm-ousting-benjamin-netanyahu"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 5,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Car bomb in Kyiv kills four, including a general",
-     "bullets": [
-      "Officials said Brigadier General Serhii Sirchenko was among the dead.",
-      "Russian strikes elsewhere in Ukraine also killed people overnight.",
-      "The New York Times called it a new type of attack in Kyiv."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 6,
-     "sources": [
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/11/more-than-a-dozen-killed-in-russian-strikes-on-ukraine-overnight-and-into-friday/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+       "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8"
       },
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+       "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+       "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f"
       }
      ],
      "coverage": {
-      "left": 2,
-      "center": 4,
+      "left": 3,
+      "center": 5,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "AfD takes power in German state",
+     "headline": "Russia and Ukraine agree to holiday ceasefires",
      "bullets": [
-      "The Alternative for Germany (AfD) took power in Saxony-Anhalt on Tuesday.",
-      "The NYT called it the first state government of its kind since 1945.",
-      "It has announced an all-male cabinet."
+      "President Trump announced two ceasefires after calls with Putin and Zelenskyy.",
+      "The truces cover Christmas and New Year.",
+      "Both sides also agreed to swap 3,404 prisoners, Al Jazeera reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 6,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Israeli strikes kill 10 in Gaza as Eisenkot takes office",
+     "bullets": [
+      "Gadi Eisenkot took office as Israel's prime minister.",
+      "The dead include a former Palestinian national basketball player, Al Jazeera reported.",
+      "BBC said the strikes ended a sense of cautious optimism."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Catalan leader Puigdemont returns to Spain after nine years",
+     "bullets": [
+      "He fled to Belgium after the failed 2017 independence bid.",
+      "Al Jazeera said he returned after an amnesty decision by Spain's Supreme Court."
      ],
      "why": "",
      "disputed": "",
@@ -932,15 +797,15 @@
      "sources": [
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629"
+       "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile"
       },
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"
       }
      ],
      "coverage": {
@@ -951,56 +816,22 @@
      }
     },
     {
-     "headline": "Xi to attend Trump's G20 summit in Miami next week",
+     "headline": "Alternative for Germany wins Saxony-Anhalt state vote",
      "bullets": [
-      "Trump invited Chinese President Xi Jinping and the two spoke by phone.",
-      "Saudi Crown Prince Mohammed bin Salman is skipping the summit, Fox News reported."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 3,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Colombia says airstrike killed 20 FARC dissidents",
-     "bullets": [
-      "President Abelardo de la Espriella announced the strike on a camp.",
-      "He said a day earlier he survived an attempted drone attack on his helicopter."
+      "The Alternative for Germany party won control of the state.",
+      "It says it rejects \"globalist climate ideology\", the Guardian reported."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
       }
      ],
      "coverage": {
@@ -1017,82 +848,42 @@
    "title": "Science & Health",
    "items": [
     {
-     "headline": "Ebola outbreak in Congo passes 13,000 confirmed cases",
+     "headline": "CDC raises US measles death count to 17",
      "bullets": [
-      "Nearly 6,500 deaths have been recorded.",
-      "Violence and attacks on health facilities are hampering the response."
+      "The CDC now matches the deaths reported by state health departments.",
+      "State experts agreed a national definition of a measles death this week.",
+      "Health Secretary Robert F. Kennedy Jr. had said two deaths may have been \"fabricated\", Wired reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 5,
      "sources": [
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445"
+       "name": "Wired",
+       "url": "https://www.wired.com/story/what-counts-as-a-measles-death/"
       },
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/11/ebola-outbreak-in-congo-tops-13000-confirmed-cases/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "New heart disease guidelines stress prevention across life",
-     "bullets": [
-      "Medical societies overhauled their guidelines on Thursday.",
-      "Prevention can start before birth and continue into old age.",
-      "The American Heart Association added sex-specific risk factors."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "STAT",
-       "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html"
       },
       {
        "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/health/2026/12/10/heart-health-guidelines-put-new-focus-sex-specific-risk-factors/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 0,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "Archaeologists resume work on medieval church in Sudan",
-     "bullets": [
-      "The large church is buried in the northern desert at Old Dongola.",
-      "Work paused for three years because of war."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia"
+       "url": "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan"
+       "name": "STAT",
+       "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
       }
      ],
      "coverage": {
-      "left": 1,
-      "center": 1,
+      "left": 2,
+      "center": 0,
       "right": 0,
-      "unrated": 0
+      "unrated": 3
      }
     }
    ]
