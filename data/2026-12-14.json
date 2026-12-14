@@ -1,0 +1,926 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T09:20:00-05:00",
+ "sources_consulted": 40,
+ "top": [
+  {
+   "text": "Trump hosts the G20 summit in Miami; Putin will join by video.",
+   "section": "world"
+  },
+  {
+   "text": "An earthquake in northwest China killed at least 61 people.",
+   "section": "world"
+  },
+  {
+   "text": "Israel's new government approved an official inquiry into the October 7 attack.",
+   "section": "world"
+  },
+  {
+   "text": "Former Prime Minister Paul Martin died at 88.",
+   "section": "canada"
+  },
+  {
+   "text": "The UK blamed Russia for a June cyberattack on its energy sector.",
+   "section": "tech"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "G20 leaders' summit opens at Trump's Doral resort in Miami",
+   "sources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "White House panel holds hearing on firing Fed governor Lisa Cook",
+   "sources": [
+    {
+     "name": "Wall Street Journal",
+     "url": "https://www.wsj.com/politics/policy/lisa-cook-fed-white-house-trump-hearing-797b262b"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Meta's Instagram, Facebook and WhatsApp hit by outage",
+     "bullets": [
+      "Tens of thousands of users could not load feeds or send messages.",
+      "Downdetector, an outage tracker, logged more than 40,000 reports.",
+      "Meta said it fixed the problem and apologised."
+     ],
+     "why": "",
+     "disputed": "The cause was not immediately clear, the Globe and Mail reported.",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/14/us-news/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-instagram-facebook-and-whatsapp-recover-after-meta-outage/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/14/metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 5,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "UK blames Russia for June cyberattack on energy sector",
+     "bullets": [
+      "Prime Minister Andy Burnham said Russia's FSB spy agency was behind it.",
+      "The UK sanctioned a Russian intelligence cyber unit.",
+      "The Kremlin called the allegations groundless."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "AJ Bell says hackers accessed customer data",
+     "bullets": [
+      "The UK investment firm said it found a security incident.",
+      "It said customers' assets and investments remain secure.",
+      "It follows a similar incident at Hargreaves Lansdown."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Flair Airlines says passenger data was accessed in breach",
+     "bullets": [
+      "An unauthorized party got into reservation records late last month.",
+      "It used a weakness in a third-party booking system.",
+      "Flair warned customers about scam emails."
+     ],
+     "why": "Customers may get emails that pretend to come from Flair.",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-flair-airlines-data-breach-scam-emails/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12191493/flair-airlines-data-breach/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/14/flair-airlines-warns-of-scam-emails-after-customer-data-accessed-in-breach/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "BP agrees to sell North Sea business for $3.6 billion",
+     "bullets": [
+      "BP is selling its last UK North Sea oil and gas operations.",
+      "The deal ends more than 60 years of BP drilling there.",
+      "BP put the business up for sale in mid-year."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/14/bp-agrees-to-sell-its-north-sea-operations-for-us36b/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Saudi Arabia sharply cuts oil output in November",
+     "bullets": [
+      "OPEC reported the drop on Monday.",
+      "Attacks on tankers near the Strait of Hormuz continued for a second month."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/14/saudi-arabia-cuts-oil-production-sharply-in-november/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/energy-oil/saudi-crude-output-falls-in-november-amid-escalating-attacks-451f865e"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Rio Tinto expects higher iron ore, copper output",
+     "bullets": [
+      "A big iron ore project in Guinea is ramping up.",
+      "An underground copper mine in Mongolia is also expanding.",
+      "Merger talks with Glencore collapsed earlier."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-rio-tinto-copper-production-capital/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US stock futures edge up before a busy week",
+     "bullets": [
+      "Investors await central bank decisions, US inflation data and earnings.",
+      "Retail sales and jobs data also come this week.",
+      "The G20 summit starts Monday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "White House panel holds hearing on firing Fed's Lisa Cook",
+     "bullets": [
+      "Three Trump appointees will hold the closed-door hearing Monday.",
+      "Cook, a Federal Reserve governor, said she will not attend.",
+      "She cited concerns about fairness."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/lisa-cook-fed-white-house-trump-hearing-797b262b"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump meets Saudi defense minister in Florida",
+     "bullets": [
+      "President Trump met Prince Khalid bin Salman on Sunday night.",
+      "Trump said he hopes Saudi Arabia will join the Abraham Accords.",
+      "Axios reported the prince urged easing tensions with Iran."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump to host Israel's new prime minister at Mar-a-Lago",
+     "bullets": [
+      "Gadi Eisenkot is set to visit next week.",
+      "It is his first trip abroad as prime minister.",
+      "Iran and Gaza are expected on the agenda."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/world/4833109/trump-meeting-gadi-eisenkot-first-talks-new-israeli-prime-minister-mar-a-lago/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ivanka Trump says she is not considering UN ambassador job",
+     "bullets": [
+      "President Trump had floated her for the post.",
+      "She cited family life in Miami.",
+      "Mike Waltz is the outgoing ambassador."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4833078/ivanka-trump-declines-un-ambassador-role/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Democrats pick Philadelphia for 2028 national convention",
+     "bullets": [
+      "The convention will run Aug. 7 to 10, 2028.",
+      "Pennsylvania is a key battleground state."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Former prime minister Paul Martin dies at 88",
+     "bullets": [
+      "Martin was Canada's 21st prime minister, from 2003 to 2006.",
+      "As finance minister he balanced the budget and overhauled the Canada Pension Plan.",
+      "His sons confirmed his death Sunday evening."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 11,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12190999/paul-martin-death/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-former-prime-minister-paul-martin-has-died-family-says/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/paul-martin-canada-s-21st-prime-minister-is-dead-at-88/article_6ec4dd96-f5f4-11ee-a6ee-4b996acb6167.html"
+      },
+      {
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/national/former-prime-minister-paul-martin-dead-at-88"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/former-prime-minister-paul-martin-dies-at-age-88/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/13/former-pm-martin-remembered-as-generous-man-who-paved-way-for-modern-canada/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Carney at G20 in Miami, no one-on-one with Trump scheduled",
+     "bullets": [
+      "Prime Minister Mark Carney has meetings with several leaders on day one.",
+      "They include leaders of Australia, India, the EU and Germany.",
+      "Carney also pushes for AI safeguards."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 13,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/news/canada/carney-has-one-on-one-time-with-several-world-leaders-at-g20-but-not-with-trump/article_f6708084-0d7d-5462-a44d-9bab7678bc65.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/14/carney-has-one-on-one-time-with-several-world-leaders-at-g20-but-not-with-trump/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12191481/g20-summit-mark-carney/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/carney-in-miami-for-g20-summit-hosted-by-trump-pushes-for-ai-safeguards/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/14/carney-in-miami-for-g20-summit-hosted-by-trump-pushes-for-ai-safeguards/"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/14/g20-opens-in-florida-no-carney-and-trump-meeting-scheduled-as-of-yet/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-mark-carney-g20-summit-trade-talks-artificial-intelligence-dec-13/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 6,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada's inflation falls to 2.4% in November",
+     "bullets": [
+      "Statistics Canada reported the drop on Monday.",
+      "Lower gas prices drove the decline.",
+      "It is the first reading below 3% since June."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/economy/article-statistics-canada-inflation-report-november/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Federal departments expand use of AI",
+     "bullets": [
+      "Departments use AI to find contraband.",
+      "Some also use it to review disability benefit applications.",
+      "Government documents show the use is growing."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/article_15e70486-daa3-5c12-adb9-a7b7e769bbd5.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/14/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12191487/federal-departments-ai-use/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/14/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Trump hosts G20 in Miami; Putin joins by video",
+     "bullets": [
+      "Leaders are meeting at Trump's Doral resort for two days.",
+      "China's Xi Jinping is attending.",
+      "Ukraine's Zelensky was not invited."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 13,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Earthquake in northwest China kills at least 61",
+     "bullets": [
+      "The quake struck Gansu province early Monday.",
+      "Dozens are trapped under rubble in freezing weather.",
+      "Thousands of homes were damaged."
+     ],
+     "why": "",
+     "disputed": "Outlets report magnitude 5.8 (BBC, DW) or 5.4 (France 24, Guardian). Death tolls are 61 or 62.",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Israel approves official inquiry into October 7 attack",
+     "bullets": [
+      "New Prime Minister Gadi Eisenkot's cabinet approved it unanimously.",
+      "It will examine security failures before the 2023 Hamas attack.",
+      "The NYT said it includes Benjamin Netanyahu's actions."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/14/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Serbia investigates deadly explosives plant blast",
+     "bullets": [
+      "The WSJ reported 13 dead and more than 1,700 injured.",
+      "Serbia is holding three days of mourning.",
+      "Officials have not ruled out sabotage."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Dozens trapped after coal mine explosion in eastern India",
+     "bullets": [
+      "The blast hit a mine in West Bengal.",
+      "Two people died and at least 53 workers are trapped.",
+      "A preliminary probe points to a methane gas buildup."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/13/india-coal-mine-explosion-kills-2-people-and-leaves-at-least-53-workers-trapped/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Bristol Myers and J&J blood thinner fails stroke trial",
+     "bullets": [
+      "The experimental drug did not meet its main goal.",
+      "The late-stage trial tested prevention of repeat strokes.",
+      "Bristol Myers Squibb announced the result Monday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "STAT",
+       "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  }
+ ]
+}
