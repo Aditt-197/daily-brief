@@ -1,69 +1,61 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15T09:20:00-05:00",
- "sources_consulted": 40,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T09:20:00-05:00",
+ "sources_consulted": 39,
  "top": [
   {
-   "text": "Putin told the G20 Russia is open to peace; European leaders criticized him.",
-   "section": "world"
-  },
-  {
-   "text": "The U.S. signed trade deals with India and Vietnam at the G20.",
-   "section": "finance"
-  },
-  {
-   "text": "A judge dismissed the third criminal case against James Comey.",
+   "text": "G20 summit in Florida ended with a declaration that does not mention Ukraine.",
    "section": "politics"
   },
   {
-   "text": "Russia and Ukraine plan their largest prisoner swap of the war.",
+   "text": "Russia and Ukraine began their largest prisoner swap, exchanging 500 each on Tuesday.",
    "section": "world"
   },
   {
-   "text": "Porter Airlines pilots gave 72-hour strike notice.",
-   "section": "canada"
+   "text": "A Border Patrol agent was charged with murder in Alex Pretti's killing.",
+   "section": "politics"
+  },
+  {
+   "text": "Four states sued OpenAI, Anthropic, Google and others over AI safety.",
+   "section": "tech"
+  },
+  {
+   "text": "Nvidia CEO Jensen Huang reportedly told Congress about more affairs with foreign nationals.",
+   "section": "tech"
   }
  ],
  "calendar": [
   {
    "when": "Today",
-   "what": "G20 summit enters its final day, focused on AI",
+   "what": "Singapore PM Lawrence Wong makes official visit to Ottawa, meets PM Carney",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12194559/singapore-pm-visit-canada/"
     },
     {
      "name": "Globe and Mail",
-     "url": "https://www.theglobeandmail.com/world/article-trump-xi-g20-summit-trade-talks/"
-    }
-   ]
-  },
-  {
-   "when": "Tonight",
-   "what": "Trump and Xi Jinping meet at a dinner at the G20",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o"
+     "url": "https://www.theglobeandmail.com/canada/article-singapore-pm-visit-to-canada/"
     }
    ]
   },
   {
    "when": "Today",
-   "what": "Russia-Ukraine prisoner swap begins in Belarus (runs two days)",
+   "what": "India's PM Modi due to sign EU free trade deal in Brussels",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-    },
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "House Republican leaders try fast-track votes on defense and foreign-spying bills",
+   "sources": [
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/"
     }
    ]
   }
@@ -74,100 +66,191 @@
    "title": "Tech",
    "items": [
     {
-     "headline": "Google launches free Gemini Agent in four countries",
+     "headline": "Four states sue AI companies over safety risks",
      "bullets": [
-      "Google began rolling out Gemini Agent on Monday.",
-      "It works in one chat across phone, web, Mac and Windows.",
-      "It is available in the U.S., Canada, Australia and South Korea."
+      "Four state attorneys general filed a federal lawsuit against major AI developers.",
+      "Defendants include OpenAI, Anthropic, Google, Meta, SpaceX and Chinese firm Alibaba.",
+      "The states want a court order requiring new safety practices before new AI systems launch."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Nvidia CEO reportedly admits more affairs to Congress",
+     "bullets": [
+      "The New York Times reported Jensen Huang told a closed House hearing of more affairs.",
+      "The Wall Street Journal reported New York's attorney general is investigating Nvidia.",
+      "The inquiry asks what Nvidia's board knew about his relationship with a former Megaspeed executive."
+     ],
+     "why": "",
+     "disputed": "Reports rely on people familiar with the closed hearing, not published testimony.",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/16/us-news/ny-ag-tish-james-launches-investigation-in-nvidia-over-jensen-huang-affairs/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/policy/national-security/4835738/jensen-huang-admits-more-affairs-foreign-women-classified-hearing/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 2,
+      "right": 3,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "EU approves Tesla's assisted-driving software",
+     "bullets": [
+      "EU member states voted to approve Tesla's driver-assistance system.",
+      "The software still requires a person behind the wheel.",
+      "In Europe it is called \"Assisted Driving\" instead of Full Self-Driving."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/international-business/article-tesla-assisted-driving-tech-gets-backing-from-eu-member-states/"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo"
+      },
+      {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Trump rejects global AI rules at G20",
+     "bullets": [
+      "President Trump said the US and China will decide AI's next steps.",
+      "He said he is open to talks with China on some AI guardrails.",
+      "He rejected broad international regulation of AI."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 4,
      "sources": [
       {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12193333/trump-ai-guardrails-xi-jinping-china-g20/"
       },
       {
-       "name": "Ars Technica",
-       "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
-      },
-      {
-       "name": "Wired",
-       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/technology/article-google-launches-gemini-ai-agent-emails-schedules-errands/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 1,
-      "right": 0,
-      "unrated": 3
-     }
-    },
-    {
-     "headline": "Meta and Microsoft services hit by outages",
-     "bullets": [
-      "Instagram, Facebook and WhatsApp went down for tens of thousands of users Monday.",
-      "Meta said it fixed the problem and apologized.",
-      "Microsoft 365 and Azure outages also hit Europe and India."
-     ],
-     "why": "India's largest airline cancelled 287 flights, the Guardian reported.",
-     "disputed": "",
-     "outlet_count": 6,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-instagram-facebook-and-whatsapp-recover-after-meta-outage/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/14/metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users/"
-      },
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+       "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 4,
+      "center": 3,
       "right": 0,
-      "unrated": 1
+      "unrated": 0
      }
     },
     {
-     "headline": "AI-led hacks hit dozens of U.S. government websites",
+     "headline": "Meta limits teens' Instagram and Facebook use",
      "bullets": [
-      "About 80 U.S. agencies were hit, including NASA and the Energy Department.",
-      "Researchers linked the attacks to a flaw in Microsoft-made web servers."
+      "Teens will be limited to two hours of scrolling a day, The Verge reported.",
+      "Use will also be restricted at night and during school hours.",
+      "The changes follow an $18 billion settlement with state attorneys general."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/"
+       "name": "The Verge",
+       "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens"
       },
       {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o"
       }
      ],
      "coverage": {
@@ -175,59 +258,6 @@
       "center": 1,
       "right": 0,
       "unrated": 1
-     }
-    },
-    {
-     "headline": "OpenAI adds voice computer control to ChatGPT on Mac",
-     "bullets": [
-      "OpenAI released a feature called Skydive for the ChatGPT Mac app.",
-      "It lets users control their computer by speaking.",
-      "OpenAI says it works much faster than before."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-      },
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 0,
-      "right": 0,
-      "unrated": 2
-     }
-    },
-    {
-     "headline": "Kodiak runs driverless trucks daily in Texas",
-     "bullets": [
-      "Kodiak AI removed the human safety driver from its long-haul trucks.",
-      "The trucks now carry freight for Ikea on public highways."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
-      },
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 0,
-      "right": 0,
-      "unrated": 2
      }
     }
    ]
@@ -237,143 +267,100 @@
    "title": "Finance & Markets",
    "items": [
     {
-     "headline": "U.S. signs trade deals with India and Vietnam",
+     "headline": "Dow falls for fifth straight day, turns negative for 2026",
      "bullets": [
-      "President Trump and India's Narendra Modi signed an interim trade deal at the G20.",
-      "India plans to buy $500 billion in U.S. goods, the Wall Street Journal reported.",
-      "Vietnam's deal includes Boeing planes and ends nearly all tariffs on U.S. goods, Trump said."
+      "The Dow and Nasdaq lost their gains for the year on Tuesday.",
+      "The New York Post linked the drop to worries about AI spending and debt.",
+      "The Wall Street Journal also cited fears about Federal Reserve rate moves."
      ],
      "why": "",
-     "disputed": "Tariff details for India are still unclear, the Wall Street Journal reported.",
-     "outlet_count": 10,
+     "disputed": "",
+     "outlet_count": 2,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US November retail sales: outlets describe different readings",
+     "bullets": [
+      "Falling gas prices cut sales at service stations.",
+      "Strong gains at most other retailers offset that drop.",
+      "The Globe and Mail said total sales were unchanged, as expected."
+     ],
+     "why": "",
+     "disputed": "MarketWatch says sales rose sharply. The Globe and Mail says they were unchanged.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185"
       },
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12191565/canada-india-trade-deal-impact/"
+       "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-us-retail-sales-unchanged-in-november-as-expected/"
       }
      ],
      "coverage": {
-      "left": 2,
-      "center": 6,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "AstraZeneca to buy Rhythm for up to $11.2 billion",
-     "bullets": [
-      "The British drugmaker will buy U.S. obesity drug company Rhythm Pharmaceuticals.",
-      "The price is $10.1 billion upfront, STAT reported.",
-      "It is AstraZeneca's third-biggest purchase ever."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
-      },
-      {
-       "name": "STAT",
-       "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/15/astrazeneca-strikes-us11b-deal-for-obesity-drugmaker-rhythm/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
+      "left": 0,
       "center": 2,
       "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "BP agrees to sell North Sea business for $3.6 billion",
-     "bullets": [
-      "BP will sell its North Sea oil and gas operations to Serica Energy.",
-      "The deal ends BP's work in the region after more than 60 years."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/14/bp-agrees-to-sell-its-north-sea-operations-for-us36b/"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 3,
-      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Pfizer forecasts lower revenue for 2027",
+     "headline": "US wholesale inflation eases in November",
      "bullets": [
-      "Pfizer expects 2027 revenue of $58 billion to $61 billion.",
-      "That is down from $62 billion to $64 billion projected for 2026.",
-      "Pfizer expects a $5 billion hit from patent expirations."
+      "The Producer Price Index rose 5.7% in November from a year earlier.",
+      "Economists expected a 6% rise, according to the New York Post.",
+      "Energy prices fell, but the Post said price pressures are broadening."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-producer-prices-ease-in-november-as-energy-prices-decline/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/15/business/wholesale-inflation-dips-in-november-but-price-pressures-are-broadening/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Pfizer forecasts lower revenue and profit for 2027",
+     "bullets": [
+      "Pfizer expects 2027 revenue of $58 billion to $61 billion.",
+      "Its 2026 forecast is $62 billion to $64 billion.",
+      "The drugmaker expects a $5 billion hit from expiring patents."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
      "sources": [
       {
        "name": "Wall Street Journal",
        "url": "https://www.wsj.com/business/earnings/pfizer-projects-lower-2027-revenue-profit-70cbd4e7"
-      },
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71"
       },
       {
        "name": "BNN Bloomberg",
@@ -382,40 +369,36 @@
      ],
      "coverage": {
       "left": 0,
-      "center": 3,
+      "center": 2,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Oracle forecasts revenue above estimates on AI cloud demand",
+     "headline": "AstraZeneca to buy obesity drugmaker Rhythm",
      "bullets": [
-      "Oracle's cloud revenue rose 80%, the New York Post reported.",
-      "Its shares rose 1.5% on Monday.",
-      "Oracle said it finished an AI data centre campus in Texas."
+      "AstraZeneca agreed to acquire Rhythm Pharmaceuticals.",
+      "STAT reported a price of $10.1 billion.",
+      "BNN Bloomberg reported up to US$11.2 billion, including possible later payments."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 2,
      "sources": [
       {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/14/business/oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast/"
+       "name": "STAT",
+       "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/"
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/15/astrazeneca-strikes-us11b-deal-for-obesity-drugmaker-rhythm/"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 2,
-      "right": 1,
-      "unrated": 0
+      "center": 1,
+      "right": 0,
+      "unrated": 1
      }
     }
    ]
@@ -425,120 +408,168 @@
    "title": "US Politics",
    "items": [
     {
-     "headline": "Judge dismisses third case against James Comey",
+     "headline": "G20 summit in Florida ends without mentioning Ukraine",
      "bullets": [
-      "Judge Trevor McFadden tossed the leak case against the former FBI director.",
-      "He ruled prosecutors filed it after the time limit ran out.",
-      "Trump said the case will be refiled, the BBC reported."
+      "President Trump hosted the two-day summit at his Doral resort near Miami.",
+      "The closing \"Doral Declaration\" focuses on AI and does not mention Ukraine, DW reported.",
+      "Trump said Putin wants a deal but Zelensky does not, the BBC reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 6,
+     "outlet_count": 7,
      "sources": [
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations"
+       "url": "https://www.theguardian.com/news/video/2026/dec/15/trump-uses-g20-to-grandstand-on-the-global-stage-the-latest"
       },
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
       },
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
       }
      ],
      "coverage": {
-      "left": 2,
+      "left": 3,
       "center": 3,
       "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "Supreme Court lets Ten Commandments school laws stand",
+     "headline": "Border Patrol agent charged with murder in Pretti killing",
      "bullets": [
-      "The court declined to hear challenges to laws in Texas and Louisiana.",
-      "The laws require schools to display the Ten Commandments in classrooms."
+      "Minnesota prosecutors charged agent Jesus Ochoa with two counts of murder.",
+      "Alex Pretti, 37, a US citizen, was shot in Minneapolis in January.",
+      "Prosecutors say Ochoa shot Pretti at close range, the Washington Post reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 5,
+     "outlet_count": 7,
      "sources": [
       {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/"
+      },
+      {
        "name": "Axios",
-       "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+       "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge"
       },
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/supreme-court-leaves-ten-commandments-mandates-intact-decades-after-striking-down-nearly-identical-law"
-      },
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo"
       },
       {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
+       "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612"
       },
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/"
       }
      ],
      "coverage": {
       "left": 3,
-      "center": 1,
-      "right": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Judge dismisses charges against James Comey",
+     "bullets": [
+      "A federal judge ruled prosecutors waited too long to bring the case.",
+      "Comey is the former FBI director.",
+      "A grand jury had earlier declined to indict him, the Guardian and The Hill reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "White House holds hearing on firing Fed's Lisa Cook",
+     "headline": "Trump agrees to be questioned under oath in BBC lawsuit",
      "bullets": [
-      "A panel of Trump's appointees weighed mortgage fraud allegations against Cook.",
-      "Cook did not attend. Her lawyer called the hearing an ambush.",
-      "The White House said there is no active criminal investigation of her."
+      "Trump will sit for a deposition on Jan. 19 and 20 in his $10 billion suit.",
+      "BBC lawyers will question him for about seven hours over two days.",
+      "NPR said it is the first deposition of a sitting president in any lawsuit."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 6,
      "sources": [
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/lisa-cook-fed-white-house-trump-hearing-797b262b"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko"
       },
       {
        "name": "Axios",
-       "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+       "url": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january"
       },
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/"
+       "url": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/"
       },
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html"
       }
      ],
      "coverage": {
@@ -549,64 +580,30 @@
      }
     },
     {
-     "headline": "Trump administration freezes FEMA disaster aid to Minnesota",
+     "headline": "House Republicans stall defense bill for second time",
      "bullets": [
-      "FEMA froze disaster aid to the state, about $40 million a year, Fox News reported.",
-      "Administration officials accuse the state of tolerating fraud in federal programs.",
-      "Minnesota officials said they got no notice."
+      "GOP defectors sank a procedural vote on the annual defense policy bill.",
+      "The bill is worth $1.15 trillion, The Hill reported.",
+      "Leaders plan a fast-track vote on it and a spy-law renewal."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 2,
      "sources": [
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html"
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
       },
       {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/nation/2026/12/15/minnesota-blasts-trump-administration-pausing-disaster-aid/"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/trump-admin-cuts-federal-aid-minnesota-amid-rampant-fraud"
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/"
       }
      ],
      "coverage": {
-      "left": 2,
-      "center": 0,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "24 states sue over prediction-market sports betting rule",
-     "bullets": [
-      "State attorneys general sued the Commodity Futures Trading Commission (CFTC).",
-      "The rule lets prediction markets like Kalshi offer sports betting."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/regulation/attorneys-general-sue-cftc-over-sports-betting-rule-9afe046b"
-      },
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
+      "left": 0,
+      "center": 2,
       "right": 0,
-      "unrated": 1
+      "unrated": 0
      }
     }
    ]
@@ -616,35 +613,35 @@
    "title": "Canada",
    "items": [
     {
-     "headline": "Former prime minister Paul Martin dies at 88",
+     "headline": "Carney says no progress on US trade deal",
      "bullets": [
-      "Martin was Canada's 21st prime minister and a longtime finance minister.",
-      "Prime Minister Mark Carney and former prime ministers paid tribute.",
-      "Senators honoured him in Ottawa on Monday."
+      "Prime Minister Mark Carney said talks have made no progress since November.",
+      "He said there were no formal trade talks with Trump at the G20.",
+      "Trump said the US will \"probably\" make a deal with Canada."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 5,
      "sources": [
       {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-us-canada-trade-deal-g20-summit-carney-trump/"
+      },
+      {
        "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/federal/he-worked-and-worked-for-what-he-believed-to-be-right-star-readers-pay-tribute-to-former-prime-minister-paul-martin/article_a59dddfb-1d2e-4e18-8d95-c076f4f6b72a.html"
+       "url": "https://www.thestar.com/politics/federal/cyberattacks-up-tenfold-in-recent-months-mark-carney-says/article_a419a72d-880d-4942-9b3a-34c4d14de719.html"
       },
       {
        "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/how-carney-and-former-prime-ministers-are-remembering-paul-martin/"
+       "url": "https://www.ctvnews.ca/politics/article/pm-carney-says-canada-us-trade-talks-have-made-no-progress-since-november/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/trump-says-canada-ripping-us-off-but-predicts-us-will-make-trade-deal/"
       },
       {
        "name": "Global News",
-       "url": "https://globalnews.ca/news/12192122/paul-martin-funeral-protocol/"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/14/senators-pay-tribute-to-former-prime-minister-paul-martin/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/video-senators-pay-tribute-to-paul-martin/"
+       "url": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/"
       }
      ],
      "coverage": {
@@ -655,120 +652,50 @@
      }
     },
     {
-     "headline": "Porter Airlines pilots issue 72-hour strike notice",
+     "headline": "Ottawa tells Canadians to keep emergency cash",
      "bullets": [
-      "Pilots could strike as early as Thursday.",
-      "The union and Porter are bargaining a first contract.",
-      "The dispute is over scheduling, wages and quality of life."
+      "The government released a checklist for digital disruptions.",
+      "It suggests backing up files and keeping cash and key phone numbers.",
+      "Carney said cyberattacks have risen \"tenfold\" in recent months."
      ],
-     "why": "The notice comes at the start of holiday travel season.",
+     "why": "",
      "disputed": "",
      "outlet_count": 5,
      "sources": [
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/14/porter-pilots-serve-72-hour-strike-notice/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12192705/porter-pilots-strike-notice/"
-      },
-      {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-porter-airlines-pilot-strike/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/15/porter-pilots-issue-72-hour-strike-warning-as-holiday-travel-season-kicks-off/"
+       "url": "https://www.theglobeandmail.com/politics/article-ottawa-urges-canadians-to-keep-emergency-cash-as-pm-points-to-tenfold-increase-in-cyberattacks/"
       },
       {
        "name": "Toronto Sun",
-       "url": "https://torontosun.com/news/national/porter-pilots-issue-72-hour-strike-warning"
+       "url": "https://torontosun.com/news/national/federal-government-unveils-new-cybersecurity-action-plan"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/keep-cash-on-hand-government-urges-as-canada-s-cyber-spy-agency-predicts-rash-of-attacks/article_d63e9e6b-b913-427b-b561-5b8f847ea954.html"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/sci-tech/article/feds-urge-canadians-to-keep-emergency-cash-amid-rise-in-cyberattacks/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/15/feds-urge-canadians-to-keep-emergency-cash-amid-rise-in-cyberattacks/"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 4,
+      "left": 1,
+      "center": 3,
       "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "Carney presses Putin at G20 and meets leaders",
+     "headline": "Tributes follow death of former PM Paul Martin",
      "bullets": [
-      "Carney told Putin to respect the UN Charter.",
-      "He called for AI guardrails and fiscal discipline.",
-      "He met leaders from Germany, Mexico, Brazil and South Korea."
-     ],
-     "why": "",
-     "disputed": "No one-on-one meeting with Trump was scheduled, Global News reported.",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/14/g20-summit-carney-lays-out-demand-for-putin-to-respect-un-charter/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-mark-carney-vladimir-putin-g20-summit-russia-war-in-ukraine/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/carney-calls-for-fiscal-discipline-ai-guardrails-at-g20-summit-in-miami/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12192998/g20-summit-mark-carney-canada/"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/15/carney-concluding-g20-summit-meeting-with-mexican-brazilian-and-korean-counterparts/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 5,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Canadian home sales fall in November",
-     "bullets": [
-      "Home sales fell 8.3% from a year earlier, the Canadian Real Estate Association said.",
-      "Sales dropped 4.4% from October, the Globe and Mail reported.",
-      "Prices also fell after Bank of Canada rate hikes."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/article-national-home-sales-fall-november-bank-of-canada-rate-hike/"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/15/november-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/15/november-home-sales-down-8-prices-fall-amid-interest-rate-hikes-crea/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 3,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Ontario open to notwithstanding clause on drug-use sites",
-     "bullets": [
-      "A court ruling blocked Ontario's ban on sites near schools and daycares.",
-      "Ontario's health minister said the province is weighing all options.",
-      "The judge wrote that closures would mean more overdoses."
+      "Senators paid tribute to Martin, who died at age 88.",
+      "He was a longtime finance minister who helped end federal deficits.",
+      "First Nations leaders praised his work for Indigenous youth."
      ],
      "why": "",
      "disputed": "",
@@ -776,16 +703,78 @@
      "sources": [
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-ontario-notwithstanding-clause-supervised-drug-use-sites/"
+       "url": "https://www.theglobeandmail.com/canada/video-senators-pay-tribute-to-paul-martin/"
       },
       {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/paul-martin-opened-doors-for-first-nations-youth-national-chief/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Carney says Stellantis deal saves 7,000 jobs",
+     "bullets": [
+      "Stellantis plans to idle its Windsor, Ont., plant for eight weeks.",
+      "Carney said a deal with governments preserves more than 7,000 jobs.",
+      "The pause starts early next year."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
        "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/provincial/ontario-prepared-to-use-notwithstanding-clause-to-override-decision-on-supervised-drug-use-sites/article_5a977979-b81a-4c7e-95c3-dd9a1c95822e.html"
+       "url": "https://www.thestar.com/business/carney-says-stellantis-deal-preserves-7-000-jobs-despite-windsor-production-pause/article_2f5c0bdf-183b-526b-96fa-d28bfb7f52e8.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-carney-defends-stellantis-deal-windsor-production-pause/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12193504/stellantis-deal-job-protection/"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Lawful access bill clears Parliament",
+     "bullets": [
+      "The bill helps police and spies work with online data.",
+      "Public Safety Minister Gary Anandasangaree said it will get royal assent soon.",
+      "Lawyers told the Globe and Mail it will likely face Charter challenges."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/federal-lawful-access-bill-clears-final-legislative-hurdle-awaits-royal-assent/article_ea823465-f30d-53d3-9f21-4d86d932bed8.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-lawful-access-bill-awaits-royal-assent-amid-cybersecurity-concerns/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/federal-lawful-access-bill-clears-final-legislative-hurdle-awaits-royal-assent/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
       "right": 0,
       "unrated": 0
      }
@@ -797,187 +786,168 @@
    "title": "World",
    "items": [
     {
-     "headline": "Putin tells G20 Russia is open to peace",
+     "headline": "Russia and Ukraine begin largest prisoner swap",
      "bullets": [
-      "Putin addressed the Miami summit by video and denied Russia invaded Ukraine.",
-      "European leaders, including Germany's Friedrich Merz, criticized him.",
-      "Trump said it takes two to end the war."
+      "Each side freed 500 prisoners of war on Tuesday.",
+      "Al Jazeera said more than 3,000 prisoners are to be exchanged over two days.",
+      "US envoys Jared Kushner and Steve Witkoff observed from Belarus."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 11,
+     "outlet_count": 7,
      "sources": [
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-      },
-      {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236"
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
       },
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-mark-carney-vladimir-putin-g20-summit-russia-war-in-ukraine/"
+       "url": "https://www.theglobeandmail.com/canada/video-russia-ukraine-exchange-500-prisoners-each-in-first-stage-of-swap/"
       },
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
       },
       {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/15/us-news/trump-singles-out-friedrich-merz-during-g20-banquet-speech-after-german-chancellor-blasted-putin-over-ukraine-war/"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
       },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12193007/russia-ukraine-peace-g20-summit/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 5,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Russia and Ukraine plan largest prisoner swap of the war",
-     "bullets": [
-      "About 3,000 to 3,400 prisoners will be exchanged over two days.",
-      "The swap takes place in Belarus on Tuesday and Wednesday.",
-      "The deal was agreed at talks in Abu Dhabi last month."
-     ],
-     "why": "",
-     "disputed": "Outlets give different totals, from 3,000 to more than 3,400.",
-     "outlet_count": 3,
-     "sources": [
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Israel's new government approves Oct. 7 inquiry",
-     "bullets": [
-      "Prime Minister Gadi Eisenkot's cabinet approved a state inquiry into the 2023 Hamas attack.",
-      "The vote was unanimous, Fox News reported.",
-      "Former prime minister Benjamin Netanyahu resisted such an inquiry for years."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+       "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c"
+       "url": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226"
       },
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
       }
      ],
      "coverage": {
-      "left": 1,
-      "center": 2,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Venezuela pardons about 1,200 people",
-     "bullets": [
-      "Interim President Delcy Rodríguez announced the pardons Monday.",
-      "They cover people held over political unrest.",
-      "An advocacy group confirmed 141 releases within hours."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/14/venezuelas-delcy-rodriguez-announces-pardons-for-more-than-1000-people/"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
-      }
-     ],
-     "coverage": {
-      "left": 1,
+      "left": 3,
       "center": 4,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "More than 50 miners trapped after India coal mine blast",
+     "headline": "Iran says it is moving to break US blockade",
      "bullets": [
-      "The explosion hit a coal mine in West Bengal on Sunday.",
-      "Poisonous gas and depth are slowing rescuers."
+      "Iran's armed forces have orders to challenge a US blockade of ports.",
+      "The blockade covers ports in the Strait of Hormuz.",
+      "Iran's top security official said the effort has begun."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 2,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+       "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Rescuers search for miners trapped after India coal blast",
+     "bullets": [
+      "The explosion hit a coal mine in West Bengal.",
+      "DW reported 18 dead and many still trapped.",
+      "The Guardian said at least 50 miners were trapped."
+     ],
+     "why": "",
+     "disputed": "Death and trapped counts differ between DW and the Guardian.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine"
       },
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
+       "name": "DW",
+       "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "UK plans £150 household fee to fund the BBC",
+     "bullets": [
+      "The government will propose a fee on all UK households.",
+      "Culture Secretary Lisa Nandy said poorer households would pay £100, the Guardian reported.",
+      "The BBC board would no longer have political appointees, except its chair."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Tommy Robinson avoids jail for harassing journalists",
+     "bullets": [
+      "A UK court gave the activist a suspended sentence.",
+      "He was convicted in October of harassing two journalists.",
+      "The BBC said the court found he used intimidating tactics."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/16/far-right-british-activist-known-as-tommy-robinson-avoids-jail-term-for-harassing-journalists/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html"
       }
      ],
      "coverage": {
       "left": 2,
-      "center": 1,
+      "center": 2,
       "right": 0,
       "unrated": 0
      }
@@ -989,55 +959,150 @@
    "title": "Science & Health",
    "items": [
     {
-     "headline": "Ohio reports first measles death in decades",
+     "headline": "FDA approves first multi-cancer screening blood test",
      "bullets": [
-      "The victim was an unvaccinated 17-year-old from Wayne County.",
-      "The U.S. has reported 18 measles deaths and 495 cases in 2026, Fox News said."
+      "The FDA approved Grail's Galleri test for older adults.",
+      "The test costs about $800, Ars Technica reported.",
+      "NYT and Ars Technica reported concerns about false positives."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 5,
      "sources": [
       {
        "name": "STAT",
-       "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/"
+       "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/"
       },
       {
        "name": "Fox News",
-       "url": "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades"
+       "url": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
       }
      ],
      "coverage": {
-      "left": 0,
+      "left": 2,
       "center": 0,
       "right": 1,
-      "unrated": 1
+      "unrated": 2
      }
     },
     {
-     "headline": "Bristol Myers and J&J blood thinner fails stroke trial",
+     "headline": "Anthrax from hippo meat kills five in Kenya",
      "bullets": [
-      "The drug did not meet the main goal of the late-stage trial.",
-      "It was meant to prevent repeat strokes."
+      "Five people died after eating meat from a dead hippo.",
+      "DW reported 23 people were hospitalized.",
+      "Officials announced quarantine measures."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "STAT",
-       "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro"
       },
       {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/"
+       "name": "DW",
+       "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714"
       }
      ],
      "coverage": {
       "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Eskimo curlew declared extinct",
+     "bullets": [
+      "The bird once numbered in the hundreds of thousands.",
+      "Searches since 1963 have found no more of them.",
+      "It is the first Canadian bird declared extinct in about 100 years."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird"
+      },
+      {
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/national/native-canadian-bird-declared-extinct"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Flowers Foods recalls bread over aluminum fragments",
+     "bullets": [
+      "The recall covers 36 products sold in 12 states.",
+      "Brands include Dave's Killer Bread, Nature's Own and Great Value.",
+      "The company found pieces of aluminum in the bread."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada's assisted-dying deaths rose 8% in 2025",
+     "bullets": [
+      "Nearly 18,000 Canadians received medical assistance in dying.",
+      "That is an increase of 8.3% from 2024.",
+      "Health Canada said figures suggest the annual number may be stabilizing."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/number-of-people-who-received-maid-rose-8-per-cent-in-2025/article_5a44cd75-2f56-5652-870b-162138822b2d.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-maid-deaths-rose-in-2025-but-health-canada-says-figures-suggest-annual/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
       "center": 1,
       "right": 0,
-      "unrated": 1
+      "unrated": 0
      }
     }
    ]
