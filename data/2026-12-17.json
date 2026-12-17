@@ -1,0 +1,1217 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T09:30:00-05:00",
+ "sources_consulted": 40,
+ "top": [
+  {
+   "text": "President Trump vetoed a bill to release more Epstein files.",
+   "section": "politics"
+  },
+  {
+   "text": "Commerce Secretary Lutnick faces Senate questions over Nvidia chips reaching China.",
+   "section": "politics"
+  },
+  {
+   "text": "The EU fined TikTok a record €1.9 billion over addictive design.",
+   "section": "tech"
+  },
+  {
+   "text": "The Philippine Senate removed Vice President Sara Duterte from office.",
+   "section": "world"
+  },
+  {
+   "text": "The Bank of England held its rate at 4% in a 5-4 vote.",
+   "section": "finance"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "9:00 AM ET",
+   "what": "Senate Banking Committee hearing with Commerce Secretary Lutnick on AI chip exports",
+   "sources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/senate/4837505/watch-live-lutnick-testify-senate-banking-committee-ai-chip-control/"
+    }
+   ]
+  },
+  {
+   "when": "Morning",
+   "what": "House vote on overriding Trump's Epstein files veto",
+   "sources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/house/6286970-house-epstein-files-transparency-act-2-trump-veto-override-vote/"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Maduro and wife ask Manhattan judge to dismiss US charges on immunity grounds",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Carney and Singapore PM Lawrence Wong hold public discussion in Ottawa",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/politics/article/singapores-pm-to-host-fireside-chat-with-carney-today-during-official-visit/"
+    },
+    {
+     "name": "CityNews",
+     "url": "https://toronto.citynews.ca/2026/12/17/singapores-pm-to-host-fireside-chat-with-carney-today-during-official-visit/"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Google to pay $1 billion over AI in schools",
+     "bullets": [
+      "Google agreed to pay $1 billion to settle claims from the US Federal Trade Commission.",
+      "The FTC accused it of pushing AI tools on children and schools.",
+      "Schools can now switch off AI features and keep using Google Search."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 11,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/technology/article-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-ftc-settlement/"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "EU fines TikTok €1.9 billion over addictive design",
+     "bullets": [
+      "The EU fined TikTok €1.91 billion, its largest penalty under the Digital Services Act.",
+      "It ordered changes to features such as infinite scroll and autoplay.",
+      "TikTok said it strongly disagrees and will appeal."
+     ],
+     "why": "",
+     "disputed": "Outlets give different dollar values: The Verge says $1.6 billion, others say about $2 billion.",
+     "outlet_count": 10,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/17/business/tiktok-fined-record-2b-as-eu-targets-features-that-keep-users-scrolling/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
+      },
+      {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 1,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Four US states sue 16 AI companies over safety",
+     "bullets": [
+      "Four states sued 16 US and Chinese AI companies, including OpenAI, Anthropic and Google.",
+      "The states, led by New Mexico, call frontier AI an \"ultrahazardous activity\".",
+      "They want a court to require safety monitors and company liability for harms."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/16/business/states-suing-openai-anthropic-spacex-meta-over-high-risk-models-breakneck-race-to-the-ai-bottom/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 2,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Meta launches new teen controls in the US",
+     "bullets": [
+      "Meta added teen safety controls to Instagram and Facebook in the US.",
+      "Teens get reminders to take breaks from scrolling.",
+      "Parents can partly control their teens' feeds."
+     ],
+     "why": "The changes follow an August settlement with several states over claims the apps were designed to addict children.",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-meta-launching-teen-safety-controls-for-instagram-facebook-in-us/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Researchers find WeChat flaw that needed no clicks",
+     "bullets": [
+      "Researchers found now-patched WeChat flaws that allowed attacks without any user click.",
+      "Wired said the research ties the attack to spyware maker Candiru.",
+      "University of Toronto researchers said AI appears to have helped build the exploit."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/technology/article-u-of-t-researchers-uncover-tool-from-spyware-maker-that-uses-wechat/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Bank of England holds interest rate at 4%",
+     "bullets": [
+      "The Bank of England kept its key interest rate at 4%.",
+      "The vote was five to four, and most analysts had expected a rise.",
+      "Sterling fell to a 20-month low against the dollar, the Wall Street Journal reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "European Central Bank raises rates to 2.75%",
+     "bullets": [
+      "The European Central Bank raised its key rate by a quarter point to 2.75%.",
+      "It was the bank's third increase this year, the New York Times reported.",
+      "The bank raised its inflation forecasts, the Financial Times reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US stocks rise as tech rebounds",
+     "bullets": [
+      "All three major US stock indexes rose Wednesday, led by the Nasdaq.",
+      "The Wall Street Journal tied the gains to tech deals that eased AI worries.",
+      "Canada's S&P/TSX also edged higher, led by financial stocks."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/markets/2026/12/16/sptsx-composite-down-more-than-150-points-us-stock-markets-mixed/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Imperial Brands rejects Altria and Japan Tobacco bid",
+     "bullets": [
+      "Imperial Brands rejected a £28.8 billion cash offer from Altria and Japan Tobacco.",
+      "Its board said the bid \"significantly undervalues\" the company.",
+      "Altria said two earlier, lower offers were also turned down."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "First Majestic Silver to buy Endeavour Silver",
+     "bullets": [
+      "First Majestic Silver agreed to buy Endeavour Silver for about US$2.6 billion.",
+      "The all-stock deal creates a company valued at about $8.5 billion.",
+      "Endeavour shareholders would own about 31% of First Majestic."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/deals/first-majestic-silver-to-acquire-endeavour-silver-in-2-6-billion-stock-deal-eafbad5b"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-first-majestic-silver-buying-endeavour-silver/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/16/first-majestic-silver-buying-endeavour-silver-in-deal-valued-at-us26-billion/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Trump vetoes bill to release more Epstein files",
+     "bullets": [
+      "President Trump vetoed a bill to release more Jeffrey Epstein records.",
+      "He called it unconstitutional, in a letter read to the House.",
+      "The House set an override vote for Thursday morning."
+     ],
+     "why": "The veto came minutes before the bill would have become law.",
+     "disputed": "",
+     "outlet_count": 14,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/house/6286970-house-epstein-files-transparency-act-2-trump-veto-override-vote/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Lutnick testifies to Senate on Nvidia chip exports",
+     "bullets": [
+      "Commerce Secretary Howard Lutnick is testifying Thursday before the Senate Banking Committee.",
+      "Senators plan to ask when his department learned Nvidia chips reached China.",
+      "They may also ask about his family's ties to his former firm, Cantor Fitzgerald."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 13,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/lutnick-faces-senate-grilling-over-nvidia-chip-exports-a-full-basket-excuses"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/senate/4837505/watch-live-lutnick-testify-senate-banking-committee-ai-chip-control/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Supreme Court to hear Trump appeal in Carroll case",
+     "bullets": [
+      "The Supreme Court agreed to hear Trump's appeal of E. Jean Carroll's defamation verdict.",
+      "He was ordered to pay $83.3 million for defaming her.",
+      "The Justice Department is pressing the appeal."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "House rejects defense bill, extends FISA spy law",
+     "bullets": [
+      "The House voted down the annual defense policy bill on Wednesday.",
+      "It has passed every year since 1961, the Guardian reported.",
+      "The House also approved a short-term extension of the FISA surveillance law."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/standalone-fisa-reauthorization-bill-clears-house-representatives-despite-bipartisan-opposition"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Congress passes air safety bill after DC midair crash",
+     "bullets": [
+      "Congress passed a bill on air safety after a deadly midair crash near Washington.",
+      "It requires cockpit collision-avoidance technology by 2031, the Wall Street Journal reported.",
+      "The bill goes to President Trump, and nine House members voted no."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/congress-approves-new-air-safety-mandates-after-deadly-d-c-midair-crash-b3ea523e"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Major projects bill C-39 becomes law",
+     "bullets": [
+      "The Senate passed Bill C-39, the major projects bill, without changes.",
+      "The vote was 58 to 21, with four abstentions.",
+      "The bill received royal assent and is now law."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-senate-approves-major-projects-bill-without-amendments/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/cp-newsalert-senate-passes-major-projects-bill-c-39/article_a3792103-c77c-5fe8-a883-45b6c9fe4071.html"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/16/bill-c-39-now-law-after-senate-passes-it-without-amendment/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/major-projects-legislation-c-39-passes-senate-receives-royal-assent/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/16/major-projects-legislation-c-39-passes-senate-receives-royal-assent/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada's spy chief links Toronto shootings to Iran",
+     "bullets": [
+      "Canada's spy agency chief said Toronto shootings \"bear the hallmarks of Iranian tradecraft\".",
+      "The attacks targeted synagogues, Jewish businesses and the US consulate.",
+      "Prime Minister Mark Carney said Canada will hold Iran \"to account\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12194993/csis-dan-rogers-2026-annual-speech/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/csis-director-links-iran-to-attacks-on-canadian-synagogues-u-s-consulate/article_09ff68f6-3e8e-4e5d-a724-8db97bfbeec1.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-csis-links-toronto-drive-by-shootings-to-iran/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-jewish-community-shooting-at-us-consulate/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ethics commissioner fines Carney $100",
+     "bullets": [
+      "The ethics commissioner fined Prime Minister Mark Carney $100.",
+      "The fine was for delayed disclosure of his friendship with Telesat's CEO.",
+      "Telesat's company got a $2.3 billion federal contract."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/ethics-commissioner-fines-mark-carney-100-for-delayed-disclosure/article_eda9ce8f-e730-48a5-942e-56488c294b7e.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-carney-sanctioned-by-ethics-commissioner-for-failing-to-disclose/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/16/carney-fined-100-after-failing-to-disclose-friendship-with-telesat-ceo/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12195811/carney-fined-telsat-ceo-friendship/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/pm-carney-fined-100-over-failure-to-disclose-friendship-with-telesat-ceo/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/16/pm-carney-fined-100-over-failure-to-disclose-friendship-with-telesat-ceo/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 5,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Porter Airlines and pilots reach tentative deal",
+     "bullets": [
+      "Porter Airlines and its pilots' union reached a tentative deal Wednesday night.",
+      "It came less than a day before a strike deadline.",
+      "The 920 pilots will vote on the deal in coming weeks."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/national/porter-airlines-pilots-continue-talks-labour-disruption-looms"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-porter-pilots-reach-deal-with-airline-averting-strike/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12195956/porter-airlines-pilots-tentative-agreement-strike-averted/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/porter-pilots-reach-deal-with-airline-averting-strike/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ford asks Ottawa to toughen home invasion laws",
+     "bullets": [
+      "Ontario Premier Doug Ford asked Ottawa to change the Criminal Code on home invasions.",
+      "He wants stronger self-defence protections and tougher penalties for violent break-ins.",
+      "Carney cautioned against \"American-style\" laws and called for a crime summit."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Toronto Sun",
+       "url": "https://torontosun.com/news/provincial/ontario-needs-ottawas-help-home-invasions-ford"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-ford-carney-home-invasion-laws/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12194768/ford-carney-home-invasion-criminal-code/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Philippine Senate removes Vice President Sara Duterte",
+     "bullets": [
+      "The Philippine Senate convicted Vice President Sara Duterte of amassing unexplained wealth.",
+      "She is removed from office and cannot run for president in 2028.",
+      "Al Jazeera reported 14 of 20 senators present voted to convict."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261217-senate-votes-to-oust-philippine-vp-duterte-from-office"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "UK PM Burnham plans to replace House of Lords",
+     "bullets": [
+      "UK Prime Minister Andy Burnham unveiled a 10-year plan for the country.",
+      "It would replace the unelected House of Lords with an elected Senate.",
+      "The Guardian reported a target date of 2030."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/467c1566-d883-44da-8f99-6ee99033cba4"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Israeli strike kills four UN peacekeepers in Syria",
+     "bullets": [
+      "An Israeli strike killed four Nepalese UN peacekeepers in southern Syria on Wednesday.",
+      "Israel called it accidental, and its prime minister ordered an investigation.",
+      "Syria's government condemned the strike as a \"blatant attack\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "EU and India sign major trade deal",
+     "bullets": [
+      "The EU and India signed a trade deal that officials called the \"mother of all deals\".",
+      "It would lower or scrap tariffs on most products traded between them.",
+      "The European Parliament still has to give its consent."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Zelensky says Trump is \"taking Russia's side\"",
+     "bullets": [
+      "Ukrainian President Volodymyr Zelensky said Trump is \"taking Russia's side\".",
+      "He called Trump's G20 remark that Ukraine doesn't want peace \"nonsense\".",
+      "Zelensky met EU leaders in Brussels on Thursday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/world/article-european-union-leaders-zelensky-us-russia-putin/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Merck and Moderna mRNA vaccine shows promise in bladder cancer",
+     "bullets": [
+      "Merck and Moderna said their mRNA cancer vaccine showed early promise in bladder cancer.",
+      "The result comes from a Phase 2 trial, an early-stage study.",
+      "The companies plan to expand research into more cancer types."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "STAT",
+       "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Astronomers find most pristine galaxy ever seen",
+     "bullets": [
+      "Astronomers found a galaxy made almost entirely of hydrogen and helium.",
+      "ScienceDaily called it the most chemically pristine galaxy ever seen.",
+      "Wired said it challenges ideas about how stars form."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko"
+      },
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+      },
+      {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 0,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "NASA's Roman telescope images show 300 million stars",
+     "bullets": [
+      "NASA's Nancy Grace Roman Space Telescope captured a Milky Way panorama.",
+      "ScienceDaily said it shows 300 million stars in one 10-billion-pixel image.",
+      "The Guardian said the camera has 300 megapixels."
+     ],
+     "why": "",
+     "disputed": "NASA's page says the first images come next week. The Guardian says they are already out.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+      },
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 0,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Report warns of widespread coral bleaching",
+     "bullets": [
+      "A report says over 90% of reefs in Australia, Asia and Africa could bleach.",
+      "Ocean warming and El Niño are driving the risk, France 24 reported.",
+      "The Guardian said 30% of Great Barrier Reef corals are forecast to bleach."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "New shrew species found in Colorado",
+     "bullets": [
+      "Scientists found a new species of shrew in Colorado's mountain forests.",
+      "University of Colorado Boulder researchers identified it from specimens in two mountain ranges.",
+      "The New York Post called it a discovery nearly 90 years in the making."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/17/us-news/colorado-scientists-discover-new-shrew-species-first-time-in-90-years/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
