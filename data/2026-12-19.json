@@ -1,0 +1,925 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T09:10:00-05:00",
+ "sources_consulted": 39,
+ "top": [
+  {
+   "text": "A federal court sentenced Luigi Mangione to about 35 years for killing UnitedHealthcare's CEO.",
+   "section": "politics"
+  },
+  {
+   "text": "Congress overrode President Trump's veto of the Epstein files bill by a historic margin.",
+   "section": "politics"
+  },
+  {
+   "text": "The State Department moved to deport thousands of Somali refugees without green cards.",
+   "section": "politics"
+  },
+  {
+   "text": "Trump threatened to pull US troops from South Korea without a trade deal.",
+   "section": "world"
+  },
+  {
+   "text": "Commerce added 47 foreign firms to its export blacklist after Lutnick's testimony.",
+   "section": "tech"
+  }
+ ],
+ "calendar": [],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Nvidia board explains Jensen Huang's return as CEO",
+     "bullets": [
+      "Nvidia's board sent a letter to Senator Cory Booker about Huang's return.",
+      "Board members and company reps spoke with Trump administration officials during his absence."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4827261/trump-administration-political-economic-fortunes-nvidia/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US adds 47 foreign firms to export blacklist",
+     "bullets": [
+      "The Commerce Department restricted 47 foreign entities on Friday.",
+      "Targets include an Indonesian unit of Singapore cloud firm Megaspeed.",
+      "The move came after Commerce Secretary Howard Lutnick's Senate testimony on chip smuggling."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Second Google engineer resigns over AI safety",
+     "bullets": [
+      "A second Google engineer has publicly resigned over AI safety concerns.",
+      "The former staffer cited the pace of AI development and human control of models."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/18/second-google-engineer-resigns-publicly-amid-ai-concerns/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-google-engineer-resigns-ai-safety-concerns/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "FAA officials push AI for some air traffic duties",
+     "bullets": [
+      "The New York Times reported FAA officials want AI to take over some air traffic duties.",
+      "FAA Administrator Bryan Bedford wants AI to direct high-altitude flights, the report said."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/19/us-news/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-report/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Soldier convicted of fraud over Maduro Polymarket bets",
+     "bullets": [
+      "Soldier Gannon Ken Van Dyke was found guilty of wire fraud.",
+      "He made over $400,000 betting on Venezuelan leader Nicolás Maduro's capture.",
+      "He was acquitted on four other charges, including unlawful use of confidential information."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27"
+      },
+      {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 5,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Trump says he would like to fire Fed's Lisa Cook",
+     "bullets": [
+      "President Trump said he would \"like to\" fire Fed governor Lisa Cook.",
+      "A White House panel held a closed-door hearing on mortgage-fraud allegations against her."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian retail sales fall 1% in October",
+     "bullets": [
+      "Statistics Canada said sales fell to $74.4 billion.",
+      "New car dealer sales dropped for a second month.",
+      "A preliminary estimate points to another decline in November."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-canadian-retail-sales-october-2026-statistics-canada-new-car-sales/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/statistics-canada-reports-retail-sales-down-one-per-cent-at-744-billion-in-october/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Beyond Meat founder Ethan Brown steps down as CEO",
+     "bullets": [
+      "Beyond Meat said its performance has not met expectations.",
+      "The company plans to cut 7% of its staff."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/18/business/beyond-meat-founder-ethan-brown-resigns-as-ceo/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/beyond-meat-founder-ethan-brown-ousted-as-president-ceo-8f3ad31a"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-beyond-meat-founder-ethan-brown-steps-down-as-ceo/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "South Bow to buy PetroChina's stake in Alberta pipeline",
+     "bullets": [
+      "South Bow will pay $920 million for PetroChina's 50% of the Grand Rapids pipeline.",
+      "The deal settles disputes, lawsuits and pending arbitration over ownership."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/south-bow-to-acquire-50-interest-in-alberta-pipeline-from-petrochina/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Congress overrides Trump veto of Epstein files bill",
+     "bullets": [
+      "The House and Senate voted to override President Trump's veto of the Epstein Files Transparency Act II.",
+      "NYT said the margins beat any modern veto override.",
+      "The law is now in effect, DW reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-foe-thomas-massie-gets-his-hollywood-ending-in-epstein-vote-5545df55"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Mangione sentenced in UnitedHealthcare CEO killing",
+     "bullets": [
+      "A federal court sentenced Luigi Mangione to about 35 years in prison.",
+      "He pleaded guilty to stalking charges in the 2024 killing of Brian Thompson.",
+      "A state trial is set for Feb. 9 in Manhattan."
+     ],
+     "why": "",
+     "disputed": "Outlets differ on length: most report 35 years, others report more than 35.",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/19/us-news/what-happens-next-for-luigi-mangione-after-federal-sentencing/"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US moves to deport thousands of Somali refugees",
+     "bullets": [
+      "Secretary of State Marco Rubio cleared deportations of Somali refugees without green cards.",
+      "The New York Times said more than 4,400 people could be forced to leave.",
+      "The State Department called them a \"persistent terrorist threat\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Judge orders Energy Department to restore billions in grants",
+     "bullets": [
+      "A federal judge ordered the Trump administration to restore the grants on Friday.",
+      "Court filings say the department cut funds to states that did not vote for Trump."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "House Ethics Committee refers Rep. Cory Mills to DOJ",
+     "bullets": [
+      "The committee referred the Florida Republican for a possible criminal investigation.",
+      "The WSJ reported its report found he received $450,000 from an unknown source."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Supreme Court strikes down Quebec random traffic stops",
+     "bullets": [
+      "The Supreme Court of Canada struck down part of a Quebec law allowing random stops.",
+      "It said the stops harm Black drivers and involve racial profiling.",
+      "Joseph-Christopher Luamba brought the challenge."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-supreme-court-random-police-stops-quebec/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/montreal/article/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Indigenous lawyers warn Bill C-39 could delay projects",
+     "bullets": [
+      "The Indigenous Bar Association said the federal major projects law could delay development.",
+      "It said the law could trigger lawsuits and strain relations with the Crown."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects/article_178b2f08-075b-5ea0-a142-542fea33a315.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-indigenous-bar-association-bill-c-39-major-projects/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/18/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada declines France's extradition request for Hassan Diab",
+     "bullets": [
+      "French prosecutors said Canada refused to extradite Hassan Diab.",
+      "A Paris court found him guilty in absentia in 2023 over a 1980 synagogue bombing.",
+      "Diab has always maintained his innocence."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_3ae06958-c485-5d40-ad79-c4ea9eac4f44.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-extradition-request-hassan-diab-1980-paris-synagogue-bombing/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Quebec suspends AI minister over resume allegations",
+     "bullets": [
+      "Premier suspended minister Anne Nguyen amid claims she overstated her credentials.",
+      "Quebec's chief electoral officer will open an investigation.",
+      "Nguyen denies the claims and says she faces a smear campaign."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/world/article-quebec-premier-suspends-ai-minister-cv-credentials/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/18/anne-nguyen-suspended-until-allegations-she-embellished-her-resume-are-resolved/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "TTC CEO Mandeep Lali out after contract reports",
+     "bullets": [
+      "Mandeep Lali is no longer head of the Toronto Transit Commission.",
+      "Reports said he gave consulting contracts worth over $40 million to people he used as references."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/toronto/article-ttc-fires-ceo-mandeep-lali/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/mandeep-lali-out-as-ttc-ceo/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Trump threatens to pull US troops from South Korea",
+     "bullets": [
+      "Trump said he could pull US troops unless a trade and military cost deal is reached.",
+      "Fox News said he cited a $90 billion South Korean trade surplus.",
+      "He also said he plans to meet North Korea's Kim Jong Un next year."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/18/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "France deploys 70,000 police for cost-of-living protests",
+     "bullets": [
+      "Protests are planned across France on Saturday.",
+      "The Interior Ministry banned protests in key cities after October 17 clashes and looting.",
+      "Shops from Paris to Marseille boarded up their windows."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ukraine strikes Kerch rail bridge to Crimea",
+     "bullets": [
+      "Russia said Ukrainian drones hit the rail bridge linking Crimea to Russia.",
+      "Train service was briefly suspended.",
+      "The extent of the damage is unclear."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "UN Security Council backs phased exit of Lebanon peacekeepers",
+     "bullets": [
+      "The council adopted a resolution on withdrawing UNIFIL peacekeepers during 2027.",
+      "UNIFIL has been in Lebanon for nearly five decades."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Japan approves defence strategy and bigger budget",
+     "bullets": [
+      "Japan cited a \"strong sense of crisis\" in overhauling its security strategy.",
+      "The plan calls China Japan's \"greatest strategic challenge\".",
+      "Beijing accused Tokyo of threatening regional peace."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "CDC brings back about 250 laid-off employees",
+     "bullets": [
+      "The CDC is reinstating about 250 employees.",
+      "They were part of a court fight over federal layoffs."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "STAT",
+       "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/newsletters/healthcare/6292287-cdc-bringing-back-hundreds-of-employees/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Reports question Colossal Biosciences' dire wolf claims",
+     "bullets": [
+      "Colossal Biosciences said it recreated extinct dire wolves.",
+      "The New York Times reported records show it sidestepped regulatory oversight."
+     ],
+     "why": "",
+     "disputed": "Colossal says it recreated dire wolves. The NYT and TechCrunch report details the company left out.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Anthropic offers $100 million for AI-generated biology ideas",
+     "bullets": [
+      "Anthropic released potential biology discoveries generated by its AI model Claude.",
+      "A new program offers up to $100 million to pursue them."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "STAT",
+       "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "unrated": 2
+     }
+    }
+   ]
+  }
+ ]
+}
