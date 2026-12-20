@@ -1,0 +1,716 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T09:10:00-05:00",
+ "sources_consulted": 39,
+ "top": [
+  {
+   "text": "Vice President Vance was booed and heckled at a Turning Point conference.",
+   "section": "politics"
+  },
+  {
+   "text": "Congress passed a college sports overhaul and sent it to President Trump.",
+   "section": "politics"
+  },
+  {
+   "text": "Violent protests in Tel Aviv left dozens of police injured.",
+   "section": "world"
+  },
+  {
+   "text": "The Senate failed to advance the annual defense bill, ending a 60-year streak.",
+   "section": "politics"
+  },
+  {
+   "text": "US officials reportedly suspect Russia in a deadly Serbian factory blast.",
+   "section": "world"
+  }
+ ],
+ "calendar": [],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Australia hit by wave of cyber-attacks, including Home Affairs",
+     "bullets": [
+      "Australia's Home Affairs department reported a cyber incident on Sunday.",
+      "It affected a limited number of non-core online services.",
+      "Retailers including Aldi and Kmart were also affected, The Guardian reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Second Google engineer resigns over AI safety concerns",
+     "bullets": [
+      "A second Google engineer has publicly resigned over AI safety.",
+      "The former staffer cited worry about the pace of AI development.",
+      "They also cited doubts about keeping models under human control."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-google-engineer-resigns-ai-safety-concerns/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Chile halts Anglo American copper mine after pollution spill",
+     "bullets": [
+      "Chile's environmental regulator ordered Los Bronces mine to stop work for 10 days.",
+      "Spills contaminated a river near Santiago, DW reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Commerce Secretary Lutnick testifies before Congress",
+     "bullets": [
+      "Commerce Secretary Howard Lutnick testified on Capitol Hill this week.",
+      "NPR and Fox Business both covered the testimony in weekly reviews."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Vance booed and heckled at Turning Point conference",
+     "bullets": [
+      "Vice President JD Vance spoke at Turning Point USA's AmericaFest in Arizona.",
+      "Attendees repeatedly interrupted and booed his speech.",
+      "Vance called out a heckler and kept speaking."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 10,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+      },
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona"
+      }
+     ],
+     "coverage": {
+      "left": 5,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Senate passes college sports bill, sends it to Trump",
+     "bullets": [
+      "The Senate passed the Protect College Sports Act 71-27 early Sunday.",
+      "It limits player transfers and caps spending on athletes.",
+      "President Trump backs the bill and can now sign it."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/senate/4840697/senate-protect-college-sports-act/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Senate vote on $1.15 trillion defense bill fails",
+     "bullets": [
+      "A procedural vote on the annual defense bill failed Sunday morning.",
+      "It ends a streak of more than 60 years of passing the bill.",
+      "The Senate did extend surveillance powers, the New York Times reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4840874/ndaa-annual-defense-bill-fails-senate/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US strikes another suspected drug boat in Caribbean",
+     "bullets": [
+      "The US military said a Saturday strike killed four people.",
+      "It was the third such boat strike in three days.",
+      "Three people survived a separate Pacific strike, WSJ reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/defense/6293173-us-military-strike-drug-boat/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/video-us-military-says-four-killed-in-strike-on-alleged-drug-boat-in/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Rubio moves to deport some Somali refugees",
+     "bullets": [
+      "Secretary of State Marco Rubio issued an order late Friday.",
+      "It targets Somali refugees without permanent residence status.",
+      "The White House said it could affect over 4,400 people."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/rubio-targets-somali-refugees-for-deportation-c3495ca1"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Ottawa to pay trauma care for Wainwright firefighters",
+     "bullets": [
+      "Defence Minister David McGuinty said Ottawa will cover therapy costs.",
+      "The care is for civilian firefighters who responded to the CFB Wainwright blaze.",
+      "Anyone who already paid will be reimbursed."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-civilian-firefighters-october-cfb-wainwright-fire-defence-minister/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/edmonton/article/ottawa-to-cover-care-for-wainwright-civilian-firefighters/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ethics watchdog says Carney should have disclosed friendship",
+     "bullets": [
+      "The ethics commissioner said Prime Minister Mark Carney had to disclose a friendship.",
+      "The friend is Telesat CEO Daniel Goldberg.",
+      "The watchdog said disclosure was due when Carney became PM."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/carney-was-required-to-disclose-friendship-with-telesat-ceo-when-he-became-pm-ethics-watchdog/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/20/carney-was-required-to-disclose-friendship-with-telesat-ceo-when-he-became-pm-ethics-watchdog/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Carney says Canadians back Bill C-39",
+     "bullets": [
+      "The Building Canada Strong Act, Bill C-39, has received royal assent.",
+      "It speeds up federal reviews of major projects.",
+      "Carney pointed to byelection wins as a sign of support."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/20/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Carney defends Stellantis bailout",
+     "bullets": [
+      "The federal government gave Stellantis hundreds of millions of dollars.",
+      "Carney said, \"There are not guarantees in the economy.\""
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/there-are-not-guarantees-in-the-economy-pm-carney-defends-stellantis-bailout/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/19/there-are-not-guarantees-in-the-economy-pm-carney-defends-stellantis-bailout/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Steel firm loses deal to Chinese imports",
+     "bullets": [
+      "A Canadian steel company says it lost a contract to Chinese imports.",
+      "CTV reported the policy has loopholes in federal contracting."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/steel-company-used-in-federal-photo-op-feels-betrayed-after-losing-deal-to-chinese-imports/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/18/steel-company-used-in-federal-photo-op-feels-betrayed-after-losing-deal-to-chinese-imports/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Violent protests in Tel Aviv against Israel's new government",
+     "bullets": [
+      "Supporters of ex-Prime Minister Benjamin Netanyahu rallied against Prime Minister Gadi Eisenkot.",
+      "Protesters blocked a highway, lit fires and threw rocks at police.",
+      "Eisenkot said his government \"will not surrender\"."
+     ],
+     "why": "",
+     "disputed": "Outlets differ on police injured: The Guardian said 29, France 24 said 43.",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US officials suspect Russia in Serbian factory blast",
+     "bullets": [
+      "Explosions at a Serbian explosives factory killed 16 people.",
+      "US officials reportedly suspect Russian operatives.",
+      "Serbia says it is not ruling out any cause."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Romania says Russia hit three ships in Black Sea",
+     "bullets": [
+      "Romanian President Nicusor Dan blamed Russia for drone attacks on three ships.",
+      "One vessel caught fire.",
+      "An F-16 shot down a drone over Romania, DW reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Hezbollah supporters rally in Beirut against government",
+     "bullets": [
+      "Hezbollah supporters rallied in central Beirut on Sunday.",
+      "Many gathered near the Lebanese prime minister's office."
+     ],
+     "why": "",
+     "disputed": "Crowd size differs: France 24 said over 150,000, NPR said thousands.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Bangladesh deploys security forces after deadly clashes",
+     "bullets": [
+      "Supporters of ousted Prime Minister Sheikh Hasina clashed with security forces.",
+      "Thousands of security personnel were deployed Sunday."
+     ],
+     "why": "",
+     "disputed": "Death toll differs: DW reported 6 killed, France 24 reported 8.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "At least 12 dead in Ecuador after El Niño rains",
+     "bullets": [
+      "Heavy rains and flash floods hit Ecuador's coast.",
+      "The coastal town of San Vicente was among the worst hit.",
+      "Rescuers searched for missing people on Saturday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
