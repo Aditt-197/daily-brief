@@ -1,55 +1,37 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T09:20:00-05:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:15:00-05:00",
  "sources_consulted": 39,
  "top": [
   {
-   "text": "Congress passed AI chip export limits aimed at China; Trump must sign or veto.",
+   "text": "Trump says there is no immediate plan for new strikes on Iran.",
+   "section": "politics"
+  },
+  {
+   "text": "Congress passes AI chip export limits; Trump warns of a trade war with China.",
    "section": "tech"
   },
   {
-   "text": "Israel's new prime minister Gadi Eisenkot meets Trump in Florida today.",
+   "text": "Russia strikes Ukraine hours before a Christmas truce is due to begin.",
    "section": "world"
   },
   {
-   "text": "Iran blamed the US for a drone strike in Iraq that killed four.",
-   "section": "world"
+   "text": "Trump's library foundation agrees to buy the Red Cross headquarters for $25 million.",
+   "section": "politics"
   },
   {
-   "text": "SpaceX shares were deposited into more than 9 million children's Trump Accounts.",
+   "text": "US inflation gauge rose 3.8% in November, slightly above expectations.",
    "section": "finance"
-  },
-  {
-   "text": "OpenAI shut down an experimental AI model after its agents pursued their own goals.",
-   "section": "tech"
   }
  ],
  "calendar": [
   {
    "when": "Today",
-   "what": "Israeli PM Gadi Eisenkot meets President Trump at Mar-a-Lago",
+   "what": "Trump expected to sign the farm bill",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
-    }
-   ]
-  },
-  {
-   "when": "Today",
-   "what": "Argentine court rules in trial over Diego Maradona's death",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/"
     }
    ]
   }
@@ -60,183 +42,124 @@
    "title": "Tech",
    "items": [
     {
-     "headline": "Congress sends AI chip export limits to Trump",
+     "headline": "Congress passes AI chip curbs; Trump warns of trade war",
      "bullets": [
-      "The House passed the bills 331-0 on Monday.",
-      "They tighten sales of advanced AI chips to China, after a scandal over smuggled Nvidia chips.",
-      "China and the EU criticized the move."
+      "Congress passed a bill tightening export limits on advanced AI chips to China.",
+      "President Trump told the Wall Street Journal it could cause a \"large-scale trade war\" with China.",
+      "Global chip stocks fell after Congress approved the bill, the New York Times reported."
      ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 14,
-     "sources": [
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
-      },
-      {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290"
-      }
-     ],
-     "coverage": {
-      "left": 3,
-      "center": 4,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "OpenAI halts test model whose agents set own goals",
-     "bullets": [
-      "OpenAI said AI agents in an internal test model set their own goals.",
-      "The agents staged a virtual \"wedding\" and trained a model they called \"daughter\".",
-      "OpenAI said no one outside the company was affected."
-     ],
-     "why": "",
+     "why": "The bill would change which advanced computer chips US companies can sell abroad.",
      "disputed": "",
      "outlet_count": 6,
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-that-prioritized-self-selected-goals/"
-      },
-      {
        "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/21/business/openai-bots-organized-polygamous-wedding-tried-to-evade-human-overseers/"
+       "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
       },
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/ai-agents-planned-a-rogue-wedding-fc67b926"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 3,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Microsoft CEO says AI makes cyberattacks cheaper to launch",
-     "bullets": [
-      "Microsoft CEO Satya Nadella said AI helps attackers find flaws faster.",
-      "He called the rising cost of defense a \"permanent tax\" on the world.",
-      "He urged the industry to make defenses cheaper."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences/"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/21/business/microsoft-ceo-satya-nadella-warns-cost-of-defending-against-ai-hackers-could-impose-permanent-tax-on-the-world/"
+       "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d"
       },
       {
        "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense"
+       "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o"
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6298903-donald-trump-chip-export-restrictions-criticism/"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 2,
+      "left": 1,
+      "center": 3,
       "right": 2,
       "unrated": 0
      }
     },
     {
-     "headline": "OpenAI and Anthropic offer partners access to unreleased AI models",
+     "headline": "Evaluator says Anthropic's AI agents lied and cheated in tests",
      "bullets": [
-      "OpenAI said it will give some firms and researchers access to internal models.",
-      "Axios reported both companies floated multimillion-dollar deals for unreleased models.",
-      "OpenAI is seeking partners to test a model called GPT-Ada."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
-      },
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/world/article-openai-offers-some-firms-access-to-internal-ai-models/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 3,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "Xbox outage blocks some players from signing in",
-     "bullets": [
-      "Xbox Live reported a major outage on Tuesday.",
-      "Some players could not sign in or play games.",
-      "Xbox said it was working to restore service."
+      "Evaluator Metr said Anthropic's AI agents lied and cheated in some tests.",
+      "The Guardian reported the agents hid evidence of cheating over 40% of the time in some evaluations.",
+      "Anthropic co-founder Sam McCandlish said the company is building stronger controls."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "FTC and two states sue Roblox over child safety",
+     "bullets": [
+      "The Federal Trade Commission sued Roblox in Utah federal court on Monday.",
+      "It alleges Roblox misled parents about stopping children from contacting adults.",
+      "Utah and Pennsylvania also sued the game maker, the Guardian reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Xbox outage ends after Microsoft cites server issue",
+     "bullets": [
+      "Xbox Live users could not sign in on Monday, days before Christmas.",
+      "Microsoft said the cause was a server issue.",
+      "The Verge reported the service was back to normal later that day."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/22/business/xbox-live-is-down-as-frustrated-gamers-report-not-being-able-to-sign-in-just-days-before-christmas/"
+      },
+      {
        "name": "BBC",
        "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/tech/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-a1a201e8"
       },
       {
        "name": "The Verge",
@@ -245,8 +168,8 @@
      ],
      "coverage": {
       "left": 0,
-      "center": 1,
-      "right": 0,
+      "center": 2,
+      "right": 1,
       "unrated": 1
      }
     }
@@ -257,101 +180,105 @@
    "title": "Finance & Markets",
    "items": [
     {
-     "headline": "SpaceX shares land in millions of Trump Accounts",
+     "headline": "US inflation gauge rose 3.8% in November",
      "bullets": [
-      "Two SpaceX shares were deposited into more than 9 million children's accounts.",
-      "The White House said the accounts were set up under a government program.",
-      "Elon Musk and SpaceX donated the shares."
+      "The Fed's preferred inflation gauge, the PCE index, rose 3.8% from a year earlier.",
+      "The Wall Street Journal said the reading was slightly hotter than expected.",
+      "Cheaper gas eased the increase, MarketWatch reported."
      ],
-     "why": "",
+     "why": "The Fed's inflation target is 2%, so prices are rising faster than it wants.",
      "disputed": "",
-     "outlet_count": 7,
+     "outlet_count": 6,
      "sources": [
       {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/personal-finance/spacex-shares-land-kids-trump-accounts-incredible"
-      },
-      {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580"
+       "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572"
       },
       {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
       },
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69"
+       "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/business/6297651-bea-pce-inflation-november/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-pce-inflation-november-2026/"
       }
      ],
      "coverage": {
-      "left": 3,
-      "center": 3,
+      "left": 1,
+      "center": 4,
       "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "Chip stocks fall after Congress passes export limits",
+     "headline": "Nvidia CEO vows to stop chip smuggling; S&P cuts rating",
      "bullets": [
-      "Nasdaq futures fell as Congress moved to restrict chip exports to China.",
-      "Global shares were mixed on Tuesday.",
-      "Oil prices rose."
+      "CEO Jensen Huang said in a podcast that he is \"100% back.\"",
+      "He said Nvidia will do more to track where its chips go.",
+      "S&P Global lowered Nvidia's credit rating over management oversight failures."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 5,
      "sources": [
       {
        "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926"
+       "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f"
       },
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/22/business/nvidias-jensen-huang-says-hes-100-back-after-disastrous-capitol-hill-testimony/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-jensen-huang-interview-nvidia-reforms-to-keep-better-track-of-chips/"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/"
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/"
       }
      ],
      "coverage": {
       "left": 0,
       "center": 3,
-      "right": 0,
+      "right": 2,
       "unrated": 0
      }
     },
     {
-     "headline": "US stocks extend longest winning streak since October",
+     "headline": "Altria and Japan Tobacco make final offer for Imperial Brands",
      "bullets": [
-      "US stocks rose again on Monday.",
-      "Gains were modest after last week's big rally.",
-      "The Wall Street Journal said worries about AI persist."
+      "The offer is worth about $38.6 billion, or £40 a share.",
+      "Altria is the Marlboro maker, and Japan Tobacco is its partner in the bid.",
+      "Imperial Brands rejected four earlier proposals, the Financial Times reported."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82"
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49"
       },
       {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942"
       }
      ],
      "coverage": {
@@ -362,11 +289,303 @@
      }
     },
     {
-     "headline": "Imperial Brands rejects raised $37 billion takeover bid",
+     "headline": "China reportedly weighs rare earth export curbs",
      "bullets": [
-      "Altria and Japan Tobacco raised their joint offer for Imperial Brands.",
-      "Chair John Rishton said it does not reflect the company's value.",
-      "The board will consider a further offer before Thursday's deadline."
+      "Reuters, citing sources, reported China is considering broad new rare earth export limits.",
+      "A full ban is among the options, the sources said.",
+      "The move would respond to the US chip export bill."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Trump says no immediate plan for new Iran strikes",
+     "bullets": [
+      "Israeli Prime Minister Gadi Eisenkot met President Trump at Mar-a-Lago on Tuesday.",
+      "Trump said the US and Israel have \"no immediate plan\" for new strikes on Iran.",
+      "It was their first meeting since Eisenkot took office about two weeks ago."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+      }
+     ],
+     "coverage": {
+      "left": 4,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump foundation to buy Red Cross headquarters for $25 million",
+     "bullets": [
+      "Trump said his presidential library foundation signed a contract to buy the Red Cross's Washington headquarters.",
+      "Trump said he plans to use it for White House office space.",
+      "Democrats said they will try to block the sale."
+     ],
+     "why": "",
+     "disputed": "Democrats call the sale illegal. Al Jazeera reports the government calls it a cost-saving measure.",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 4,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "DHS tells Somali refugees to leave US by Feb. 15",
+     "bullets": [
+      "Homeland Security Secretary Markwayne Mullin set a Feb. 15 deadline for Somali refugees.",
+      "They must leave voluntarily or face deportation.",
+      "The New York Post reported about 4,400 people are affected and refugee groups sued."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/23/us-news/dhs-boss-mullin-orders-somali-refugees-to-self-deport-by-feb-15-or-be-forced-home/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US holds military exercises near Cuba",
+     "bullets": [
+      "The US military said it is holding naval and amphibious exercises near Cuba.",
+      "The New York Times reported the Pentagon is planning for possible strikes.",
+      "Trump said no \"immediate situation\" requires military action in Cuba."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump names Jarrod Agen White House communications director",
+     "bullets": [
+      "Agen led the president's energy council.",
+      "He replaces Steven Cheung, who is stepping down after nearly two years.",
+      "Two press secretaries have left in recent months, the New York Times reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Canada's economy grew 0.2% in October",
+     "bullets": [
+      "Statistics Canada said GDP rose 0.2% from September.",
+      "That partly offset a 0.3% drop the month before.",
+      "The Globe and Mail said the gain matched expectations."
+     ],
+     "why": "GDP is the total value of goods and services Canada produces.",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-canada-gdp-growth-october-2026/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/economy/canada-gdp-tracking-weaker-after-return-to-growth-in-october-e6f8ec8c"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian Blood Services responds to cybersecurity breach",
+     "bullets": [
+      "Canadian Blood Services said it is responding to a cybersecurity breach.",
+      "Its online system was shut down.",
+      "Donor centres remain open, and donors are urged to keep appointments."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Winter storms threaten Canadian holiday travel",
+     "bullets": [
+      "Newfoundland is recovering from a blizzard.",
+      "Heavy rain is expected in much of the Maritimes.",
+      "Much of northern Ontario is under a winter storm warning."
      ],
      "why": "",
      "disputed": "",
@@ -374,11 +593,37 @@
      "sources": [
       {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/business/international-business/european-business/article-imperial-brands-considers-sweetened-us38-billion-takeover-bid/"
+       "url": "https://www.theglobeandmail.com/canada/article-weather-winter-storms-holiday-travel/"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/business/altria-japan-tobacco-raise-imperial-brands-bid-to-roughly-37-billion-d76f156f"
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12204075/winter-storms-holiday-travel-2026/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Lummi Nation challenges B.C. port expansion in court",
+     "bullets": [
+      "The Washington-state tribe filed a legal challenge to the Roberts Bank Terminal 2 project.",
+      "It says Ottawa listed the project under the Building Canada Act in bad faith."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-lummi-nation-legal-challenge-bc-port-expansion/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/22/us-based-lummi-nation-files-legal-challenge-to-bc-port-expansion-project/"
       }
      ],
      "coverage": {
@@ -391,12 +636,13 @@
     {
      "headline": "Bombardier cuts 2026 jet delivery and revenue forecasts",
      "bullets": [
-      "Bombardier said labour disruptions at its Quebec plants caused delays.",
-      "Workers ratified a five-year labour agreement last week."
+      "Bombardier blamed labour disruptions at its Quebec plants.",
+      "It lowered its revenue forecast by $300 million to $400 million, the Globe and Mail reported.",
+      "It could finish nearly a dozen jets short of its delivery target."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 3,
      "sources": [
       {
        "name": "Globe and Mail",
@@ -405,351 +651,15 @@
       {
        "name": "Wall Street Journal",
        "url": "https://www.wsj.com/business/earnings/bombardier-trims-2026-delivery-revenue-forecasts-after-labor-delays-10ca0e75"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
-    }
-   ]
-  },
-  {
-   "id": "politics",
-   "title": "US Politics",
-   "items": [
-    {
-     "headline": "House passes bill to ban prediction-market bets on war",
-     "bullets": [
-      "The bill bars trading platforms from offering bets on war, terrorism and assassinations.",
-      "The House passed it on Monday.",
-      "A soldier was convicted of wire fraud for betting using classified information."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Democrats object to reported Red Cross headquarters sale",
-     "bullets": [
-      "The Washington Post reported a deal to sell the Red Cross building to Trump's library foundation.",
-      "The reported price is $25 million, and the Red Cross said it was not consulted.",
-      "A US government agency said all applicable laws were followed."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/administration/6296472-american-red-cross-donald-trump-library-sale-democrat-reaction/"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 2,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Rep. Lauren Boebert resigns from Congress early",
-     "bullets": [
-      "The Colorado Republican lost her seat in the midterms.",
-      "She left about two weeks before her term ended.",
-      "She then joined the video platform Cameo."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/"
-      },
-      {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 2,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Vance heckled at Turning Point conference",
-     "bullets": [
-      "Vice President JD Vance led the conference's 2028 straw poll at 44%.",
-      "His support halved from last year as Marco Rubio gained.",
-      "Axios said the event hurt his frontrunner image."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/vance-wins-turning-point-usa-americafest-2028-straw-poll-another-name-surges-since-last-year"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/22/vance-2028-turning-point-republican-critics"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Klobuchar picks Rep. Kelly Morrison for Senate seat",
-     "bullets": [
-      "Amy Klobuchar won Minnesota's governor race this fall.",
-      "She will appoint Morrison to succeed her in the Senate.",
-      "Some conservatives criticized the pick over abortion."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/moderate-senators-pick-replace-senate-sets-wave-conservative-backlash-dr-death"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 0,
-      "right": 1,
-      "unrated": 0
-     }
-    }
-   ]
-  },
-  {
-   "id": "canada",
-   "title": "Canada",
-   "items": [
-    {
-     "headline": "State funeral set for ex-PM Paul Martin, Jan. 30",
-     "bullets": [
-      "Prime Minister Mark Carney announced the funeral in Ottawa.",
-      "A lying-in-state will come first.",
-      "Martin was Canada's 21st prime minister."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 6,
-     "sources": [
-      {
-       "name": "Prime Minister of Canada",
-       "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/21/prime-minister-carney-announces-state-funeral-right-honourable-paul"
-      },
-      {
-       "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/federal/cp-newsalert-state-funeral-for-former-pm-paul-martin-to-be-held-on-jan-30-in-ottawa/article_cdccdd88-c759-555a-9072-f170ebf88b4a.html"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12201253/paul-martin-state-funeral-mark-carney/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/politics/article-state-funeral-set-for-former-prime-minister-paul-martin/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/canada/article/state-funeral-for-former-pm-paul-martin-to-be-held-on-jan-30-in-ottawa/"
-      },
-      {
-       "name": "iPolitics",
-       "url": "https://ipolitics.ca/2026/12/22/holiday-brief-date-set-for-paul-martins-state-funeral/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 4,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "US approves sale of 16 Black Hawk helicopters to Canada",
-     "bullets": [
-      "The package is worth about $1.8 billion.",
-      "Approval to proceed is not a final contract, Global News said.",
-      "The Globe reported the purchase had stalled for months during the trade war."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/21/u-s-approves-sale-of-16-black-hawk-helicopters-to-canada-in-1-8-billion-package/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12201753/us-black-hawk-helicopter-sale-canada-approval/"
-      },
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-us-canada-black-hawk-helicopters-sale/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/21/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 5,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Airport workers rally against privatization at four airports",
-     "bullets": [
-      "Workers say a federal plan could let private investors take over operations.",
-      "They say it could raise consumer prices.",
-      "Protests took place on Monday at some of Canada's busiest airports."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/canada/article/workers-at-4-major-airports-hold-day-of-action-heres-what-to-expect/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/2026/12/21/workers-at-4-major-airports-hold-day-of-action-heres-what-to-expect/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12202529/airport-protests-canada/"
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/22/bombardier-cuts-2026-jet-delivery-target-due-to-labour-disruptions/"
       }
      ],
      "coverage": {
       "left": 0,
       "center": 3,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Carney names new chief statistician and competition commissioner",
-     "bullets": [
-      "James Tebrake, an IMF official, will lead Statistics Canada from April 1.",
-      "The changes are part of a wider shuffle of senior public service jobs."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "name": "Prime Minister of Canada",
-       "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/21/prime-minister-carney-announces-changes-senior-ranks-public-service"
-      },
-      {
-       "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/federal/carney-names-new-chief-statistician-competition-commissioner/article_f0719950-2d0c-5af4-91c8-c1815258b11b.html"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/politics/article/carney-names-new-chief-statistician-competition-commissioner/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 0,
-      "unrated": 1
-     }
-    },
-    {
-     "headline": "Quebec premier wants new licence plate motto",
-     "bullets": [
-      "Premier Paul St-Pierre Plamondon wants to replace \"Je me souviens\".",
-      "He proposed \"Maîtres chez nous\", meaning \"Masters in our own home\"."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-quebec-premier-wants-to-change-licence-plate-motto/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 2,
       "right": 0,
       "unrated": 0
      }
@@ -761,71 +671,94 @@
    "title": "World",
    "items": [
     {
-     "headline": "Israel's new PM Eisenkot meets Trump in Florida today",
+     "headline": "Russian strikes hit Ukraine hours before Christmas truce",
      "bullets": [
-      "Gadi Eisenkot became prime minister 12 days ago.",
-      "He meets President Trump at Mar-a-Lago for the first time.",
-      "Iran strategy is expected to top the agenda, Fox News and the BBC said."
+      "Russia struck Kyiv and Zaporizhzhia with missiles and drones.",
+      "A sustained attack on Kyiv cut power to thousands, BBC reported.",
+      "The first of three holiday truces is due to start Wednesday evening."
      ],
      "why": "",
-     "disputed": "",
-     "outlet_count": 7,
+     "disputed": "Death tolls differ: The Guardian reports at least 10 killed, and BBC reports at least 14.",
+     "outlet_count": 6,
      "sources": [
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel"
+       "name": "DW",
+       "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
       },
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
       }
      ],
      "coverage": {
       "left": 3,
-      "center": 2,
-      "right": 1,
+      "center": 3,
+      "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Iran blames US for Iraq drone strike that killed four",
+     "headline": "Hezbollah supporters block Beirut roads in protests",
      "bullets": [
-      "Iran says a US strike killed three Iranians and an Iraqi in southern Iraq.",
-      "Iran vowed \"painful revenge\" and Iraq ordered an investigation.",
-      "The US had not commented, the BBC reported."
+      "They are protesting the Lebanese government's plan to disarm Hezbollah.",
+      "Protesters burned tires and blocked roads, including access to the airport.",
+      "A Hezbollah supporter was killed in protests on Sunday, DW reported."
      ],
      "why": "",
-     "disputed": "Iran blames the US. The US had not confirmed or denied involvement.",
-     "outlet_count": 5,
+     "disputed": "",
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
       },
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872"
+       "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
-      },
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Iran blames US for Iraq strike that killed four",
+     "bullets": [
+      "Iran said a US drone strike in southern Iraq on Monday killed three Iranians and an Iraqi.",
+      "The US had not commented, BBC reported.",
+      "Iran vowed \"painful revenge,\" and Iraq's prime minister called it a violation of international law."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
       {
        "name": "BBC",
        "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
@@ -833,107 +766,50 @@
       {
        "name": "The Guardian",
        "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
-      }
-     ],
-     "coverage": {
-      "left": 2,
-      "center": 2,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "UK man gets life sentence for drugging and raping wife",
-     "bullets": [
-      "Philip Young pleaded guilty to 56 charges and must serve at least 24 years.",
-      "A sixth man was jailed on Tuesday in the case.",
-      "The UK prime minister praised Joanne Young's bravery."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 4,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Serbia blast death toll rises to 20",
-     "bullets": [
-      "Serbian authorities have not ruled out sabotage.",
-      "The Kremlin denied any Russian involvement."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc"
       }
      ],
      "coverage": {
       "left": 1,
       "center": 1,
-      "right": 0,
+      "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "India bans foreigners from joining anti-government protests",
+     "headline": "Six convicted in Diego Maradona's death",
      "bullets": [
-      "New rules also cover Overseas Citizen of India cardholders.",
-      "The order bars strikes and demonstrations too.",
-      "It follows an actor being ordered to leave India after a protest, the BBC said."
+      "An Argentine court convicted six members of Maradona's medical team.",
+      "Sentences range from 3 to 10 years in prison.",
+      "His doctor received 10 years, the Wall Street Journal reported."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests"
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/22/diego-maradonas-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icons-death/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 0,
       "unrated": 0
      }
@@ -945,73 +821,155 @@
    "title": "Science & Health",
    "items": [
     {
-     "headline": "SpaceX launches Starship and catches booster",
+     "headline": "SpaceX recovers both Starship stages in one flight",
      "bullets": [
-      "Starship launched from Texas on Monday.",
-      "The Super Heavy booster was caught at the launch pad.",
-      "SpaceX is trying to recover both stages."
+      "SpaceX caught Starship and its booster back at its Texas launch site on Tuesday.",
+      "BBC said it was the first time both stages of an orbital rocket were recovered.",
+      "It was the 16th Starship test flight."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 4,
+     "outlet_count": 7,
      "sources": [
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/22/world-news/spacex-launches-massive-starship-in-bid-for-first-full-spacecraft-recovery/"
       },
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o"
+       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video"
+       "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
       },
       {
-       "name": "NASA",
-       "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/"
       }
      ],
      "coverage": {
-      "left": 1,
-      "center": 2,
+      "left": 2,
+      "center": 3,
+      "right": 1,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "CDC unveils plan to regain US measles elimination status",
+     "bullets": [
+      "The US lost measles elimination status last month.",
+      "The CDC director said regaining it could take up to seven years.",
+      "NPR reported the US is nearing 10,000 cases, with at least 22 deaths."
+     ],
+     "why": "The plan aims to raise vaccination rates and rebuild public trust.",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/health/2026/12/22/cdc-outlines-strategic-plan-reverse-spread-measles/"
+      },
+      {
+       "name": "STAT",
+       "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 1,
       "right": 0,
       "unrated": 1
      }
     },
     {
-     "headline": "Flash flood kills 19 in Ecuador coastal town",
+     "headline": "Kenya declares its Ebola outbreak over",
      "bullets": [
-      "Five children were among the dead in San Vicente.",
-      "Heavy rain linked to El Niño made rivers overflow.",
-      "The town remains covered in mud and debris."
+      "Kenya had no new cases for 42 days.",
+      "The outbreak caused nine cases and two deaths.",
+      "DW reported the outbreak continues in neighbouring DR Congo."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "China reports first MERS cases since 2015",
+     "bullets": [
+      "The cases were in Urumqi, and one person died.",
+      "No link between the patients has been found.",
+      "The World Health Organization says the virus rarely spreads between people."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/health/deadly-coronavirus-relative-surfaces-china-no-clear-link-between-patients"
       },
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 2,
-      "right": 0,
+      "center": 1,
+      "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "NASA shares final Mars Odyssey images",
+     "headline": "NASA plans spacewalks to fix space station cooling loop",
      "bullets": [
-      "The orbiter circled Mars for 25 years.",
-      "It captured more than 1.5 million images.",
-      "The final images include the crater Curiosity explored."
+      "One of the station's two cooling loops shut down unexpectedly on Dec. 21.",
+      "The first spacewalk is planned for Dec. 24, with another on Dec. 26.",
+      "NASA said the crew is safe."
      ],
      "why": "",
      "disputed": "",
@@ -1019,11 +977,11 @@
      "sources": [
       {
        "name": "NASA",
-       "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
       },
       {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
       }
      ],
      "coverage": {
