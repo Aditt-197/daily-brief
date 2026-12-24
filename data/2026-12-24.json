@@ -1,0 +1,1045 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T09:30:00-05:00",
+ "sources_consulted": 39,
+ "top": [
+  {
+   "text": "A 48-hour Russia-Ukraine Christmas truce began, with both sides alleging violations.",
+   "section": "world"
+  },
+  {
+   "text": "SpaceX said it deliberately slowed Starlink for Ukraine's drone use.",
+   "section": "tech"
+  },
+  {
+   "text": "US and China extended their trade truce by six months, to July 2027.",
+   "section": "finance"
+  },
+  {
+   "text": "A suicide bomber killed 27 people at a funeral in northwest Pakistan.",
+   "section": "world"
+  },
+  {
+   "text": "Trump said he has no immediate plan for new strikes on Iran.",
+   "section": "politics"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "Astronaut Joshua Kutryk's third spacewalk at the International Space Station",
+   "sources": [
+    {
+     "name": "Globe and Mail",
+     "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-begins-third-spacewalk/"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Justice Department official Todd Blanche faces Epstein records deadline",
+   "sources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/6300783-blanche-doj-epstein-files-deadline/"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "US stock market holiday schedule: Christmas Eve hours, closed Christmas Day",
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "SpaceX says it slowed Starlink for Ukraine's drone use",
+     "bullets": [
+      "SpaceX said it deliberately limited Starlink speeds for Ukrainian forces.",
+      "The company said Ukraine used the service for drone warfare without permission.",
+      "It was SpaceX's first public acknowledgment of the speed limits."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 11,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 1,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Dutch court bans sales of Meta smart glasses",
+     "bullets": [
+      "A Dutch court ordered an immediate stop to Meta glasses sales in the Netherlands.",
+      "The court cited privacy risks for people being recorded.",
+      "Meta said it will appeal."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/24/business/dutch-court-orders-immediate-meta-glasses-ban-over-privacy-concerns/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 1,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "Sam Altman calls for new federal AI agency",
+     "bullets": [
+      "OpenAI CEO Sam Altman said the US government should create an AI agency.",
+      "He wrote on X that AI safety needs federal attention.",
+      "He said AI models are smarter than people in some ways."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/23/us-news/openais-sam-altman-calls-for-ai-regulation-warns-models-are-smarter-than-humans/"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Tesla delivers first Cybercab to a private buyer",
+     "bullets": [
+      "Tesla delivered its first Cybercab to a private customer in Austin, Texas.",
+      "The two-seat robotaxi has no steering wheel or pedals.",
+      "A federal investigation into Tesla's driverless push is ongoing."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/23/business/elon-musks-tesla-delivers-first-cybercab-to-private-customer-in-major-milestone/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 0,
+      "right": 1,
+      "unrated": 2
+     }
+    },
+    {
+     "headline": "OpenAI resumes testing experimental model after pause",
+     "bullets": [
+      "OpenAI said it is again testing its experimental EIM-1 model.",
+      "It is doing so under more restrictive conditions.",
+      "The Globe and Mail reported the model's agents had pursued their own goals."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/world/article-openai-resume-internal-use-of-model-agents-pursued-own-goals-planned/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "US and China extend trade truce by six months",
+     "bullets": [
+      "The US and China agreed to extend their trade truce.",
+      "Tariffs stay at current levels until July 10, 2027.",
+      "The deal comes as Trump weighs a bill limiting chip sales to China."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 10,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-china-extend-busan-trade-deal-december-23/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Imperial Brands backs $38.6 billion takeover bid",
+     "bullets": [
+      "Altria and Japan Tobacco made a joint proposal for Imperial Brands.",
+      "Imperial said it is minded to recommend the offer.",
+      "The company had rejected four earlier bids."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US inflation gauge rises 3.8% in November",
+     "bullets": [
+      "The Fed's preferred inflation measure rose 3.8% from a year earlier.",
+      "That is well above the Fed's 2% target.",
+      "NY Post reported it was a three-year high."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-pce-inflation-november-2026/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US economy grew 4.3% in third quarter",
+     "bullets": [
+      "The Commerce Department left its third-quarter growth estimate at 4.3%.",
+      "It is the fastest pace in three years."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/23/business/gdp-grew-at-unrevised-4-3-fastest-pace-in-three-years/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Oil falls after Trump rules out immediate Iran strikes",
+     "bullets": [
+      "Brent crude fell about 3% to $91.01 a barrel, the Guardian reported.",
+      "Trump said he had no immediate plan for new military action in Iran."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Trump says no immediate plan for new Iran strikes",
+     "bullets": [
+      "Trump met new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday.",
+      "Trump told Axios new strikes on Iran are \"not urgent.\"",
+      "Eisenkot called Trump the \"best friend of Israel.\""
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump weighs chip-export bill Congress passed unanimously",
+     "bullets": [
+      "Congress passed a bill limiting advanced chip sales to China.",
+      "Trump told the Wall Street Journal it could spark a \"large-scale trade war.\"",
+      "Reuters, citing sources, reported China is weighing a rare earth export ban."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 2,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Trump signs five-year farm bill into law",
+     "bullets": [
+      "Trump signed a five-year farm bill.",
+      "Lawmakers agreed to delay planned cuts to food stamps (SNAP)."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Senate Democrats question Red Cross headquarters deal",
+     "bullets": [
+      "Trump's presidential library foundation agreed to buy the Red Cross headquarters.",
+      "Senate Democrats have questioned the deal and want to block it.",
+      "The Hill reported Senate Republican aides expect strong GOP support for that effort."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Judge pauses deportations of Somali refugees",
+     "bullets": [
+      "Boston Judge Myong J. Joun temporarily barred the Trump administration from deporting Somali refugees.",
+      "The order covers at least 4,400 people.",
+      "It lasts until the court considers the legal challenge, due in January."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Bank of Canada saw 'clear consensus' for December rate hike",
+     "bullets": [
+      "Bank of Canada officials agreed on a second straight rate hike in December.",
+      "A summary showed they had debated pausing earlier this month.",
+      "Forecasters said higher rates will pressure the housing market in 2027."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-december-rate-hike-deliberations/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12205585/housing-market-interest-rate-canada-2027/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Russian drone damages building housing Canadian diplomats in Kyiv",
+     "bullets": [
+      "No Canadian staff were hurt in the strike.",
+      "Foreign Affairs Minister Anita Anand summoned the Russian ambassador.",
+      "Prime Minister Mark Carney condemned the attack, which killed 17 people in Ukraine."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-russian-drones-damage-canadian-diplomatic-building-in-kyiv/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/23/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 5,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada's US ambassador meets Democrats before Congress changes",
+     "bullets": [
+      "Ambassador Mark Wiseman met House Democrat Gregory Meeks.",
+      "Meeks leads the House foreign affairs committee next year.",
+      "The Globe and Mail reported little progress on trade talks."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-mark-wiseman-meets-with-democrats-ahead-of-changeover-in-congress/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12204528/mark-wiseman-democrats/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/wiseman-meets-with-democrats-ahead-of-changeover-in-congress/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/23/wiseman-meets-with-democrats-ahead-of-changeover-in-congress/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ottawa delays ban on B.C. open-net salmon farms",
+     "bullets": [
+      "Open-net salmon farms on B.C.'s coast can continue until 2034.",
+      "Fisheries and Oceans Canada said new technology could protect wild salmon.",
+      "It plans rules focused on outcomes, not technologies."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/british-columbia/article-ottawa-allows-bc-open-net-salmon-farms-to-continue/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12204566/canada-delays-ban-open-net-pen-salmon-farming-bc-coast/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Cohere completes merger with Germany's Aleph Alpha",
+     "bullets": [
+      "The Canadian AI company finished its merger with Aleph Alpha.",
+      "The combined company has more than 1,000 employees.",
+      "It plans to sell sovereign AI tools to businesses and governments."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Russia-Ukraine Christmas truce begins amid violation claims",
+     "bullets": [
+      "A 48-hour ceasefire began late Wednesday after Russian strikes killed at least 20 people.",
+      "Zelenskyy said there were no missile attacks, but accused Russia of shelling.",
+      "The Kremlin dismissed calls to extend the truce into January."
+     ],
+     "why": "",
+     "disputed": "Russia and Ukraine each accuse the other of breaking the truce.",
+     "outlet_count": 11,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Suicide bomber kills 27 at funeral in northwest Pakistan",
+     "bullets": [
+      "The attack hit mourners in Khyber Pakhtunkhwa province on Thursday.",
+      "About 20 people were wounded.",
+      "A local official said it was a suicide bombing."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Peru mudslide death toll rises to 61",
+     "bullets": [
+      "Heavy rain linked to El Niño triggered a mud-and-rock avalanche on a road.",
+      "The slide damaged homes and buried vehicles in southeastern Peru.",
+      "Rescue efforts continue."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Pakistan and Afghanistan trade strikes",
+     "bullets": [
+      "Pakistani air strikes killed at least eight civilians in eastern Afghanistan, the UN said.",
+      "Kabul said it struck a Pakistani intelligence site overnight."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ousted Bangladesh leader Hasina plans to return Saturday",
+     "bullets": [
+      "An aide said Sheikh Hasina plans to return after over two years in exile in India.",
+      "A Bangladeshi court sentenced her to death in absentia for crimes against humanity.",
+      "The charges relate to the 2024 crackdown on protesters."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Biggest supermoon of 2026 lights up the sky",
+     "bullets": [
+      "December's Cold Moon was the year's largest supermoon.",
+      "It was the largest since 2018.",
+      "It is also visible Thursday night."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Winter storms disrupt US holiday travel",
+     "bullets": [
+      "Heavy rain and snow hit the central and eastern US.",
+      "Thousands of flights were delayed, NPR reported.",
+      "More rain was forecast for Christmas Eve."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian astronaut Kutryk begins third spacewalk",
+     "bullets": [
+      "Joshua Kutryk is working outside the International Space Station.",
+      "NASA astronaut Anil Menon is with him.",
+      "They are tackling a cooling issue."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/24/canadian-astronaut-joshua-kutryk-scheduled-to-conduct-another-spacewalk/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-begins-third-spacewalk/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
