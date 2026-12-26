@@ -1,0 +1,701 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:10:00-05:00",
+ "sources_consulted": 38,
+ "top": [
+  {
+   "text": "Russia hit Kyiv with missiles as the Christmas truce ended.",
+   "section": "world"
+  },
+  {
+   "text": "Finland says Russian aircraft breached its airspace again after a missile shootdown.",
+   "section": "world"
+  },
+  {
+   "text": "A US warship was seen off Cuba as tensions with Washington rise.",
+   "section": "politics"
+  },
+  {
+   "text": "Congo's Ebola death toll passed 7,000.",
+   "section": "science"
+  },
+  {
+   "text": "Trump put a 100% tariff on imported anthracite coal.",
+   "section": "finance"
+  }
+ ],
+ "calendar": [],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "HelloFresh says hackers used AI to reach customer data",
+     "bullets": [
+      "HelloFresh Group said unauthorized actors used AI to access some customer information.",
+      "Exposed data may include names, addresses, emails, phone numbers and order details.",
+      "The breach affects several HelloFresh brands."
+     ],
+     "why": "Customers may get phishing emails or calls that use their personal details.",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/25/hellofresh-reports-hackers-used-ai-to-access-customer-data-across-its-brands/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-hellofresh-says-hackers-used-ai-to-access-customer-data/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "King Charles warns technology must not eclipse humanity",
+     "bullets": [
+      "King Charles III spoke about science and AI in his Christmas message.",
+      "He said the \"white heat\" of technology should not outshine the \"light of humanity\".",
+      "The speech stressed shared humanity amid fast scientific change."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12204644/kings-christmas-message-focuses-on-shared-humanity-amid-scientific-change/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/royal-family/article/king-charles-gives-his-annual-christmas-speech-heres-what-he-said/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/video-king-charles-members-of-royal-family-attend-christmas-service/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Trump puts 100% tariff on imported anthracite coal",
+     "bullets": [
+      "President Donald Trump signed the order on Christmas Eve.",
+      "The order cites national security and protecting Pennsylvania coal mines.",
+      "Tariffs are taxes on imports."
+     ],
+     "why": "",
+     "disputed": "Fox Business describes anthracite coal; the New York Post describes coal used in steelmaking.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/politics/christmas-coal-trump-signs-100-tariff-anthracite-coal-imports-citing-national-security"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/25/business/trump-issues-100-tariff-on-imports-of-coal-used-in-steelmaking-for-additional-national-security/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 0,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Winter storms and rain disrupt US holiday travel",
+     "bullets": [
+      "More than 2,700 US flights were delayed and about 400 cancelled on Christmas Day.",
+      "Over 230,000 homes and businesses lost power, the Guardian reported.",
+      "The northeast was hit hardest, the BBC reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/airlines/holiday-travel-weather-christmas-2026-88fd5adf"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "US Navy warship seen off Cuba as tensions rise",
+     "bullets": [
+      "The USS Hershel \"Woody\" Williams was seen about 12 km off Cuba.",
+      "The sighting follows a new threat from President Trump toward Cuba.",
+      "Trump has said there is no immediate situation calling for military action."
+     ],
+     "why": "Lawmakers from both parties have said Congress must approve any strike.",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Intelligence chief says feds may step in on NYC crime",
+     "bullets": [
+      "Director of National Intelligence Jay Clayton spoke on Friday.",
+      "He said federal tools would be used if New York \"can't deliver safety\".",
+      "His remarks focused on the city's subways."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Justice Department and Rep. Garcia dispute Epstein files access",
+     "bullets": [
+      "Rep. Robert Garcia will chair the House Oversight Committee.",
+      "He is clashing with the Justice Department over Epstein records.",
+      "The department said he viewed the records twice in 11 months."
+     ],
+     "why": "",
+     "disputed": "The Justice Department called his push \"political theatre\"; Garcia is pressing for more records.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Carney condemns suspected Russian missile over Finland",
+     "bullets": [
+      "Prime Minister Mark Carney called the missile a \"highly likely\" Russian cruise missile.",
+      "Finland shot down the object in its airspace this week.",
+      "Carney called it a provocation."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/politics/article-carney-says-likely-downed-object-over-finland-russian-missile/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/25/carney-condemns-highly-likely-cruise-missile-from-russia-into-finnish-airspace/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/carney-condemns-highly-likely-cruise-missile-from-russia-into-finnish-airspace/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadians claim $460 million in EV rebates",
+     "bullets": [
+      "Ottawa has issued rebates for 105,451 electric vehicles since the program returned.",
+      "The total through November is more than $460 million.",
+      "EV sales this year still lag."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/article_f5aa1f74-ff99-544c-b16a-d1cc3aaf7256.html"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Storms leave over 70,000 without power in Maritimes",
+     "bullets": [
+      "Outages hit Nova Scotia, New Brunswick and PEI on Christmas morning.",
+      "Environment Canada issued wind and rainfall warnings."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12206782/christmas-day-weather-2026/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-parts-of-canada-face-stormy-christmas-morning/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian astronaut to do fourth spacewalk Sunday",
+     "bullets": [
+      "Joshua Kutryk is scheduled to step out on Sunday.",
+      "His third spacewalk set a Canadian record for time spent walking in space."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-joshua-kutryk-fourth-spacewalk-sunday/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Russia strikes Kyiv after Christmas ceasefire ends",
+     "bullets": [
+      "Missiles hit Kyiv shortly after the Christmas truce expired.",
+      "CityNews reported one person killed.",
+      "France 24 reported over 3,000 Kyiv residential buildings lost heating."
+     ],
+     "why": "",
+     "disputed": "Russia and Ukraine traded blame over drone strikes during the truce.",
+     "outlet_count": 10,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Finland says Russian aircraft breached its airspace again",
+     "bullets": [
+      "Finland shot down a suspected Russian Kh-101 cruise missile earlier this week.",
+      "It summoned Russia's ambassador over the violation.",
+      "NATO said it will keep strengthening its eastern flank."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Boko Haram attack kills 56 Chadian soldiers",
+     "bullets": [
+      "Chad's army said the attack happened near the Niger border.",
+      "The Guardian reported a surge in jihadist violence in the region."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ousted Bangladesh PM Hasina plans to return Monday",
+     "bullets": [
+      "Sheikh Hasina plans to return to Bangladesh on December 28.",
+      "Thousands protested against her return on Saturday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Pakistan bans Al Jazeera from operating in country",
+     "bullets": [
+      "Al Jazeera called the ban a \"serious escalation\" against press freedom.",
+      "The Guardian linked it to coverage of a separatist attack."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Congo Ebola outbreak death toll passes 7,000",
+     "bullets": [
+      "Congo's government data showed the toll passed 7,000 on Saturday.",
+      "Al Jazeera reported a fatality ratio above 50 percent.",
+      "Fighting in the east is hampering the response, the WHO said."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/26/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Landslides kill 17 in Ecuador and over 70 in Peru",
+     "bullets": [
+      "Heavy rain triggered the floods and landslides.",
+      "Peru's mudslide toll reached 73, with scores still missing.",
+      "France 24 linked the Ecuador slides to El Nino."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "UK has one of its warmest Christmas Days on record",
+     "bullets": [
+      "Heavy rain and strong winds are forecast for Boxing Day.",
+      "The BBC said the weather may disrupt Boxing Day plans."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
