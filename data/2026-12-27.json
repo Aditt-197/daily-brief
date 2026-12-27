@@ -1,0 +1,652 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:10:00-05:00",
+ "sources_consulted": 38,
+ "top": [
+  {
+   "text": "Israel killed Hezbollah's top military commander in a strike near Beirut.",
+   "section": "world"
+  },
+  {
+   "text": "Pro-Netanyahu protesters clashed with police in Tel Aviv.",
+   "section": "world"
+  },
+  {
+   "text": "Serbia voted for a new president after a deadly arms factory blast.",
+   "section": "world"
+  },
+  {
+   "text": "US pressure on Cuba grew, and lawmakers warned against attacking without Congress.",
+   "section": "politics"
+  },
+  {
+   "text": "Russian missiles hit Kyiv right after the Christmas ceasefire ended.",
+   "section": "world"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "Serbia holds its presidential election",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    }
+   ]
+  },
+  {
+   "when": "Today",
+   "what": "Canadian astronaut Joshua Kutryk's fourth spacewalk",
+   "sources": [
+    {
+     "name": "Globe and Mail",
+     "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-conducts-fourth-spacewalk/"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Coinbase says hackers stole a small amount of corporate cash",
+     "bullets": [
+      "Coinbase said hackers exploited a deposit-processing bug on Christmas Day.",
+      "The exchange said customer funds were safe.",
+      "An unverified post on X claimed about $80 million was taken."
+     ],
+     "why": "",
+     "disputed": "The amount is unconfirmed. Coinbase said \"small\"; an unverified X post claimed about $80 million.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/27/business/coinbase-says-hackers-exploited-platform-bug-to-steal-small-amount-of-corporate-cash/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 0,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Rogers reports a cybersecurity incident",
+     "bullets": [
+      "A third party reached an internal system used by customer-service staff.",
+      "It serves customers in Ontario, New Brunswick and Newfoundland and Labrador.",
+      "Rogers said customer data may have been accessed."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/what-to-know-after-rogers-reports-recent-cybersecurity-incident/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/27/what-to-know-after-rogers-reports-recent-cybersecurity-incident/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Canadians claimed $460 million in EV rebates through November",
+     "bullets": [
+      "Ottawa issued rebates for 105,451 electric vehicles as of the end of November.",
+      "The federal subsidy program was reinstated this year.",
+      "EV sales are still behind, the reports said."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Boxing Day shoppers hunt for deals across Canada",
+     "bullets": [
+      "Retailers and small businesses in the Toronto area tried to draw crowds.",
+      "Some shoppers said Boxing Day has lost some of its appeal."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/26/is-canadas-boxing-day-losing-momentum-and-consumers/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/27/is-boxing-day-still-a-big-deal-for-shoppers/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "US raises pressure on Cuba as military action is discussed",
+     "bullets": [
+      "A US Navy warship was seen off Cuba on Christmas Eve.",
+      "UN Ambassador Mike Waltz said Cuba's government is \"shaky\".",
+      "Cuba's president vowed \"no surrender\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US lawmakers warn Trump against attacking Cuba without Congress",
+     "bullets": [
+      "Lawmakers said war without congressional approval would be unconstitutional.",
+      "Rep. Robert Garcia, D-Calif., said Cuba poses no immediate threat."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Carney's foreign travel became a political issue in 2026",
+     "bullets": [
+      "Prime Minister Mark Carney's trips abroad produced several partnerships with other nations.",
+      "They also drew jokes and criticism at home."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/how-prime-minister-carney-s-frequent-foreign-travel-became-a-political-issue-in-2026/article_22c50aec-37ef-5d52-a0c5-5dd0e2981fe4.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/27/how-prime-minister-carneys-frequent-foreign-travel-became-a-political-issue-in-2026/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ottawa's bet on AI firm Cohere draws questions",
+     "bullets": [
+      "Carney said Cohere gives Canada a \"seat at the table\" on AI rules.",
+      "Some people say the investment raises red flags, the report said."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Nelson Skalbania, who signed Wayne Gretzky, dies at 88",
+     "bullets": [
+      "The Vancouver businessman signed Gretzky to his first pro hockey contract.",
+      "He also brought the Flames to Calgary."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12207355/gretzky-nelson-skalbania-dies-88/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/26/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Israel kills Hezbollah's top military commander near Beirut",
+     "bullets": [
+      "The Israeli military said it killed Bilal Abu Issa in a strike south of Beirut.",
+      "Hezbollah confirmed his death early Sunday.",
+      "It was the first such strike under Prime Minister Gadi Eisenkot."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Pro-Netanyahu protest turns violent in Tel Aviv",
+     "bullets": [
+      "Police said they faced \"severe violence\" at a large protest against the new government.",
+      "Former Prime Minister Benjamin Netanyahu said rallies would continue.",
+      "Eisenkot called an emergency meeting on violence and incitement."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/26/israels-new-leader-warns-against-incitement-as-latest-anti-government-protest-begins/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Serbia votes for a new president",
+     "bullets": [
+      "Student-movement figure Radomir Saicic is seen as the frontrunner.",
+      "The vote follows a deadly explosion at an arms factory.",
+      "More than six million people were expected to vote."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Russian missiles hit Kyiv after Christmas ceasefire ends",
+     "bullets": [
+      "One person was killed and 13 wounded in Kyiv.",
+      "The strike came about an hour after the 48-hour truce expired.",
+      "Ukrainian President Volodymyr Zelenskyy warned of \"massive\" strikes before New Year."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Bangladesh says ex-leader Hasina faces arrest if she returns",
+     "bullets": [
+      "Chief prosecutor said Sheikh Hasina would be arrested immediately.",
+      "Her Awami League party said she will try to return Monday.",
+      "She has lived in exile in India since 2024."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Canadian astronaut Joshua Kutryk does fourth spacewalk",
+     "bullets": [
+      "Kutryk and NASA astronaut Anil Menon worked on the station's cooling system.",
+      "He set a Canadian record for spacewalk time three days earlier."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/27/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-conducts-fourth-spacewalk/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Post-Christmas storm disrupts US holiday travel",
+     "bullets": [
+      "Flight delays and cancellations continued into Saturday.",
+      "The Northeast was hardest hit on Christmas.",
+      "A nor'easter was forecast as millions head home."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "El Niño heatwave kills 13 in Bolivia",
+     "bullets": [
+      "President Rodrigo Paz said the deaths came over three days.",
+      "Temperatures reached 40C in southern Bolivia.",
+      "El Niño is forecast to persist well into 2027."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
