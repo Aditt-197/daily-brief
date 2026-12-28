@@ -1,116 +1,182 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T09:10:00-05:00",
- "sources_consulted": 38,
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T09:30:00-05:00",
+ "sources_consulted": 37,
  "top": [
   {
-   "text": "Israel killed Hezbollah's top military commander in a strike near Beirut.",
+   "text": "U.S. strikes a Cuban port facility; Cuba calls it unjustified.",
    "section": "world"
   },
   {
-   "text": "Pro-Netanyahu protesters clashed with police in Tel Aviv.",
+   "text": "Trump won't sign the AI chip export bill but lets it become law.",
+   "section": "tech"
+  },
+  {
+   "text": "Singapore charges Megaspeed over alleged illegal Nvidia server transfers.",
+   "section": "tech"
+  },
+  {
+   "text": "Student-backed professor Radomir Saicic wins Serbia's presidential election.",
    "section": "world"
   },
   {
-   "text": "Serbia voted for a new president after a deadly arms factory blast.",
-   "section": "world"
-  },
-  {
-   "text": "US pressure on Cuba grew, and lawmakers warned against attacking without Congress.",
-   "section": "politics"
-  },
-  {
-   "text": "Russian missiles hit Kyiv right after the Christmas ceasefire ended.",
+   "text": "Ex-Bangladesh leader Hasina is turned back at the border.",
    "section": "world"
   }
  ],
- "calendar": [
-  {
-   "when": "Today",
-   "what": "Serbia holds its presidential election",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
-    }
-   ]
-  },
-  {
-   "when": "Today",
-   "what": "Canadian astronaut Joshua Kutryk's fourth spacewalk",
-   "sources": [
-    {
-     "name": "Globe and Mail",
-     "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-conducts-fourth-spacewalk/"
-    }
-   ]
-  }
- ],
+ "calendar": [],
  "sections": [
   {
    "id": "tech",
    "title": "Tech",
    "items": [
     {
-     "headline": "Coinbase says hackers stole a small amount of corporate cash",
+     "headline": "Trump won't sign AI chip export bill",
      "bullets": [
-      "Coinbase said hackers exploited a deposit-processing bug on Christmas Day.",
-      "The exchange said customer funds were safe.",
-      "An unverified post on X claimed about $80 million was taken."
+      "President Trump said Sunday he will not sign the bill.",
+      "It tightens limits on advanced chip sales to China.",
+      "Reports say it becomes law Jan. 1 without his signature."
      ],
-     "why": "",
-     "disputed": "The amount is unconfirmed. Coinbase said \"small\"; an unverified X post claimed about $80 million.",
-     "outlet_count": 2,
+     "why": "The bill passed Congress with a large bipartisan majority.",
+     "disputed": "",
+     "outlet_count": 12,
      "sources": [
       {
-       "name": "Fox Business",
-       "url": "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says"
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
       },
       {
-       "name": "New York Post",
-       "url": "https://nypost.com/2026/12/27/business/coinbase-says-hackers-exploited-platform-bug-to-steal-small-amount-of-corporate-cash/"
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-trump-chips-export-bill-china/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 0,
-      "right": 2,
+      "left": 2,
+      "center": 8,
+      "right": 1,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "bullets": [
+      "Singapore charged Megaspeed International with two counts on Monday.",
+      "Prosecutors say it helped illegally move 576 Nvidia servers worth over $161 million.",
+      "The case is tied to a U.S. investigation of chip smuggling to China."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 12,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 1,
       "unrated": 0
      }
     },
     {
-     "headline": "Rogers reports a cybersecurity incident",
+     "headline": "Vodafone says a cyberattack exposed customer data",
      "bullets": [
-      "A third party reached an internal system used by customer-service staff.",
-      "It serves customers in Ontario, New Brunswick and Newfoundland and Labrador.",
-      "Rogers said customer data may have been accessed."
+      "Vodafone said the attack happened Dec. 22.",
+      "It said \"limited information about some customers\" was accessed.",
+      "The Guardian reports fewer than 25,000 customers were affected."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 4,
+     "outlet_count": 3,
      "sources": [
       {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+      },
+      {
        "name": "Globe and Mail",
-       "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/canada/article/what-to-know-after-rogers-reports-recent-cybersecurity-incident/"
-      },
-      {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/27/what-to-know-after-rogers-reports-recent-cybersecurity-incident/"
+       "url": "https://www.theglobeandmail.com/business/article-vodafone-cyberattack-uk-mobile-phone/"
       }
      ],
      "coverage": {
-      "left": 0,
-      "center": 4,
+      "left": 1,
+      "center": 1,
       "right": 0,
-      "unrated": 0
+      "unrated": 1
      }
     }
    ]
@@ -120,53 +186,58 @@
    "title": "Finance & Markets",
    "items": [
     {
-     "headline": "Canadians claimed $460 million in EV rebates through November",
+     "headline": "Markets move after U.S. strike on Cuba",
      "bullets": [
-      "Ottawa issued rebates for 105,451 electric vehicles as of the end of November.",
-      "The federal subsidy program was reinstated this year.",
-      "EV sales are still behind, the reports said."
+      "Oil rose briefly, then steadied, after Trump announced the strike.",
+      "The U.S. dollar strengthened and Treasury yields fell.",
+      "World shares were mixed and U.S. futures slipped."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 3,
+     "outlet_count": 4,
      "sources": [
       {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/"
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844"
       },
       {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/canada/article/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/"
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/"
       },
       {
        "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/"
+       "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818"
       }
      ],
      "coverage": {
       "left": 0,
-      "center": 3,
+      "center": 4,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Boxing Day shoppers hunt for deals across Canada",
+     "headline": "Paris department store BHV closes",
      "bullets": [
-      "Retailers and small businesses in the Toronto area tried to draw crowds.",
-      "Some shoppers said Boxing Day has lost some of its appeal."
+      "The BHV store in central Paris shut for good.",
+      "It opened in 1856, 170 years ago.",
+      "BBC links the closure to years of difficulty and failed takeover bids."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/26/is-canadas-boxing-day-losing-momentum-and-consumers/"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro"
       },
       {
-       "name": "BNN Bloomberg",
-       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/27/is-boxing-day-still-a-big-deal-for-shoppers/"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good"
       }
      ],
      "coverage": {
@@ -183,71 +254,94 @@
    "title": "US Politics",
    "items": [
     {
-     "headline": "US raises pressure on Cuba as military action is discussed",
+     "headline": "Lawmakers split over Trump's Cuba strike",
      "bullets": [
-      "A US Navy warship was seen off Cuba on Christmas Eve.",
-      "UN Ambassador Mike Waltz said Cuba's government is \"shaky\".",
-      "Cuba's president vowed \"no surrender\"."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
-      },
-      {
-       "name": "DW",
-       "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says"
-      }
-     ],
-     "coverage": {
-      "left": 0,
-      "center": 3,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "US lawmakers warn Trump against attacking Cuba without Congress",
-     "bullets": [
-      "Lawmakers said war without congressional approval would be unconstitutional.",
-      "Rep. Robert Garcia, D-Calif., said Cuba poses no immediate threat."
+      "Some lawmakers warned Trump against attacking Cuba before the strike.",
+      "After it, Axios reports Republicans both cheered and criticized it.",
+      "Trump said the strike did not involve ground troops."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 4,
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
       },
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
       },
       {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/"
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
       }
      ],
      "coverage": {
       "left": 2,
-      "center": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump plans ban on money transfers to Somalia",
+     "bullets": [
+      "Trump said Sunday an executive order will ban the payments.",
+      "He said the money funds criminals and terrorists.",
+      "The plan targets transfers sent from the U.S. to Somalia."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
       "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Vance and Bessent sent Iran a letter seeking talks",
+     "bullets": [
+      "Vice President JD Vance and Treasury Secretary Scott Bessent signed it.",
+      "The early-December letter proposed direct talks to avoid escalation, U.S. officials said."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
       "unrated": 0
      }
     }
@@ -258,44 +352,19 @@
    "title": "Canada",
    "items": [
     {
-     "headline": "Carney's foreign travel became a political issue in 2026",
+     "headline": "Ottawa's $1.6 billion Cohere bet draws questions",
      "bullets": [
-      "Prime Minister Mark Carney's trips abroad produced several partnerships with other nations.",
-      "They also drew jokes and criticism at home."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "name": "Toronto Star",
-       "url": "https://www.thestar.com/politics/how-prime-minister-carney-s-frequent-foreign-travel-became-a-political-issue-in-2026/article_22c50aec-37ef-5d52-a0c5-5dd0e2981fe4.html"
-      },
-      {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/27/how-prime-minister-carneys-frequent-foreign-travel-became-a-political-issue-in-2026/"
-      }
-     ],
-     "coverage": {
-      "left": 1,
-      "center": 1,
-      "right": 0,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Ottawa's bet on AI firm Cohere draws questions",
-     "bullets": [
-      "Carney said Cohere gives Canada a \"seat at the table\" on AI rules.",
-      "Some people say the investment raises red flags, the report said."
+      "The government is investing up to $1.6 billion in AI firm Cohere.",
+      "Prime Minister Mark Carney said it gives Canada a \"seat at the table\" on AI rules.",
+      "CTV News reports some questions about the deal remain unanswered."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/"
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12207628/canada-cohere-investment-concerns/"
       },
       {
        "name": "CTV News",
@@ -314,22 +383,101 @@
      }
     },
     {
-     "headline": "Nelson Skalbania, who signed Wayne Gretzky, dies at 88",
+     "headline": "Poll: most Canadians oppose Stellantis deal",
      "bullets": [
-      "The Vancouver businessman signed Gretzky to his first pro hockey contract.",
-      "He also brought the Flames to Calgary."
+      "Three in five Canadians oppose the deal, a Nanos poll found.",
+      "It gives Stellantis up to $477 million.",
+      "The federal government, Ontario and Unifor are parties to it."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12207355/gretzky-nelson-skalbania-dies-88/"
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/"
       },
       {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/28/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Bob Rae urges tougher Canadian stance on Cuba strike",
+     "bullets": [
+      "Rae is Canada's former UN ambassador.",
+      "He urged Ottawa to take a stronger stance against U.S. intervention in Cuba."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
        "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/26/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88/"
+       "url": "https://toronto.citynews.ca/2026/12/27/bob-rae-urges-ottawa-to-take-stronger-stance-against-u-s-intervention-in-cuba/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/bob-rae-urges-ottawa-to-take-stronger-stance-against-us-intervention-in-cuba/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "NDP leader Avi Lewis calls 2026 first step in recovery",
+     "bullets": [
+      "Lewis made the comments in a year-end interview.",
+      "He said 2026 started the NDP's road to recovery."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/28/avi-lewis-says-2026-was-the-first-step-on-the-ndps-road-to-recovery/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/avi-lewis-says-2026-was-the-first-step-on-the-ndps-road-to-recovery/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Mississauga mall closes early after teen disturbances",
+     "bullets": [
+      "Square One closed early on Boxing Day.",
+      "Reports say more than 200 young people were involved."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/27/boxing-day-brawl-involving-200-teens-shuts-down-square-one-mall/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/"
       }
      ],
      "coverage": {
@@ -346,47 +494,47 @@
    "title": "World",
    "items": [
     {
-     "headline": "Israel kills Hezbollah's top military commander near Beirut",
+     "headline": "U.S. strikes Havana port facility in Cuba",
      "bullets": [
-      "The Israeli military said it killed Bilal Abu Issa in a strike south of Beirut.",
-      "Hezbollah confirmed his death early Sunday.",
-      "It was the first such strike under Prime Minister Gadi Eisenkot."
+      "Trump said the strike targeted Cuba's drone and missile program.",
+      "Cuba's president called it \"completely unjustified\" and said forces are combat-ready.",
+      "China and Russia condemned the strike."
      ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 8,
+     "why": "BBC reports the UK is concerned about the strike.",
+     "disputed": "Cuba says it posed no threat. Trump says it held weapons stockpiles.",
+     "outlet_count": 19,
      "sources": [
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/28/u-s-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months/"
       },
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524"
+       "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103"
       },
       {
        "name": "France 24",
-       "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike"
+       "url": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana"
       },
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/28/us-news/trump-says-cuba-badly-wants-to-talk-following-us-military-strikes-on-havana/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
       }
      ],
      "coverage": {
@@ -397,160 +545,135 @@
      }
     },
     {
-     "headline": "Pro-Netanyahu protest turns violent in Tel Aviv",
+     "headline": "Student-backed professor wins Serbia's presidency",
      "bullets": [
-      "Police said they faced \"severe violence\" at a large protest against the new government.",
-      "Former Prime Minister Benjamin Netanyahu said rallies would continue.",
-      "Eisenkot called an emergency meeting on violence and incitement."
+      "Radomir Saicic, a chemistry professor, won the vote.",
+      "Preliminary data showed about 84% for him.",
+      "The main opposition boycotted the race."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 7,
+     "outlet_count": 5,
      "sources": [
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/26/israels-new-leader-warns-against-incitement-as-latest-anti-government-protest-begins/"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+       "name": "DW",
+       "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+       "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
       },
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
       },
       {
-       "name": "DW",
-       "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
       }
      ],
      "coverage": {
-      "left": 3,
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ex-Bangladesh PM Hasina turned back at border",
+     "bullets": [
+      "Sheikh Hasina said she was denied entry from India.",
+      "She faces a death sentence in Bangladesh.",
+      "She vowed to try again next month, BBC reports."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef"
+      }
+     ],
+     "coverage": {
+      "left": 1,
       "center": 4,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Serbia votes for a new president",
+     "headline": "Ukraine hits Russia with only domestic missiles",
      "bullets": [
-      "Student-movement figure Radomir Saicic is seen as the frontrunner.",
-      "The vote follows a deadly explosion at an arms factory.",
-      "More than six million people were expected to vote."
+      "Zelensky said Sunday's strike used only Ukrainian ballistic and cruise missiles.",
+      "He called it a first."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 5,
+     "outlet_count": 2,
      "sources": [
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-      },
-      {
        "name": "DW",
-       "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723"
+       "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714"
       },
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda"
-      },
-      {
-       "name": "New York Times",
-       "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
       }
      ],
      "coverage": {
-      "left": 2,
-      "center": 3,
+      "left": 0,
+      "center": 2,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "Russian missiles hit Kyiv after Christmas ceasefire ends",
+     "headline": "At least 21 die in Cameroon concert crush",
      "bullets": [
-      "One person was killed and 13 wounded in Kyiv.",
-      "The strike came about an hour after the 48-hour truce expired.",
-      "Ukrainian President Volodymyr Zelenskyy warned of \"massive\" strikes before New Year."
+      "The crush happened at a stadium in Yaoundé before a Tiakola concert.",
+      "At least 31 others were injured.",
+      "Organisers were detained."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 5,
+     "outlet_count": 3,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
-      },
-      {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
-      },
-      {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+       "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
       },
       {
        "name": "DW",
-       "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150"
+       "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
       }
      ],
      "coverage": {
       "left": 1,
-      "center": 3,
-      "right": 1,
-      "unrated": 0
-     }
-    },
-    {
-     "headline": "Bangladesh says ex-leader Hasina faces arrest if she returns",
-     "bullets": [
-      "Chief prosecutor said Sheikh Hasina would be arrested immediately.",
-      "Her Awami League party said she will try to return Monday.",
-      "She has lived in exile in India since 2024."
-     ],
-     "why": "",
-     "disputed": "",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
-      }
-     ],
-     "coverage": {
-      "left": 2,
       "center": 2,
       "right": 0,
       "unrated": 0
@@ -563,26 +686,27 @@
    "title": "Science & Health",
    "items": [
     {
-     "headline": "Canadian astronaut Joshua Kutryk does fourth spacewalk",
+     "headline": "Astronauts finish ISS spacewalk to fix cooling pump",
      "bullets": [
-      "Kutryk and NASA astronaut Anil Menon worked on the station's cooling system.",
-      "He set a Canadian record for spacewalk time three days earlier."
+      "Canada's Joshua Kutryk and NASA's Anil Menon worked about six hours.",
+      "They repaired a faulty pump in the station's cooling system.",
+      "It was Kutryk's fourth spacewalk."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 3,
      "sources": [
       {
-       "name": "CityNews",
-       "url": "https://toronto.citynews.ca/2026/12/27/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/"
-      },
-      {
        "name": "Globe and Mail",
        "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-conducts-fourth-spacewalk/"
       },
       {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo"
+      },
+      {
        "name": "CTV News",
-       "url": "https://www.ctvnews.ca/canada/article/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/"
+       "url": "https://www.ctvnews.ca/canada/article/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk/"
       }
      ],
      "coverage": {
@@ -593,50 +717,53 @@
      }
     },
     {
-     "headline": "Post-Christmas storm disrupts US holiday travel",
+     "headline": "Powerful nor'easter heads for the U.S. Northeast",
      "bullets": [
-      "Flight delays and cancellations continued into Saturday.",
-      "The Northeast was hardest hit on Christmas.",
-      "A nor'easter was forecast as millions head home."
+      "Flood watches cover New York, Philadelphia and Washington.",
+      "Mountain areas of New York, Vermont and New Hampshire could get a foot of snow.",
+      "Power outages are possible."
      ],
      "why": "",
      "disputed": "",
-     "outlet_count": 2,
+     "outlet_count": 3,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season"
       },
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
       }
      ],
      "coverage": {
-      "left": 1,
+      "left": 2,
       "center": 1,
       "right": 0,
       "unrated": 0
      }
     },
     {
-     "headline": "El Niño heatwave kills 13 in Bolivia",
+     "headline": "Srinagar sees heaviest snowfall in about a decade",
      "bullets": [
-      "President Rodrigo Paz said the deaths came over three days.",
-      "Temperatures reached 40C in southern Bolivia.",
-      "El Niño is forecast to persist well into 2027."
+      "Heavy snow hit Indian-administered Kashmir.",
+      "DW says it is the heaviest in decades. BBC says in a decade."
      ],
      "why": "",
      "disputed": "",
      "outlet_count": 2,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+       "name": "DW",
+       "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816"
       },
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko"
       }
      ],
      "coverage": {
