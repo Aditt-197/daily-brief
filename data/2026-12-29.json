@@ -1,0 +1,735 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T09:20:00-05:00",
+ "sources_consulted": 38,
+ "top": [
+  {
+   "text": "U.S. struck Havana's port; UN Security Council meets on Cuba today.",
+   "section": "politics"
+  },
+  {
+   "text": "UK and other leaders criticize U.S. Cuba strikes as protests spread.",
+   "section": "world"
+  },
+  {
+   "text": "Iran rejected a U.S. offer of direct talks.",
+   "section": "politics"
+  },
+  {
+   "text": "Bangladesh's ousted leader Hasina was denied entry from India.",
+   "section": "world"
+  },
+  {
+   "text": "Singapore charged Megaspeed over alleged Nvidia chip transfers.",
+   "section": "tech"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "UN Security Council emergency meeting on U.S. strikes on Cuba",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "bullets": [
+      "Singapore charged Megaspeed International on Monday with two counts tied to handling criminal proceeds.",
+      "Prosecutors allege about $162 million in servers with Nvidia chips were moved illegally.",
+      "The U.S. is also investigating the company."
+     ],
+     "why": "Washington wants Singapore to show advanced U.S. chips are not reaching China.",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/28/business/firm-once-run-by-nvidia-ceo-jensen-huangs-lover-alice-huang-faces-charges/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 1,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Anthropic removes Claude feature users called hidden tracking",
+     "bullets": [
+      "Anthropic took out a Claude feature that scanned users' devices without telling them, The Verge reported.",
+      "Axios reported some Claude users are canceling over the tool."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Stocks and airline shares slip after Cuba strike",
+     "bullets": [
+      "U.S. stock futures and cruise and airline shares fell early Monday after the Cuba strike.",
+      "Oil rose briefly, then settled lower in thin holiday trading."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "U.S. goods trade deficit hits a record in November",
+     "bullets": [
+      "The gap in goods trade widened 8.7% in November.",
+      "Imports tied to artificial intelligence investment drove the increase."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-goods-trade-deficit-november-206-ai-related-imports/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Airlines cancel and reroute flights after Cuba strike",
+     "bullets": [
+      "The FAA barred U.S. aircraft from Cuban airspace.",
+      "Canadian airlines are rerouting some Caribbean and Latin American flights."
+     ],
+     "why": "Longer routes and cancellations can affect travelers heading to the Caribbean.",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/economy/faa-bans-us-aircraft-from-cuban-airspace-airlines-cancel-flights"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/28/canadian-airlines-reroute-caribbean-latin-american-flights-to-avoid-cuban-airspace/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/airlines/airlines-cancel-reroute-flights-following-strike-on-cuba-667afdfb"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "New Polymarket accounts bet on Cuba strike early",
+     "bullets": [
+      "Dozens of new accounts bet on a strike hours before it came.",
+      "Many placed their first and only bets within an hour of opening accounts."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-polymarket-cuba-us-strikes-trump-december-28/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "U.S. strikes on Cuba draw UN Security Council meeting",
+     "bullets": [
+      "The U.S. struck Havana's port early Monday, and President Trump said it hit Cuba's drone and missile program.",
+      "Cuba's ambassador denied building drone weapons to attack the U.S.",
+      "The UN Security Council holds an emergency meeting today."
+     ],
+     "why": "",
+     "disputed": "The WSJ reported officials saw no clear intelligence Cuba planned or could carry out an attack.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Democrats plan vote to limit Trump's Cuba military powers",
+     "bullets": [
+      "Democrats said they will bring a motion to limit the president's use of force.",
+      "Defense Secretary Pete Hegseth said the strikes hit Cuban attack drones.",
+      "Legal experts disagree over the president's war powers."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump rationale for Cuba strike faces scrutiny",
+     "bullets": [
+      "The administration said Cuba's drone program threatened U.S. security.",
+      "Current and former officials told the WSJ there was no clear intelligence of a planned attack.",
+      "The Financial Times reported experts see the drones' abilities as limited."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Iran rejects U.S. offer of direct talks",
+     "bullets": [
+      "Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a letter seeking direct talks.",
+      "Iran turned down the offer, the Wall Street Journal reported.",
+      "Oil prices rose after the rejection."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump asks Supreme Court to allow homelessness policy changes",
+     "bullets": [
+      "The administration wants to shift aid from housing subsidies toward treatment.",
+      "A federal judge in Rhode Island blocked the change.",
+      "Advocates say the shift would put people on the street."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Carney says Canada is 'deeply concerned' by U.S. Cuba strikes",
+     "bullets": [
+      "Prime Minister Mark Carney called for restraint and de-escalation.",
+      "He urged Washington to respect Cuba's territorial independence."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canada-us-strikes-cuba-mark-carney-december-28/"
+      },
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/28/carney-says-canada-deeply-concerned-by-u-s-airstrikes-on-cuba-urges-washington-to-respect-cubas-territorial-independence/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/pm-carney-speaks-out-on-us-strikes-on-cuba/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian found dead in Mexico, three others detained",
+     "bullets": [
+      "Global Affairs Canada confirmed one Canadian died and three others were arrested.",
+      "The department did not say whether the death and arrests are connected."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/28/canadian-tourist-found-dead-and-three-canadians-arrested-in-mexico-global-affairs/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-dead-three-detained-mexico-global-affairs/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/canadian-tourist-found-dead-and-three-canadians-arrested-in-mexico-global-affairs/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian Blood Services asks for walk-in donors after cyberattack",
+     "bullets": [
+      "A cybersecurity incident took the online booking system offline.",
+      "The agency asked eligible donors to walk in and donate."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/28/canadian-blood-services-makes-urgent-appeal-for-donors-amid-cybersecurity-incident/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Poll: most Canadians oppose $477M Stellantis deal",
+     "bullets": [
+      "A Nanos poll found three in five Canadians oppose the deal.",
+      "The deal involves Stellantis, Ottawa, Ontario and Unifor."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/28/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Some permanent residency applicants remain in limbo",
+     "bullets": [
+      "Ottawa aims to clear much of its residency backlog in 2027 through one-time measures.",
+      "Some applicants are still waiting."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/29/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Leaders and protesters criticize U.S. strikes on Cuba",
+     "bullets": [
+      "UK Prime Minister Andy Burnham said Britain cannot support the strikes.",
+      "He said the UK has seen no evidence that justified military action.",
+      "Thousands protested outside U.S. embassies worldwide."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ousted Bangladesh leader Hasina denied entry from India",
+     "bullets": [
+      "Sheikh Hasina tried to return to Bangladesh and was turned back.",
+      "She faces a death sentence there.",
+      "Bangladesh said it has 'grave concerns' about alleged Indian involvement."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Putin apologizes to Finland for missile entering its airspace",
+     "bullets": [
+      "A Russian cruise missile entered Finnish airspace last week.",
+      "Putin told Finnish President Alexander Stubb a technical malfunction caused it."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Russia and Ukraine plan to swap 700 prisoners each",
+     "bullets": [
+      "Ukrainian lawmaker Davyd Arakhamia said the swap will happen this week.",
+      "A New Year ceasefire is set for Dec. 31 to Jan. 2."
+     ],
+     "why": "",
+     "disputed": "France 24 attributes the swap figure to a Moscow lawmaker, Fox to Arakhamia.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Gaza health ministry says death toll has reached 75,000",
+     "bullets": [
+      "The ministry reported the figure Monday.",
+      "A U.S.-brokered ceasefire took effect more than a year ago.",
+      "Israel says it targets Hamas and other militants."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Storm kills at least three on U.S. East Coast",
+     "bullets": [
+      "Falling trees caused the deaths.",
+      "Nearly 700,000 homes and businesses lost power.",
+      "More than 1,750 flights were canceled."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
