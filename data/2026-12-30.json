@@ -1,0 +1,947 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T09:20:00-05:00",
+ "sources_consulted": 38,
+ "top": [
+  {
+   "text": "U.S. strikes on Cuba draw condemnation at the UN and calls for dialogue.",
+   "section": "politics"
+  },
+  {
+   "text": "Russia fires 50-plus missiles and 350 drones at Ukraine before a New Year truce.",
+   "section": "world"
+  },
+  {
+   "text": "Google says a hacker stole code for two Gemini AI models.",
+   "section": "tech"
+  },
+  {
+   "text": "Top AI chiefs, including Altman and Musk, will testify to Congress Feb. 9.",
+   "section": "tech"
+  },
+  {
+   "text": "A judge finds paid early access to Trump's posts likely unconstitutional.",
+   "section": "politics"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "Federal Reserve releases minutes of its December meeting",
+   "sources": [
+    {
+     "name": "Wall Street Journal",
+     "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c"
+    },
+    {
+     "name": "Globe and Mail",
+     "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Google says hacker stole code for two Gemini models",
+     "bullets": [
+      "Google said a hacker copied code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "The intrusion happened on Christmas Eve and Christmas Day, Google said.",
+      "Google said it is working with the FBI."
+     ],
+     "why": "The New York Times called it the first such confirmed theft from a major AI developer.",
+     "disputed": "",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-google-data-breach-two-gemini-ai-models/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/29/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Top AI executives to testify to Congress on Feb. 9",
+     "bullets": [
+      "Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai are due to testify.",
+      "They will appear before the House Energy and Commerce Committee.",
+      "It is the first major hearing of the new Democratic-led House."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-ai-executives-called-to-testify-before-congress-in-february/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/leaders-of-top-ai-companies-are-set-to-testify-before-us-congress-in-february-as-security-fears-grow/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Anthropic turns off test after researchers find data collection",
+     "bullets": [
+      "Researchers found a fraud-prevention tool called Umber Finch was collecting data from some Claude accounts.",
+      "Anthropic turned the test off, the Guardian reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Meta AI chief apologizes for remarks at private event",
+     "bullets": [
+      "Alexandr Wang, Meta's chief AI officer, called humans offensive names in a recorded talk.",
+      "He told start-up founders AI would replace them.",
+      "Wang apologized, the New York Post reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/29/business/meta-ai-chief-calls-humans-retards-says-tech-renders-them-obsolete-in-45-minute-rant-report/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Nvidia faces more rivals a month after CEO's return",
+     "bullets": [
+      "Jensen Huang left and returned as Nvidia CEO about a month ago.",
+      "Some chip customers now discuss Google and AMD as alternatives, a source told Bloomberg.",
+      "The New York Times reported on a Singapore firm that moved Nvidia chips to China."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Kering shares fall after CEO's leaked customer remarks",
+     "bullets": [
+      "Kering CEO Luca de Meo said top customers were milked like cows, in a leaked video.",
+      "Gucci's owner saw its shares fall.",
+      "Kering said the comments do not reflect the spirit of the discussion."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/29/business/kering-ceo-likens-top-customers-to-cows-for-milking-report/"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/30/gucci-faces-backlash-after-executives-say-customers-were-ripped-off-and-milked-like-cows/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-kering-ceo-gucci-boss-milked-like-cows-ripped-off-leaked-video/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/2026/12/30/gucci-faces-backlash-after-executives-say-customers-were-ripped-off-and-milked-like-cows/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US stocks slip as Treasury yields rise",
+     "bullets": [
+      "U.S. stocks fell Tuesday in light trading as Treasury yields rose.",
+      "Futures pointed higher Wednesday ahead of Federal Reserve meeting minutes."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Reckitt to pay up to $425 million in formula suits",
+     "bullets": [
+      "Reckitt will settle more than 15,000 U.S. claims against its Mead Johnson unit.",
+      "The suits said its premature-baby formulas raised risk of a serious intestinal disease."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/reckitt-benckiser-to-pay-up-to-425-million-to-settle-baby-formula-lawsuits-5aa06e3f"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/reckitt-to-pay-up-to-us425-million-to-settle-over-15000-us-baby-formula-claims/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "J&J advances $5.5 billion talc settlement",
+     "bullets": [
+      "The deal covers about 70,000 lawsuits alleging its talc powder caused ovarian cancer.",
+      "J&J is moving to start payouts, the New York Post reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/health/pharma/j-j-moves-forward-with-5-5-billion-settlement-over-talc-lawsuits-3e665662"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/29/business/johnson-johnson-to-start-paying-out-5-5-billion-settlement-over-talc-cancer-claims/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Cuba strikes raise questions over energy shipping routes",
+     "bullets": [
+      "Waters around Cuba carry a large share of U.S. energy shipments, the New York Times reported.",
+      "Insurance and freight costs could rise, according to analysts cited by the Times."
+     ],
+     "why": "",
+     "disputed": "The administration cited shipping lanes as a reason for the strikes. The Hill reports energy experts are skeptical.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "US strikes on Cuba draw global attention",
+     "bullets": [
+      "The U.S. struck Cuban military sites, including Havana's port, on Dec. 28.",
+      "President Trump said the strikes ended Cuba's offensive drone and missile program.",
+      "Cuban President Miguel Díaz-Canel said the drones never posed a threat."
+     ],
+     "why": "",
+     "disputed": "What was inside the damaged buildings remains unclear, the Washington Post reported. Cuba disputes the U.S. drone claims.",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "UN Security Council meets over US strikes on Cuba",
+     "bullets": [
+      "UN Secretary-General António Guterres called the strikes a violation of international law.",
+      "U.S. officials, including Mike Waltz, defended the strikes at the meeting."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Judge finds paid early access to Trump posts likely unconstitutional",
+     "bullets": [
+      "Judge J. Paul Oetken ruled in Manhattan.",
+      "A service charged $100,000 a month for early access to Trump's Truth Social posts.",
+      "He found it likely violates two press groups' First Amendment rights."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/30/us-news/new-york-judge-rules-charging-100k-a-month-for-early-access-to-trumps-truth-social-posts-is-likely-unconstitutional/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Oregon woman shot by police was unarmed, officials say",
+     "bullets": [
+      "Katherine Timmerman was fatally shot by police in Burns, Oregon.",
+      "Investigators said she was unarmed.",
+      "The officer wore a body camera, but footage has not been released."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Nikki Haley criticizes Trump over Cuba strikes",
+     "bullets": [
+      "Former UN Ambassador Nikki Haley called the strikes unnecessary.",
+      "She urged sanctions on Russia and pushback on China instead."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Carney says Canada 'deeply concerned' by US strikes on Cuba",
+     "bullets": [
+      "Prime Minister Mark Carney spoke out after the U.S. strikes on Monday.",
+      "Canada joined Brazil and Mexico in calling for de-escalation."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "iPolitics",
+       "url": "https://ipolitics.ca/2026/12/29/holiday-brief-carney-says-canada-deeply-concerned-by-u-s-strikes-on-cuba/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/pm-carney-speaks-out-on-us-strikes-on-cuba/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Nurse fatally stabbed at Ottawa mental health hospital",
+     "bullets": [
+      "A staff member was killed at the Royal Ottawa Mental Health Centre on Tuesday.",
+      "Police said one person is in custody.",
+      "Global News named the nurse as Neeraj Datta, 42."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/toronto/article-woman-fatally-stabbed-at-ottawa-mental-health-hospital/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/29/nurse-fatally-stabbed-at-ottawa-mental-health-hospital-one-person-in-custody/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12209854/ottawa-nurse-stabbing/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Storms leave thousands without power in Eastern Canada",
+     "bullets": [
+      "About 3,900 customers in New Brunswick and Nova Scotia were still without power Wednesday morning.",
+      "Quebec was also hit by severe weather."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-weather-forecast-snow-storm-winds-quebec-atlantic-canada-bc/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/30/crews-work-to-restore-power-as-outages-drag-on-in-parts-of-atlantic-canada/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian Blood Services hit by cyber incident",
+     "bullets": [
+      "The scheduling system went offline after the incident.",
+      "The agency says no personal health information was breached.",
+      "It is asking people to walk in to donate."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cyberattack-contained/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/29/canadian-blood-services-rocked-by-cybersecurity-incident/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ontario student killed in Mexico, three Canadians arrested",
+     "bullets": [
+      "Mexican authorities said a Canadian man died at a hotel in Quintana Roo.",
+      "His university identified him as an Ontario Tech student.",
+      "Three Canadians were arrested on suspicion of murder."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/29/ontario-university-student-killed-in-mexico-3-other-canadians-arrested-officials/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-killed-in-mexico-identified-as-ontario-tech-student/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Russia launches large strike on Ukraine before ceasefire",
+     "bullets": [
+      "Zelensky said Russia fired more than 50 missiles and about 350 drones.",
+      "At least nine regions reported major power cuts.",
+      "A two-day truce is due to start Dec. 31."
+     ],
+     "why": "A prisoner swap of about 700 each was also planned this week, Fox News reported.",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Turkey says Russian S-400 missile systems have left",
+     "bullets": [
+      "Turkey confirmed it removed the Russian-made S-400 air defense systems.",
+      "Ankara did not say where they went.",
+      "Turkey wants to buy U.S. F-35 jets."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Eight dead in Leverkusen building collapse",
+     "bullets": [
+      "Police said a resident may have deliberately caused an explosion.",
+      "A 56-year-old suspect is in critical condition.",
+      "A seven-year-old girl was among the dead."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Putin apologizes after Russian missile enters Finnish airspace",
+     "bullets": [
+      "Putin blamed a malfunction for a Kh-101 cruise missile entering Finland.",
+      "Finnish President Alexander Stubb said such an apology is quite rare."
+     ],
+     "why": "",
+     "disputed": "Fox News reports Finland shot the missile down and Stubb blames Moscow. The Guardian says the cause is unclear.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "UAE orders trial of flydubai co-pilot",
+     "bullets": [
+      "Prosecutors charged him with attempted murder and hijacking.",
+      "They said he made a video praising al-Qaeda.",
+      "The plane was bound for Israel with 170-plus people aboard, the BBC reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Astronauts finish ISS cooling repair in third spacewalk",
+     "bullets": [
+      "Anil Menon and Canada's Joshua Kutryk spent six and a half hours outside.",
+      "They replaced a faulty pump in the station's cooling system.",
+      "It was their third spacewalk in a week."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-spacewalk/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Storms hit both US coasts, at least six dead",
+     "bullets": [
+      "A nor'easter hit the East Coast, with deaths from fallen trees in Virginia and New York.",
+      "California is bracing for significant flooding."
+     ],
+     "why": "",
+     "disputed": "The Guardian reported three deaths on Tuesday. The BBC reported six dead on Wednesday.",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
