@@ -1,0 +1,1029 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T09:10:00-05:00",
+ "sources_consulted": 39,
+ "top": [
+  {
+   "text": "President Trump is weighing a new round of major strikes on Iran.",
+   "section": "politics"
+  },
+  {
+   "text": "Oil prices jumped more than 4% after reports of possible US strikes on Iran.",
+   "section": "finance"
+  },
+  {
+   "text": "At least 31 people died in a Kashmir avalanche; an Indian minister said 65.",
+   "section": "world"
+  },
+  {
+   "text": "Russia and Ukraine began a 48-hour New Year ceasefire and swapped prisoners.",
+   "section": "world"
+  },
+  {
+   "text": "Trump signed a bill banning Chinese car sales in the US until at least 2042.",
+   "section": "politics"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "National Capital Planning Commission special meeting on Trump's DC construction projects",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Snap settles teen safety lawsuit with 39 attorneys general",
+     "bullets": [
+      "Snap will pay up to $500 million to state and local attorneys general.",
+      "The company will add a 90-minute daily time limit for teens.",
+      "Nighttime limits and new controls over its feed are also part of the deal."
+     ],
+     "why": "Teen users of Snapchat in some US states will see new limits.",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/30/business/snapchat-owner-to-pay-states-up-to-500-million-add-safety-features/"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 2,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Hacker stole code for Google's Gemini 4 AI models",
+     "bullets": [
+      "Google said the theft happened on Christmas Eve and Christmas Day.",
+      "The hacker used stolen employee login details, NPR reported.",
+      "The Verge reported the FBI is investigating."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    },
+    {
+     "headline": "Judge refuses to block California youth social media law",
+     "bullets": [
+      "A federal judge rejected bids by Google, Meta and TikTok.",
+      "The law bans \"psychologically exploitative features\" for young users.",
+      "It takes effect on January 1."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Meta AI chief apologizes over leaked remarks",
+     "bullets": [
+      "Meta chief AI officer Alexandr Wang apologized for using a slur.",
+      "He also called humans \"stupid\" in the recording, the BBC reported.",
+      "Wang said his comments were taken out of context."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/world/article-meta-ai-chief-apologizes-for-using-slur-at-private-event/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "SpaceX staff reportedly used Anthropic's Claude to train Grok",
+     "bullets": [
+      "Media reports say SpaceX workers covertly used Claude models.",
+      "Anthropic cut off SpaceX's access after senior leaders complained.",
+      "Projects involving hundreds of workers were shut down, the Globe and Mail reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-spacex-employees-used-anthropic-claude-models-to-train-grok/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Oil jumps on reports of possible US strikes on Iran",
+     "bullets": [
+      "Brent crude rose more than 4%, Al Jazeera reported.",
+      "The Wall Street Journal reported a rise of more than 6%.",
+      "The Globe and Mail said a Houthi missile threat against Saudi Arabia added to fears."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/investing/article-global-oil-prices-brent-crude-trump-weighing-new-iran-strikes/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 6,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Copper surges after US adds 15% tariff on refined metal",
+     "bullets": [
+      "The tariff on refined copper imports starts January 1.",
+      "Chile supplies 46% of US refined copper imports.",
+      "Canada, Congo, Peru and Mexico follow, the Globe and Mail reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-trump-hits-refined-copper-imports-with-15-tariff-starting-jan-1/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Fed minutes show officials expect more rate increases",
+     "bullets": [
+      "Nearly all Fed officials saw further rate rises ahead, the Guardian reported.",
+      "Some supported a half-point increase at the December meeting.",
+      "The New York Times said progress on inflation had \"stalled\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Kering CEO apologizes for remarks about Gucci customers",
+     "bullets": [
+      "Luca de Meo said top spenders were \"milked like cows\" in a leaked video.",
+      "He apologized, and Kering said the comments did not reflect the meeting.",
+      "Kering shares slipped in early Paris trading."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-kering-ceo-gucci-boss-milked-like-cows-ripped-off-leaked-video/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/retail/the-man-trying-to-fix-gucci-says-its-biggest-customers-are-crazy-4e48b66d"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/2026/12/30/gucci-faces-backlash-after-executives-say-customers-were-ripped-off-and-milked-like-cows/"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/retail/gucci-parent-kering-slides-ceo-apologizes-cows-remark"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/30/business/kering-ceo-luca-de-meo-apologizes-for-guccis-biggest-spenders-comments/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 4,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Stellantis sells US battery plant stake to Samsung SDI",
+     "bullets": [
+      "The deal is worth US$812 million.",
+      "The plant is in Indiana.",
+      "Stellantis earlier sold its Canadian battery venture NextStar Energy."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-stellantis-to-sell-stake-in-us-battery-jv-to-samsung-sdi/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Trump weighs new round of major strikes on Iran",
+     "bullets": [
+      "He met his national security team Wednesday evening, two US officials told Axios.",
+      "He has not made a final decision, the New York Times reported.",
+      "Iran's foreign minister said Iran is \"locked and loaded\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/investing/article-global-oil-prices-brent-crude-trump-weighing-new-iran-strikes/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 6,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Cuba defiant after US strike on Havana shipyard",
+     "bullets": [
+      "President Miguel Díaz-Canel said Cuba will not \"kneel\" before the US.",
+      "The US Embassy told Americans to consider leaving Cuba.",
+      "Trump told Congress the strike was \"limited, measured, planned\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12210949/us-strikes-cuba-trump-congress/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 4,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump signs bill banning Chinese cars until at least 2042",
+     "bullets": [
+      "The bill had large bipartisan support, DW reported.",
+      "The Commerce Department can extend the ban.",
+      "China criticized the move, DW reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "New Mexico report faults officials over Epstein ranch abuse",
+     "bullets": [
+      "A state commission examined Jeffrey Epstein's Zorro Ranch.",
+      "It said officials failed to follow up on abuse and trafficking reports.",
+      "The BBC reported it alleges a UK woman was trafficked there."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Planning board to vote on Trump's DC projects",
+     "bullets": [
+      "A judge allowed the National Capital Planning Commission to meet.",
+      "The special meeting is on New Year's Eve.",
+      "Democrats take control of Congress days later, the Times reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "US tariffs on Canadian autos set to start January 1",
+     "bullets": [
+      "Trump's new tariff on Canadian cars and parts is 50%, The Hill reported.",
+      "Some in the auto industry hope for a delay, the Globe and Mail reported.",
+      "Furniture makers also face higher US tariffs."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/nobody-can-pay-that-bill-trumps-tariff-deadline-looms-over-canadas-auto-industry/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Anand urges US to avoid further military action on Cuba",
+     "bullets": [
+      "Foreign Affairs Minister Anita Anand spoke with the US secretary of state Wednesday.",
+      "She restated Canada's position on Cuba and the US airstrikes."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12210943/us-airstrikes-cuba-canada-reaction/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/canadas-top-diplomat-and-her-american-counterpart-discuss-us-airstrikes-on-cuba/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-us-airstrikes-on-cuba/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ford asks Carney to toughen home invasion laws",
+     "bullets": [
+      "Ontario Premier Doug Ford asked for Criminal Code changes Wednesday.",
+      "He also wants stronger self-defence rights for homeowners.",
+      "Toronto home invasions are up 45%, Global News reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12210061/ontario-home-invasion-laws-homeowner-self-defence-protections/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-home-invasions-toronto-doug-ford-december-30/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Liberal MP tables petition to end Ukraine aid",
+     "bullets": [
+      "MP Bardish Chagger tabled a constituent's petition.",
+      "It asks Canada to stop aid and audit spending.",
+      "Canada has provided $26 billion since 2022."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/liberal-mp-tables-constituents-petition-to-end-aid-to-ukraine-probe-corruption/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Avalanche buries Kashmir village",
+     "bullets": [
+      "An Indian minister said at least 65 people died in Gund Gul Sheikh.",
+      "Heavy snow has slowed rescue work.",
+      "Rescuers had recovered 28 bodies, the Guardian reported."
+     ],
+     "why": "",
+     "disputed": "Death tolls differ: an Indian minister said 65, the BBC reported 31 and the New York Times 34.",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+      }
+     ],
+     "coverage": {
+      "left": 4,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Russia and Ukraine start New Year ceasefire, swap prisoners",
+     "bullets": [
+      "The 48-hour truce began Thursday.",
+      "Each side freed 350 prisoners of war on Thursday.",
+      "About 1,400 people were swapped this week, DW reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/video-ukraine-and-russia-exchange-350-prisoners-each-in-third-stage-of-large/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 5,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Tour bus crash in eastern Turkey kills 23",
+     "bullets": [
+      "The bus was taking tourists to Georgia for New Year.",
+      "It slid on an icy road and fell about 50 metres.",
+      "Twenty-five people were injured."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Man arrested after 9-year-old Roma girl shot dead in Hungary",
+     "bullets": [
+      "Police arrested a 56-year-old man in southwestern Hungary.",
+      "He is suspected of posting racist threats online.",
+      "Prime Minister Péter Magyar commented on the attack."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/30/man-fatally-shoots-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Iran says it is \"locked and loaded\" against US strikes",
+     "bullets": [
+      "Foreign Minister Abbas Araghchi warned the US against renewed strikes.",
+      "He said Iran's forces are better prepared than at any time since February."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "Powerful storm hits California",
+     "bullets": [
+      "Heavy rain flooded streets in the San Francisco Bay Area.",
+      "The Rose Parade was postponed for the first time in its history.",
+      "More rain and mountain snow are forecast into the new year."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canadian astronaut Kutryk reflects on new year from space",
+     "bullets": [
+      "Joshua Kutryk is on the International Space Station.",
+      "He spoke about repairs and spacewalks.",
+      "His new challenge is shaving his beard in orbit."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-reflects-on-2027-from-space/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
