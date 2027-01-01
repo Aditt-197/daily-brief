@@ -1,0 +1,899 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T09:20:00-05:00",
+ "sources_consulted": 39,
+ "top": [
+  {
+   "text": "US raised tariffs on Canadian cars and auto parts to 35%.",
+   "section": "canada"
+  },
+  {
+   "text": "Trump said no strikes on Iran are imminent after oil jumped.",
+   "section": "politics"
+  },
+  {
+   "text": "Russia and Ukraine trade violation claims during a 48-hour New Year truce.",
+   "section": "world"
+  },
+  {
+   "text": "Trump signed a law banning Chinese car sales in the US.",
+   "section": "politics"
+  },
+  {
+   "text": "Israeli strikes killed at least 13 people in Gaza on New Year's Day.",
+   "section": "world"
+  }
+ ],
+ "calendar": [],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Hackers race to exploit iPhone security flaws, researchers say",
+     "bullets": [
+      "Researchers said hackers are building tools to exploit recently found iOS flaws.",
+      "The flaws could affect hundreds of millions of iPhones."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/world/article-hackers-ios-vulnerabilities-iphone-security/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/31/business/hackers-are-racing-to-weaponize-ios-vulnerabilities-in-hundreds-of-millions-of-iphones-report/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/31/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "China releases draft law to control AI risks",
+     "bullets": [
+      "China released a draft AI law on Friday.",
+      "The draft sets legal and financial penalties tied to AI use.",
+      "It calls for strict controls to curb \"extreme risks\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/01/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Virginia declares cyber emergency after attacks on agencies",
+     "bullets": [
+      "Gov. Abigail Spanberger activated the Virginia National Guard.",
+      "She authorized $12 million in emergency funding.",
+      "Axios said Virginia is the fifth state this month to declare one."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "FAA gets option to own part of AI startup",
+     "bullets": [
+      "The deal lets the US government own up to 10% of Air Space Intelligence.",
+      "The startup makes an air-traffic management tool.",
+      "The FAA already pays the company for its work."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 1,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Oil prices jump on reports Trump weighs Iran strikes",
+     "bullets": [
+      "Oil rose roughly 4% to 7% Thursday after reports of possible US strikes.",
+      "The Guardian said Brent crude is on track to end 2026 about 45% higher.",
+      "Trump later said nothing was \"imminent\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/investing/article-global-oil-prices-brent-crude-trump-weighing-new-iran-strikes/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/31/business/oil-prices-rise-6-hitting-89-a-barrel-as-trump-weighs-more-strikes-in-iran/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US puts 15% tariff on refined copper imports",
+     "bullets": [
+      "The tariff took effect Jan. 1.",
+      "Copper prices rose sharply after the announcement, the Wall Street Journal reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/31/business/trump-slaps-15-tariff-on-copper-imports-starting-new-years-day-heres-what-could-get-more-expensive/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Kering scrapped 157,000 unsold luxury products in 2025",
+     "bullets": [
+      "Kering owns Gucci, Saint Laurent and Bottega Veneta.",
+      "It disclosed the figure for the first time under a new European rule."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-gucci-owner-kering-tossed-unsold-bags-shoes-worth-tens-of-millions-in/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/retail/kering-scrapped-157-000-unsold-luxury-products-in-2025-0aad2028"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "Trump signs ban on Chinese car sales in US",
+     "bullets": [
+      "The law bans vehicles linked to China, Russia, Iran or North Korea.",
+      "It lasts at least 15 years, through 2042.",
+      "China said it will announce countermeasures."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/31/business/trump-signs-bill-banning-chinese-vehicles-from-us-for-at-least-15-years/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12211552/us-china-vehicle-ban/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-china-vows-retaliation-against-us-law-banning-chinese-cars/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 6,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump names Lee Zeldin acting UN ambassador",
+     "bullets": [
+      "Zeldin, the EPA administrator, will keep his agency job.",
+      "He replaces Mike Waltz, who becomes White House press secretary."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/politics/policy/trump-appoints-lee-zeldin-as-acting-u-n-ambassador-35c256e0"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump says no Iran strikes are imminent",
+     "bullets": [
+      "Trump said Thursday night nothing \"imminent\" was planned against Iran.",
+      "He also said Iran was \"misbehaving\".",
+      "Iran earlier said it was \"locked and loaded\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Planning panel approves Trump's DC golf course plan",
+     "bullets": [
+      "The National Capital Planning Commission voted on New Year's Eve.",
+      "It approved the golf course and advanced other Trump projects in DC."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/31/us-news/board-backs-trumps-dc-golf-course-plan-in-rushed-meeting-before-dems-take-control-of-congress/"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "California court rejects Newsom's death row clemency request",
+     "bullets": [
+      "The court declined to recommend commutations for about 380 death row inmates.",
+      "Gov. Gavin Newsom wanted to clear the state's death row before leaving office."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/12/31/us-news/california-supreme-court-denies-gavin-newsoms-commutation-bid/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 2,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "US raises tariffs on Canadian cars and parts to 35%",
+     "bullets": [
+      "Trump raised the tariff from 25% to 35% on Canadian vehicles and auto parts.",
+      "Prime Minister Mark Carney called the increase \"entirely unjustified\".",
+      "Steel and trucks were left out of the increase."
+     ],
+     "why": "Car and parts prices could rise on both sides of the border.",
+     "disputed": "",
+     "outlet_count": 12,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+      }
+     ],
+     "coverage": {
+      "left": 4,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ottawa asks top public servants to report on remote work",
+     "bullets": [
+      "Senior federal officials must report on staff compliance with in-office rules.",
+      "Remote work has been an issue since COVID-19 began in 2020."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/feds-asking-top-bureaucrats-to-report-on-compliance-with-remote-work-rules/article_6ac02186-1357-5da4-9b9c-fc198a1343c5.html"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/politics/article/canadian-government-asking-top-bureaucrats-to-report-on-compliance-with-remote-work-rules/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/31/canadian-government-asking-top-bureaucrats-to-report-on-compliance-with-remote-work-rules/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-ottawa-top-public-servants-in-office-compliance/"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12211948/public-servants-remote-work-canada/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Parks Canada will spare 800 jobs after funding boost",
+     "bullets": [
+      "Parks Canada had told nearly 3,000 employees they would change jobs or lose positions.",
+      "It now says it will tell 800 staff their jobs are safe.",
+      "The Globe and Mail reported a $40-million budget boost."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/after-announcing-cuts-parks-canada-will-tell-800-employees-that-their-jobs-are-safe/article_c2ce8f23-d921-55bf-b4da-7b646ffc3903.html"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12211323/parks-canada-jobs/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/31/after-announcing-cuts-parks-canada-will-tell-800-employees-that-their-jobs-are-safe/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "CSIS rejects watchdog call to limit use of stolen data",
+     "bullets": [
+      "A spy watchdog recommended limits on CSIS use of hacked and stolen information.",
+      "CSIS rejected the recommendation."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/spy-service-dismisses-watchdog-s-call-for-curbs-on-use-of-hacked-stolen-information/article_91b81a72-118e-5ae3-b967-d3e96b0833b9.html"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/spy-service-dismisses-watchdogs-call-for-curbs-on-use-of-hacked-stolen-information/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Alberta court orders separatist's firm to repay $14.4M",
+     "bullets": [
+      "A judge ordered a company headed by Jeff Rath to pay a First Nation's trust.",
+      "The amount is $14.4 million."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/edmonton/article/alberta-court-orders-separatist-jeff-rath-to-repay-144m-to-first-nation-trust/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/2026/12/31/alberta-court-orders-separatist-jeff-rath-to-repay-144m-to-first-nation-trust/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "Russia and Ukraine trade violation claims during New Year truce",
+     "bullets": [
+      "Ukraine says Russian attacks killed six people and wounded 15 since the truce began.",
+      "Both sides accuse each other of violations.",
+      "They swapped 350 prisoners each on Thursday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/video-kyiv-residents-pessimistic-about-48-hour-ceasefire-between-russia-and/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 5,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Israeli strikes kill at least 13 in Gaza",
+     "bullets": [
+      "Health officials and rescuers reported the deaths.",
+      "Seven of the dead were from one family, Al Jazeera and DW reported."
+     ],
+     "why": "",
+     "disputed": "Outlets report death tolls from 13 to 16.",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Avalanche buries Kashmir village, dozens dead",
+     "bullets": [
+      "The avalanche hit Gund Gul Sheikh village in Gurez valley.",
+      "Deep snow is slowing rescue efforts.",
+      "Outlets reported dozens dead and dozens missing."
+     ],
+     "why": "",
+     "disputed": "BBC reported more than 40 dead. Earlier reports from the Guardian and DW said up to 65 feared killed.",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Raúl Castro says Cuba can overcome obstacles",
+     "bullets": [
+      "Castro gave his first message since the US strikes.",
+      "Trump said he expects the Castro family \"would be leaving\" Cuba.",
+      "Trump also said \"all options\" remain on the table."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Iran to host five regional nations for security talks",
+     "bullets": [
+      "Iran said it will host officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey.",
+      "The talks are set for Tehran.",
+      "They come as Trump weighs renewed strikes, the New York Times reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "UK bans tobacco sales to anyone born after 2008",
+     "bullets": [
+      "The law took effect Friday.",
+      "People born on or after Jan. 1, 2009 can never legally buy tobacco."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2026/12/31/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Powerful storm floods Southern California and spawns tornado",
+     "bullets": [
+      "A tornado hit the Los Angeles area, including Altadena.",
+      "Evacuation orders were issued, the Guardian reported.",
+      "The Rose Parade was postponed to Jan. 2."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+      }
+     ],
+     "coverage": {
+      "left": 3,
+      "center": 2,
+      "right": 0,
+      "unrated": 1
+     }
+    }
+   ]
+  }
+ ]
+}
