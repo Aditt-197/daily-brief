@@ -1,0 +1,850 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T09:20:00-05:00",
+ "sources_consulted": 39,
+ "top": [
+  {
+   "text": "The US and Israel launched new strikes on Iran, and Iran retaliated across the region.",
+   "section": "world"
+  },
+  {
+   "text": "The US said it dropped its largest non-nuclear bomb on an Iranian island.",
+   "section": "politics"
+  },
+  {
+   "text": "Trump raised US tariffs on Canadian cars from 25% to 35%.",
+   "section": "canada"
+  },
+  {
+   "text": "Avalanches in Kashmir killed at least 72 people, police said.",
+   "section": "world"
+  },
+  {
+   "text": "Gulf airlines cancelled dozens of flights after the Iran attacks.",
+   "section": "finance"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "President Trump news conference on the renewed Iran strikes",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "items": [
+    {
+     "headline": "Anthropic to audit data practices after two privacy incidents",
+     "bullets": [
+      "Anthropic said it will review how it collects data and works with vendors.",
+      "Chief technology officer Rahul Patil said the company found mistakes in its review.",
+      "The company disclosed two privacy incidents over the past week."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-anthropic-audit-after-privacy-incidents/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2027/01/01/business/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/business/company-news/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "AI chip export limits become US law without Trump's signature",
+     "bullets": [
+      "The bipartisan bill curbs US exports of advanced chips to China.",
+      "Trump criticized the bill but let it take effect without signing.",
+      "The Globe and Mail reported it risks renewed trade tension with China."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Finance & Markets",
+   "items": [
+    {
+     "headline": "Oil jumps in offshore trading after new Iran strikes",
+     "bullets": [
+      "US markets were closed Friday for the New Year's Day holiday.",
+      "Crude prices rose on offshore platforms and bitcoin fell, MarketWatch reported.",
+      "The New York Times said oil is expected to jump when trading resumes."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Iran attacks disrupt Gulf air travel in holiday season",
+     "bullets": [
+      "Emirates and other carriers cancelled dozens of flights, the Financial Times reported.",
+      "Airlines delayed and cancelled flights to, from and within the region.",
+      "Some New York flights to Israel were also cancelled, the New York Post reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2027/01/02/us-news/nyc-air-travel-chaos-as-jfk-cancels-flights-to-israel-after-iran-airstrikes/"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Trump raises tariffs on Canadian cars to 35%",
+     "bullets": [
+      "Trump signed a proclamation Thursday raising the rate from 25% to 35%.",
+      "It covers Canadian passenger vehicles and core parts.",
+      "Canada's auto parts industry said the move has \"no upside\" for the US."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2027/01/01/business/trump-raises-tariffs-on-canadian-cars-to-35-one-day-after-signing-ban-on-vehicles-from-china/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/news/canada/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/article_bddc0861-4d7d-582e-8021-39135a15fe64.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-tariffs-auto-industry-furniture-makers-reaction/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/tariffs/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "AI-linked layoffs rose 160% in 2026",
+     "bullets": [
+      "MarketWatch reported AI-linked layoffs jumped 160% in 2026.",
+      "The Wall Street Journal said big US public companies cut jobs this year.",
+      "Anthropic has said half of entry-level office jobs could be displaced by 2030."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "US Politics",
+   "items": [
+    {
+     "headline": "US says it dropped its largest non-nuclear bomb on Iran",
+     "bullets": [
+      "The US military used the GBU-43 bomb, known as the \"Mother of All Bombs\".",
+      "It hit an Iranian island in the Strait of Hormuz used by the Revolutionary Guard.",
+      "Trump said the Iran campaign is \"not finished by a long shot\"."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 2,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "White House releases declassified Iran intelligence",
+     "bullets": [
+      "The White House released four pages of previously classified documents Friday night.",
+      "Trump has said the US had \"an absolute duty to act\".",
+      "The Guardian said the documents offer little evidence for that claim."
+     ],
+     "why": "",
+     "disputed": "The Guardian says the documents do not back Trump's justification. The White House released them to support it.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "US intelligence chiefs outline Cuba's growing drone program",
+     "bullets": [
+      "Intelligence agencies told Congress Cuba has increased its drone development.",
+      "The Financial Times said the chiefs called the program partly defensive.",
+      "Democrats in Congress are skeptical, the New York Times reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "California Supreme Court blocks Newsom's death row commutations",
+     "bullets": [
+      "The ruling affects about 70 percent of California's death row prisoners.",
+      "Governor Gavin Newsom said he will still commute some sentences.",
+      "He resubmitted a request covering all 548 death row inmates, the Guardian reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 0,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "items": [
+    {
+     "headline": "Canada responds to US hike on car tariffs",
+     "bullets": [
+      "Trade minister Dominic LeBlanc said Canada will not accept a bad trade deal.",
+      "Negotiators are still working on a deal with the White House.",
+      "Canada's auto parts industry said the 35% rate moves the sector the wrong way."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/"
+      },
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/news/canada/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/article_bddc0861-4d7d-582e-8021-39135a15fe64.html"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/business/article-tariffs-auto-industry-furniture-makers-reaction/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/"
+      },
+      {
+       "name": "BNN Bloomberg",
+       "url": "https://www.bnnbloomberg.ca/tariffs/2027/01/02/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2027/01/01/business/trump-raises-tariffs-on-canadian-cars-to-35-one-day-after-signing-ban-on-vehicles-from-china/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 4,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Canada raises Middle East travel risk levels",
+     "bullets": [
+      "Global Affairs Canada advises avoiding all travel to Israel.",
+      "It advises against non-essential travel to Jordan, Oman, Qatar and the UAE.",
+      "The change follows renewed US and Israeli strikes on Iran."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/news/canada/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes/article_f1bf86f7-34c2-535b-b0b0-2663e779226e.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/01/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes/"
+      },
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/article-ottawa-raises-middle-east-travel-risk-levels-amid-renewed-military/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ottawa invites NATO chief to visit the Arctic",
+     "bullets": [
+      "Documents obtained by The Canadian Press show the invitation was made more than once.",
+      "It marks a shift after decades of pushing back on European involvement in the North.",
+      "Ottawa is seeking to head off threats to its Arctic sovereignty."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/politics/federal/ottawa-invites-nato-chief-to-arctic-as-it-seeks-to-head-off-threats-to-sovereignty/article_b0df4331-2cac-56b2-8129-dc1949252ba8.html"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/02/ottawa-invites-nato-chief-to-arctic-as-it-seeks-to-head-off-threats-to-sovereignty/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/ottawa-invites-nato-chief-to-arctic-as-it-seeks-to-head-off-threats-to-sovereignty/"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ottawa faces 2027 decisions on submarines and fighter jets",
+     "bullets": [
+      "The Liberal government must decide on key Armed Forces vehicle fleets this year.",
+      "Choices include submarine and fighter jet purchases.",
+      "The decisions could cost billions, CTV reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/02/carney-government-poised-to-make-key-choices-on-military-platform-purchases-in-2027/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/canada/article/federal-govt-to-decide-whether-to-purchase-submarine-fighter-jet-fleets-in-2027/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Ford reports another deadly home invasion in Ontario",
+     "bullets": [
+      "Premier Doug Ford said the death happened on New Year's Eve.",
+      "It took place in Bewdley, northeast of Oshawa.",
+      "Ford announced it in a social media post Friday."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/toronto/article-doug-ford-home-invasion-bewdley-january-1/"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/01/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/toronto/politics/queens-park/article/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "headline": "US and Israel launch new strikes on Iran",
+     "bullets": [
+      "President Trump and the Israeli military announced the joint strikes Friday night.",
+      "Iran fired back at Israel and Gulf states, CityNews reported.",
+      "Iran's health ministry said 97 people were killed, France 24 reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/02/us-and-israel-target-irans-leaders-as-iranian-drone-debris-kills-12-in-saudi-arabia/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+      },
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 6,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Strikes target Iran's Supreme Leader and senior officials",
+     "bullets": [
+      "Israel tried to kill Supreme Leader Mojtaba Khamenei in Mashhad, Axios reported.",
+      "His fate remains unclear, the Guardian reported.",
+      "Iranian state media confirmed adviser Saeed Jalili died in a strike."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Kashmir avalanches kill at least 72 people",
+     "bullets": [
+      "Avalanches hit the Gurez Valley, burying the village of Gund Gul Sheikh.",
+      "Rescuers searched a third day in deep snow and freezing cold.",
+      "Villagers told the New York Times they had warned of danger above them."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 1,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Russia and Ukraine accuse each other of ceasefire breaches",
+     "bullets": [
+      "A 48-hour New Year ceasefire ended Friday.",
+      "Ukraine said Russia's violations killed six people.",
+      "Both sides reported thousands of violations, France 24 said."
+     ],
+     "why": "",
+     "disputed": "Ukraine and Russia each say the other broke the ceasefire.",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "Globe and Mail",
+       "url": "https://www.theglobeandmail.com/canada/video-kyiv-residents-pessimistic-about-48-hour-ceasefire-between-russia-and/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 2,
+      "right": 0,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "DR Congo and rebels agree to one-month ceasefire",
+     "bullets": [
+      "The truce covers eastern areas where fighting has hampered Ebola control.",
+      "It is meant to let aid reach civilians.",
+      "Rwanda-backed rebels are part of the agreement, France 24 reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 1,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Health",
+   "items": [
+    {
+     "headline": "UK bans tobacco sales to anyone born after 2008",
+     "bullets": [
+      "The law took effect Jan. 1, 2027.",
+      "Anyone born on or after Jan. 1, 2009 can never legally buy tobacco.",
+      "It aims to create the UK's first smoke-free generation."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown"
+      }
+     ],
+     "coverage": {
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Severe storm floods Southern California for third day",
+     "bullets": [
+      "Flash floods, mudslides and tornadoes hit the state.",
+      "The Rose Bowl was postponed for the first time, moved to Saturday.",
+      "A highway collapsed into a ravine, the New York Post reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2027/01/01/us-news/california-storm-causes-highway-collapse-mudslides-and-flash-floods-across-state/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding"
+      },
+      {
+       "name": "CityNews",
+       "url": "https://toronto.citynews.ca/2027/01/01/rose-bowl-is-postponed-until-saturday-due-to-major-rainstorm-in-southern-california/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
+      }
+     ],
+     "coverage": {
+      "left": 2,
+      "center": 2,
+      "right": 1,
+      "unrated": 0
+     }
+    },
+    {
+     "headline": "Storm Eric disrupts travel and power in France",
+     "bullets": [
+      "Trains were severely disrupted over the New Year holiday.",
+      "About 290,000 French households were still without power Saturday.",
+      "Thirteen French departments are on orange alert, France 24 reported."
+     ],
+     "why": "",
+     "disputed": "",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"
+      }
+     ],
+     "coverage": {
+      "left": 0,
+      "center": 3,
+      "right": 0,
+      "unrated": 0
+     }
+    }
+   ]
+  }
+ ]
+}
